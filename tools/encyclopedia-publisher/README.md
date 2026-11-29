@@ -1,6 +1,6 @@
-# MGU Encyclopedia Publishing System (MEPS) v0.4.0
+# MGU Encyclopedia Publishing System (MEPS) v0.6.0
 
-**Milestone:** Catalog, Directory Pages and Publication State — isolated preview implementation candidate  
+**Milestone:** Incremental Publication - isolated preview implementation candidate
 **Release date:** 2026-11-28  
 **Classification:** Internal MGU website infrastructure  
 **Canonical project:** `C:\MGU\tools\encyclopedia-publisher\`
@@ -244,3 +244,8 @@ Collection promotion uses the existing write lock, rechecks inputs and membershi
 Dependency-free tests: **52/52 passed** under Node.js 22.16.0 on Linux, including directory membership, escaping, global/partial catalog, date retention, ownership, input changes and rollback tests. All JavaScript files are syntax-checked. Full-suite execution here was blocked at module loading by unavailable `yaml` and `markdown-it` dependencies; the actual Windows root dependencies and shared assets are required. No browser acceptance or production verification has been performed. Run the existing complete test suite in C:\MGU before locking this milestone. No new packages are introduced.
 
 Local acceptance: test a subject folder with and without an authored index; confirm the legacy index and Markdown hashes remain unchanged, directory links open, catalog is sorted and contains no private state, prior article citation jumps and layout still work, and a dry run does not modify outputs. Confirm the global catalog remains isolated and date register is not deployed. After acceptance, preserve the release and private state on your external backup drive before v0.5.0 (site-wide search).
+
+
+## v0.6.0 incremental publication
+
+See [INCREMENTAL-PUBLICATION.md](INCREMENTAL-PUBLICATION.md) for the current upgrade, operating instructions, acceptance tests and limitations. Earlier sections document the retained baseline; their historical installation instructions do not apply to this upgrade.

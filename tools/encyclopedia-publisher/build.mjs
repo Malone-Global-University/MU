@@ -6,19 +6,21 @@ import {preflight,writePreview} from './src/output.mjs';
 import {report,reportBatch} from './src/report.mjs';
 import {prepareBatch,commitBatch} from './src/batch.mjs';
 import {prepareCollection,commitCollection,directoryLinks,reconcileDates,readState} from './src/collection.mjs';
-const usage='Usage: node tools/encyclopedia-publisher/build.mjs (--source <article.md> | --folder <subject-directory> | --collection <subject-directory>) [--dry-run]';
+const usage='Usage: node tools/encyclopedia-publisher/build.mjs (--source <article.md> | --folder <subject-directory> | --collection <subject-directory>) [--dry-run] [--incremental (collection only)]';
 try{
   const args=process.argv.slice(2);
   if(args.length===1&&args[0]==='--help'){console.log(usage);process.exit(0);}
-  let source,folder,collection,dryRun=false;
+  let source,folder,collection,dryRun=false,incremental=false;
   for(let i=0;i<args.length;i++){
     if(args[i]==='--source'&&!source){source=args[++i];check(source&&!source.startsWith('--'),'CLI_INVALID',usage);}
     else if(args[i]==='--folder'&&!folder){folder=args[++i];check(folder&&!folder.startsWith('--'),'CLI_INVALID',usage);}
     else if(args[i]==='--collection'&&!collection){collection=args[++i];check(collection&&!collection.startsWith('--'),'CLI_INVALID',usage);}
     else if(args[i]==='--dry-run'&&!dryRun)dryRun=true;
+    else if(args[i]==='--incremental'&&!incremental)incremental=true;
     else check(false,'CLI_INVALID',usage);
   }
   check([source,folder,collection].filter(Boolean).length===1,'CLI_INVALID',usage);
+  check(!incremental||collection,'CLI_INVALID','--incremental requires --collection.');
   const c=await loadConfig();
   const {parseSource,normalizeMetadata}=await import('./src/metadata.mjs');
   const {loadRenderer,renderArticle}=await import('./src/render.mjs');
@@ -41,13 +43,18 @@ try{
     }
     const forTemplate=dates?{...rendered,record:{...rendered.record,uploaded:dates.verifiedDates.uploaded??rendered.record.uploaded,updated:dates.verifiedDates.updated??rendered.record.updated}}:rendered;
     const html=await assemble(forTemplate);validatePage(html,rendered);
-    return {record:rendered.record,html,diagnostics:[...normalized.diagnostics,...rendered.diagnostics]};
+    return {record:rendered.record,html,images:rendered.images??[],diagnostics:[...normalized.diagnostics,...rendered.diagnostics]};
   }
   if(collection){
-    const plan=await prepareCollection(c,collection,prepare,(input,members,previous,approved)=>prepare(input,previous,approved,members));
+    const plan=await prepareCollection(c,collection,prepare,(input,members,previous,approved)=>prepare(input,previous,approved,members),{incremental,validateImages:images=>validateArticleImages(c,{images})});
     for(const x of plan.excluded)if(!x.path.endsWith('/index.md'))console.log(`SKIP ${x.path}: ${x.reason}`);
     for(const m of plan.migration)console.log(`MIGRATION ${m.status}: ${m.directory}${m.legacyHash?` | legacy SHA-256 ${m.legacyHash}`:''}${m.previewPath?` | candidate ${m.previewPath}`:''}`);
-    for(const p of plan.plans){console.log(`VALIDATED ${p.record.sourcePath} -> ${p.record.previewPath}`);for(const d of p.diagnostics)console.log(`  ${d.severity.toUpperCase()} ${d.code??'RENDERER'}: ${d.message}`);}
+    for(const p of plan.plans){console.log(`${p.reused?'REUSED':'VALIDATED'} ${p.record.sourcePath} -> ${p.record.previewPath}`);for(const d of p.diagnostics)console.log(`  ${d.severity.toUpperCase()} ${d.code??'RENDERER'}: ${d.message}`);}
+    if(incremental){
+      for(const item of plan.stale)console.log(`STALE ${item.sourcePath} | ${item.outputStatus} | retained; no deletion`);
+      for(const item of plan.renames)console.log(`POSSIBLE_RENAME ${item.from} -> ${item.to} | identical source hash; no identity/date transfer`);
+      console.log(`Incremental: ${plan.plans.filter(p=>!p.reused).length} rendered, ${plan.plans.filter(p=>p.reused).length} reused, ${plan.stale.length} stale record(s).`);
+    }
     for(const e of plan.errors)console.error(`FAIL ${e.path} [${e.code}]: ${e.message}`);
     console.log(`Collection: ${plan.plans.length} validated page(s); global catalog: ${plan.global?'requested':'not generated for a partial scope'}.`);
     if(plan.errors.length)process.exitCode=1;else if(dryRun)console.log('PASS: no files written.');else{const result=await commitCollection(c,plan);console.log(`PASS: ${result.written} files written (isolated preview and private state). No production files changed.`);}

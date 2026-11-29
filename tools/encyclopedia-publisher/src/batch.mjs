@@ -59,7 +59,7 @@ export async function prepareBatch(c,folder,prepare,{allowEmpty=false}={}){
       check(total<=MAX_BATCH_BYTES,'BATCH_LIMIT','Prepared HTML exceeds 128 MiB. Select a smaller subject folder.');
       // Do not retain source bodies or rich parser state for the full collection.
       const {sourcePath,previewPath,outputPath,canonicalUrl,absolute,sourceHash,title,id,description,contentType,language,tags,classification,uploaded,updated,editorialHash}=plan.record;
-      plans.push({record:{sourcePath,previewPath,outputPath,canonicalUrl,absolute,sourceHash,title,id,description,contentType,language,tags,classification,uploaded,updated,editorialHash},html:plan.html,diagnostics:plan.diagnostics});
+      plans.push({record:{sourcePath,previewPath,outputPath,canonicalUrl,absolute,sourceHash,title,id,description,contentType,language,tags,classification,uploaded,updated,editorialHash},html:plan.html,diagnostics:plan.diagnostics,images:plan.images??null,reused:plan.reused??false});
     }catch(e){errors.push(errorInfo(item.sourcePath,e));if(e.code==='BATCH_LIMIT')break;}
   }
   if(!allowEmpty&&!scan.sources.length&&!errors.length)errors.push({path:scan.scope,code:'BATCH_EMPTY',message:'No eligible Markdown articles found.'});
