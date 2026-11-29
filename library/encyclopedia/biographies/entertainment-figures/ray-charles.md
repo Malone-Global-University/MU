@@ -1,6 +1,5 @@
 # Ray Charles
 
-**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Ray Charles Robinson (September 23, 1930 – June 10, 2004) was an American singer, pianist, organist, composer, arranger and bandleader whose recordings helped establish soul music as a major tradition of American popular culture. Raised in Greenville, Florida, Charles received formal musical instruction at the Florida School for the Deaf and the Blind before pursuing a professional career in Florida and Seattle. His Atlantic recordings, including “I Got a Woman” and “What'd I Say,” united gospel-derived expression with blues, jazz and rhythm and blues. His subsequent ABC-Paramount career produced “Georgia on My Mind,” “Hit the Road Jack” and the landmark 1962 album *Modern Sounds in Country and Western Music*. Charles also developed his own recording enterprise and used his professional position to challenge segregated concert arrangements. Widely known as Brother Ray and the Genius, he received recognition from institutions devoted to rock, country and popular music.[1][2][6][38]
 

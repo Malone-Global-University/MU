@@ -19,12 +19,16 @@ export async function preflight(c,record){
   catch(e){if(e.code!=='ENOENT')throw e;}
   return dest;
 }
-export async function writePreview(c,record,html){
+export async function withWriteLock(c,action){
   const base='.mgu-build/encyclopedia';
   const basePath=await checkedPath(c.root,base,{missing:true});
   await fs.mkdir(basePath,{recursive:true});await checkedPath(c.root,base);
   const lock=path.join(basePath,'.write-lock');
   try{await fs.mkdir(lock);}catch(e){if(e.code==='EEXIST')check(false,'BUILD_LOCKED','Another build is active or left a lock. Inspect before manually removing the lock directory.');throw e;}
+  try{return await action();}finally{await fs.rmdir(lock);}
+}
+// Internal helper: caller must hold the shared write lock.
+export async function writePreviewLocked(c,record,html){
   let stage;
   try{
     const dest=await preflight(c,record);
@@ -33,9 +37,12 @@ export async function writePreview(c,record,html){
     const temp=path.join(stage,'article.tmp');
     const final=ownedHTML(html,record.sourcePath);
     const fh=await fs.open(temp,'wx');try{await fh.writeFile(final,'utf8');await fh.sync();}finally{await fh.close();}
+    await checkedPath(c.root,record.sourcePath);
     check(sha256(await fs.readFile(record.absolute))===record.sourceHash,'SOURCE_CHANGED','Source changed during build; retry.');
     await preflight(c,record);
     await fs.rename(temp,dest);
     return {output:dest,outputHash:sha256(final)};
-  } finally {if(stage)await fs.rm(stage,{recursive:true,force:true});await fs.rmdir(lock);}
+  } finally {if(stage)await fs.rm(stage,{recursive:true,force:true});}
 }
+
+export async function writePreview(c,record,html){return withWriteLock(c,()=>writePreviewLocked(c,record,html));}

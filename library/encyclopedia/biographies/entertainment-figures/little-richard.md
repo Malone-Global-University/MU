@@ -1,6 +1,5 @@
 # Little Richard
 
-**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Little Richard (December 5, 1932 – May 9, 2020), born Richard Wayne Penniman, was an American singer, pianist, songwriter and entertainer whose recordings and stage performances helped establish rock and roll as an international musical tradition. His combination of gospel-derived vocal expression, boogie piano, New Orleans rhythm and blues and theatrical performance became a model for subsequent generations of popular musicians. After recording for RCA Victor and Peacock, he achieved widespread recognition at Specialty Records with “Tutti Frutti” (1955), “Long Tall Sally,” “Lucille” and other influential singles. His later career encompassed gospel music, international touring, soul and funk recordings, film, television and advocacy for greater recognition of rock's Black originators. He entered the Rock & Roll Hall of Fame in 1986 as a member of its inaugural class.[1][2][3][4]
 

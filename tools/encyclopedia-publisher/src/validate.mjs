@@ -5,6 +5,13 @@ import {checkedPath} from './paths.mjs';
 import {requireCondition as check} from './errors.mjs';
 export const sharedAssets=['component/lib.css','component/header.html','component/main.js','component/footer.html','component/bottom-nav-loader.js','component/encyclopedia/article.css'];
 export async function validateAssets(c){for(const p of sharedAssets)check((await fs.stat(await checkedPath(c.root,p))).isFile(),'ASSET_MISSING',`Shared asset missing: ${p}`);}
+export async function validateArticleImages(c,rendered){
+  for(const src of rendered.images??[]){
+    const file=await checkedPath(c.root,src.slice(1));
+    const stat=await fs.stat(file);
+    check(stat.isFile()&&stat.size>0&&stat.size<=30_000_000,'ASSET_MISSING',`Image must be a nonempty file of at most 30 MB: ${src}`);
+  }
+}
 export function validatePage(html,rendered){
   const errors=[];const doc=parse(html,{onParseError:e=>errors.push(e.code)});
   check(!errors.length,'HTML_INVALID',`HTML parser errors: ${errors.join(', ')}`);

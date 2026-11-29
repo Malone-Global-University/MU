@@ -1,6 +1,5 @@
 # Harry Ruby
 
-*MGU Encyclopedia — Biographies — Entertainment Figures*
 
 Harry Ruby (January 27, 1895 – February 23, 1974) was an American songwriter, composer, pianist, lyricist, theatrical author and screenwriter. Best known for his partnership with [Bert Kalmar](bert-kalmar.md), Ruby helped carry the popular-song business of Tin Pan Alley into Broadway musical comedy and the Hollywood sound film. Their repertoire included romantic standards, novelty songs, comic numbers and musical satire, as well as material for the Marx Brothers. Ruby's professional career also encompassed work with other songwriters, including Rube Bloom, Ted Snyder, Herbert Stothart and Johnnie Scott.
 

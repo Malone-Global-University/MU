@@ -1,6 +1,5 @@
 # Shirley Temple (1928–2014)
 
-**MGU Encyclopedia — Biographies — Entertainment Figures**
 
 Shirley Jane Temple, later Shirley Temple Black (April 23, 1928 – February 10, 2014), was an American actress, singer, dancer, television presenter and diplomat. She became an international celebrity while still a child, starring in a series of commercially successful motion pictures during the Great Depression. Her performances combined musical comedy, tap dancing and sentimental storytelling with an unusually developed ability to respond to adult actors. She subsequently left feature filmmaking, returned briefly to entertainment through television and developed a second public career in international affairs. Her diplomatic appointments included United States ambassador to Ghana, chief of protocol and ambassador to Czechoslovakia. [1–4]
 

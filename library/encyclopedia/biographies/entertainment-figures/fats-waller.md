@@ -1,6 +1,5 @@
 # Fats Waller
 
-**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Thomas Wright “Fats” Waller (May 21, 1904 – December 15, 1943) was an American jazz pianist, organist, composer, singer, bandleader and theatrical entertainer. A central figure in the development of Harlem stride piano, he combined extraordinary keyboard technique with melodic invention, rhythmic vitality and a comic performance style that made him one of the most recognizable personalities of the swing era. His collaborations with lyricist Andy Razaf produced enduring American popular songs, while his solo piano and organ recordings established a musical legacy independent of his commercial celebrity.
 
@@ -438,4 +437,3 @@ The numbered citations refer to the following institutional records, scholarly r
 
 ---
 
-**MGU Encyclopedia | Entertainment Figures**

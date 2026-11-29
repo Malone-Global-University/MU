@@ -1,6 +1,5 @@
 # Jimmie Lunceford
 
-**MGU Encyclopedia — Biographies — Entertainment Figures**
 
 James Melvin “Jimmie” Lunceford (June 6, 1902 – July 12, 1947) was an American jazz saxophonist, educator, conductor and bandleader. His orchestra became one of the outstanding African American dance bands of the swing era, distinguished by precise ensemble playing, rhythmic flexibility, elaborate arrangements and coordinated stage entertainment. Unlike leaders whose public reputations rested principally on their instrumental virtuosity, Lunceford became famous through his ability to organize and direct a collective musical enterprise. He transformed a student band associated with Manassas High School in Memphis into a touring professional orchestra that competed for audiences with the bands of Duke Ellington, Cab Calloway, Count Basie and Benny Goodman.
 

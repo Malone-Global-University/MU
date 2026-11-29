@@ -1,6 +1,5 @@
 # Nat King Cole
 
-**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Nathaniel Adams Coles (March 17, 1919 – February 15, 1965), professionally known as Nat King Cole, was an American jazz pianist, singer, bandleader, songwriter and actor. Emerging from the musical culture of Chicago and establishing his professional reputation in Los Angeles, Cole led the King Cole Trio, an influential ensemble built around piano, guitar and double bass. His recordings for Capitol Records brought him international recognition as a vocalist without extinguishing his identity as a jazz musician. His interpretations of “Nature Boy,” “Mona Lisa,” “Unforgettable” and “The Christmas Song” became enduring examples of twentieth-century popular singing. As the host of an NBC musical variety series in 1956–1957, Cole also confronted the racial barriers embedded in American commercial broadcasting. His career connects the histories of jazz improvisation, popular recording, African American entrepreneurship, film, television and the struggle for racial equality.
 

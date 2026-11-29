@@ -3,7 +3,7 @@ import {escapeHTML as e} from './render.mjs';
 import {requireCondition as check} from './errors.mjs';
 export async function assemble(rendered){
   const {record:r,toc,html}=rendered;
-  const template=await fs.readFile(new URL('../templates/article.html',import.meta.url),'utf8');
+  const template=await fs.readFile(new URL(r.kind==='directory'?'../templates/directory.html':'../templates/article.html',import.meta.url),'utf8');
   const dates=['uploaded','updated'].filter(k=>r[k]).map(k=>` data-${k}="${e(r[k])}"`).join('');
   const navigation=toc.length?`<nav class="mgu-encyclopedia-toc" aria-label="Article contents"><div class="mgu-toc-controls"><h2>Contents</h2><a class="mgu-toc-top" data-meps-back-to-top href="#top">↑ Back to top</a></div><ul class="mgu-toc-list">${toc.map(h=>`<li class="mgu-toc-level-${h.level}"><a href="#${e(h.id)}">${e(h.text)}</a></li>`).join('\n')}</ul></nav>`:'';
   const heroHeading=`<h1${rendered.titleId?` id="${e(rendered.titleId)}"`:''}>${e(r.title)}</h1>`;

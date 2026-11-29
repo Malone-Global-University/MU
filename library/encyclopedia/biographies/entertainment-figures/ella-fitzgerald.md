@@ -1,6 +1,5 @@
 # Ella Fitzgerald
 
-**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Ella Jane Fitzgerald (April 25, 1917 – June 15, 1996) was an American jazz singer, recording artist and bandleader whose control of melody, rhythm, intonation and vocal improvisation established her as one of the most influential musicians of the twentieth century. Known as the First Lady of Song, she emerged from the amateur entertainment circuit of Harlem during the Great Depression, achieved national recognition with the orchestra of drummer Chick Webb and subsequently developed an international solo career. Her recordings brought together the traditions of swing, blues, bebop, Broadway theater and American popular songwriting. Under the management of concert promoter and record producer Norman Granz, Fitzgerald recorded eight major Song Book collections between 1956 and 1964, creating an extensive musical record of American popular composition. Her collaborations with Louis Armstrong, Duke Ellington, Count Basie, Oscar Peterson and Joe Pass documented the adaptability of her singing across orchestral, small-group and duet settings. Her professional life also exposed the racial barriers that governed American theaters, concert halls, nightclubs, transportation and commercial entertainment.
 

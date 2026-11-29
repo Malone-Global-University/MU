@@ -1,6 +1,5 @@
 # Ada “Bricktop” Smith
 
-**MGU Encyclopedia — Biographies — Entertainment Figures**
 
 Ada Beatrice Queen Victoria Louise Virginia Smith (August 14, 1894 – January 31, 1984, commonly dated February 1 in some reference works), professionally known as **Bricktop**, was an African American singer, dancer, vaudeville performer, cabaret hostess, and nightclub proprietor. She became a central participant in the international entertainment culture of the Jazz Age, operating establishments in Paris, Mexico City, and Rome and building a professional network that crossed the boundaries of music, literature, high society, and cinema.
 

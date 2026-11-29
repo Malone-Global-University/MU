@@ -1,6 +1,5 @@
 # Bessie Smith (c. 1894–1937)
 
-**MGU Encyclopedia — Biographies — Entertainment Figures**
 
 Bessie Smith was an American blues singer, songwriter, vaudeville performer and recording artist whose commanding voice, expressive phrasing and theatrical intelligence made her one of the defining musicians of the classic blues era. Known as the Empress of the Blues, Smith achieved national commercial success after signing with Columbia Records in 1923. Her recordings brought the experiences of Black working-class life, migration, intimate relationships, economic insecurity and personal independence into the rapidly expanding American sound-recording industry.
 

@@ -1,6 +1,5 @@
 # Vera-Ellen (1921–1981)
 
-*MGU Encyclopedia — Biographies — Entertainment Figures*
 
 Vera-Ellen (February 16, 1921 – August 30, 1981), born Vera Ellen Rohe, was an American dancer, actress and musical-theater performer who became a prominent specialist in Hollywood screen dance during the 1940s and 1950s. Her career progressed from childhood dance training in Ohio through radio talent competitions, traveling variety entertainment and Broadway to leading and featured roles in motion pictures. She is particularly remembered for her collaborations with Gene Kelly, Fred Astaire, Danny Kaye, Donald O’Connor and John Brascia, and for her portrayal of Judy Haynes in *White Christmas* (1954).
 

@@ -1,141 +1,246 @@
-# MGU Encyclopedia Publishing System (MEPS) v0.1.0
+# MGU Encyclopedia Publishing System (MEPS) v0.4.0
 
-**Release status:** Implementation candidate — preview only; local integration acceptance pending.  
-**Date:** 2026-11-28  
-**Classification:** Internal MGU website infrastructure; not a public freeware package.  
-**Repository:** `C:\MGU\tools\encyclopedia-publisher\`
+**Milestone:** Catalog, Directory Pages and Publication State — isolated preview implementation candidate  
+**Release date:** 2026-11-28  
+**Classification:** Internal MGU website infrastructure  
+**Canonical project:** `C:\MGU\tools\encyclopedia-publisher\`
 
-## 1. Purpose and scope
+## 1. Release scope
 
-This milestone converts one explicitly selected Encyclopedia Markdown article into a complete static HTML preview using MGU's independent website Markdown renderer v1.0.0. It preserves the article's hierarchy and authoritative Markdown file. The generated page includes the current shared header/footer loaders, breadcrumb and bottom navigation placeholders, a single H1, a heading-linked table of contents, scoped article CSS, candidate canonical URL and known editorial dates. Output goes only under `.mgu-build/encyclopedia/preview/`, with `noindex, nofollow`.
+v0.4.0 adds opt-in collection previews, deterministic global catalog generation, Markdown-authored directory candidates, migration reporting and a durable private manifest. It introduces no npm dependencies or production publishing.
 
-The original release and this integration correction do not contain legacy scripts, a root package manifest, Netlify changes, a second metadata standard, or a production publishing command. Batch discovery, index generation, JSON catalog, Pagefind, production promotion and persistent publication dates are subsequent milestones. No live article or navigation page is modified. The test fixture is a snapshot of the previously supplied Cab Calloway article; it is not installed into the Encyclopedia.
+The retained v0.3.1 baseline corrects two presentation defects reported during v0.3.0 acceptance: bracket-numbered reference paragraphs now provide citation jump targets, and an authored navigation-only Contents section is omitted from generated article HTML and the sidebar entries. Markdown sources are unchanged. No layout dimensions or npm dependencies have changed.
 
-### Acceptance limitations
+v0.3.0 upgrades the actual v0.2.0 batch publisher with content-derived section anchors, linked numbered citations, authored Markdown cross-references, local raster images with captions, native mathematical notation, and improved print styles. The accepted centered 900px article and bottom navigation, independent left sidebar, shared hero, automatic Overview and centered 2rem H2 headings are retained. The accepted full-width table correction is consolidated. Single and batch workflows, ownership checks, dry-run behavior and preview isolation remain unchanged.
 
-- The actual final `mgu-article-metadata-standard.md` was not accessible during packaging. The metadata adapter implements structural YAML validation and a provisional mapping of the fields discussed during planning. It accepts legacy articles for preview, reports unknown or missing data and preserves classification text. Every preview explicitly reports `SCHEMA_PENDING`. **Do not treat this as conformance to the final standard.** Before locking v0.1.0, compare `src/metadata.mjs` and its tests against the approved file and encode its exact fields, defaults, dates and compatibility rules.
-- The integration correction adds `component/mgu-markdown-renderer.mjs`, an independent readable website module. It imports the installed root npm package `markdown-it` only; the old editor distribution checksum and bundle-specific notices gate have been removed. npm registry access and the installed dependencies were unavailable during correction packaging; the new renderer and dependency-based acceptance tests must be executed locally. No production or visual acceptance is claimed.
-- 11 dependency-free integrity tests passed under Node.js 22.16.0 on Linux; syntax checks passed for all `.mjs` modules. Windows filesystem behavior, exact renderer behavior, live source article, dependencies and shared component appearance require the local checks below.
+Markdown remains the authoritative source. Neither the build nor the preview server writes into `library/encyclopedia/`. Generated HTML is deliberately marked `noindex, nofollow` and belongs under `.mgu-build/encyclopedia/preview/`. This milestone is a batch **preview** publisher, not a production promotion utility. Do not copy preview HTML to public locations. Catalogs, directory candidates and persistent private state are now supported in collection mode. Production promotion and site-wide search remain later milestones.
 
-## 2. Installation in Windows PowerShell 5.1
+## 2. Upgrade and dependencies
 
-Keep the approved specification, technical design and metadata standard in their established canonical locations. This archive contains only implementation files and this README. Do not overwrite existing approved documentation. Inspect the ZIP before extracting, especially if `component/encyclopedia/article.css` or publisher files already exist. Extract the ZIP directly into `C:\MGU` so the paths are preserved:
+Preserve the accepted v0.3.1 baseline on the external backup drive before installing. Include the project, central renderer, stylesheet, approved documentation, root `package.json` and `package-lock.json`, and applicable third-party license notices. Choose the actual backup drive yourself. Preserve any local modifications before extraction. The release archive contains repository-relative paths and does not supply or replace root npm manifests, global CSS, site navigation, source articles, or deployment configuration.
 
 ```powershell
 Set-Location C:\MGU
-# Replace the ZIP path with the downloaded file's actual location.
-Expand-Archive -LiteralPath "$HOME\Downloads\mgu-encyclopedia-publishing-system-v0.1.0.zip" -DestinationPath C:\MGU
+Expand-Archive -LiteralPath "$HOME\Downloads\mgu-encyclopedia-publishing-system-v0.4.0.zip" -DestinationPath C:\MGU -Force
 ```
 
-No `-Force` is used deliberately. If any destination file already exists, reconcile it manually; do not blindly overwrite shared CSS or existing source. The publisher expects the project at `tools/encyclopedia-publisher/` (no version subfolder). Confirm:
+Use the existing Node.js 22 environment and root dependencies `markdown-it@15.0.3`, `yaml@2.8.2`, `parse5@7.3.0`. The shared renderer is upgraded to v1.1.0 and now imports KaTeX. If a compatible KaTeX 0.16 release is already installed for the Markdown Editor, reuse it; otherwise install the pinned version from the repository root:
 
 ```powershell
-Get-ChildItem .\tools\encyclopedia-publisher
-Get-Item .\component\encyclopedia\article.css
-node --version
-npm --version
+npm ls katex --depth=0
+# Only if KaTeX 0.16 is absent:
+npm install --save-exact katex@0.16.22
 ```
 
-Node 22 LTS is the development baseline. Node 20+ may work but was not tested. The package requires no Python, Docker, backend or database.
+Do not replace the root package manifests or install a second nested dependency tree. Math is generated as native MathML at build time: no CDN, client-side JavaScript or external font bundle is required. Review and preserve the resulting root lockfile.
 
-### Website renderer integration correction (2026-11-28)
+## 3. Build an article-only batch (legacy mode)
 
-Extract `meps-v0.1.0-renderer-fix.zip` into `C:\MGU` with `-Force` after preserving local edits. It replaces the publisher configuration, loader, rendering adapter, acceptance tests and README, and adds the new component and renderer tests. It does not delete the existing `component/renderer.mjs`; after checking its consumers, archive the old file rather than maintain competing website renderers. Markdown Editor releases remain untouched.
-
-The only central Markdown renderer used by MEPS is `component/mgu-markdown-renderer.mjs`. The renderer uses `markdown-it@15.0.3` from the existing root npm installation. `yaml@2.8.2` and `parse5@7.3.0` remain publisher dependencies. No new installation or root manifest replacement is needed when these packages are already installed. The renderer exposes `renderMarkdown` and `inspectMarkdown`; the publisher validates its name, version and API, rather than the byte size or checksum of an unrelated editor distribution. Preserve the root lockfile and npm dependency licenses for reproducibility. This readable module is designed for Node.js build-time execution; direct browser use would require resolving the bare npm import through a browser bundle or import map. Published HTML needs no Markdown engine in the browser.
+All commands are Windows PowerShell 5.1 compatible. Select a repository-relative subject folder; no trailing slash is required.
 
 ```powershell
 Set-Location C:\MGU
-node --input-type=module -e "import * as r from './component/mgu-markdown-renderer.mjs'; console.log(r.RENDERER_NAME, r.RENDERER_VERSION)"
-node --test .\tools\encyclopedia-publisher\tests\website-renderer.test.mjs
+$folder = 'library/encyclopedia/biographies/entertainment-figures'
+node .\tools\encyclopedia-publisher\build.mjs --folder $folder --dry-run
 ```
 
-The missing editor extension source was not available for exact migration. Standard Markdown tables, fences and strikethrough are enabled through markdown-it. The new renderer preserves supported TeX delimiters and source as escaped text with a warning; full math typesetting and the old custom double-rule/page-break behavior are not reproduced. Raw HTML and images remain prohibited in article publication. Ordinary horizontal rules are supported. Heading IDs retain the original sequential convention. No separate `extended-markdown.mjs` is needed.
+The dry run discovers eligible Markdown recursively, validates metadata, renders with the real website renderer, validates complete HTML, and checks every output's ownership. It does not create directories or write preview files. Inspect the `SKIP`, `FAIL`, `VALIDATED` and summary lines. A nonzero `$LASTEXITCODE` indicates failure; resolve it before building. Warning-only metadata diagnostics do not fail a preview.
 
-### Article presentation refinement (2026-11-28)
+```powershell
+if ($LASTEXITCODE -ne 0) { throw 'MEPS batch dry run failed.' }
+node .\tools\encyclopedia-publisher\build.mjs --folder $folder
+if ($LASTEXITCODE -ne 0) { throw 'MEPS batch build failed; inspect the summary.' }
+```
 
-After the renderer correction, apply `meps-v0.1.0-presentation-fix.zip` over the existing installation, preserving any local edits first. It changes only the article template, scoped stylesheet, rendering adapter, template assembly, validation, acceptance tests and this README. No new npm dependencies or renderer changes are required.
+Every generated preview mirrors the original hierarchy, for example:
 
-The standard MGU `.hero` appears between the header and breadcrumbs. The validated Markdown H1 (or metadata title) is shown once in the hero; its existing heading anchor is retained. The existing `description` supplies the optional subtitle; legacy sources without one remain title-only. Markdown is unchanged. Article H2 headings use the shared `--accent` variable with a thin accent rule. The independently scrolling contents list has a non-scrolling Back to top control that immediately resets both the page and the contents list. Native `#top` remains the fallback if JavaScript is unavailable. The shared header, footer, breadcrumbs and bottom navigation remain intact.
+```text
+library/encyclopedia/biographies/entertainment-figures/cab-calloway.md
+    -> .mgu-build/encyclopedia/preview/library/encyclopedia/biographies/entertainment-figures/cab-calloway.html
+```
 
-Rebuild the preview from Markdown and refresh the browser. Do not manually edit the generated HTML. Test heading colors in both themes, the hero, exactly one H1, section links, back-to-top after scrolling both the page and the contents list, and a narrow viewport. Existing legacy metadata and renderer limitations still apply. This refinement does not change the release scope or constitute local visual acceptance.
+The same filename in different subject folders is permitted. Existing live HTML is neither replaced nor adopted. Broader scopes such as `library/encyclopedia/biographies` and `library/encyclopedia` are supported, subject to the validation and memory limits below. Begin with a representative collection before increasing scope.
 
-## 3. Run the first article build
+## 4. Review the batch in a browser
 
-From `C:\MGU`:
+Stop any previously running MEPS preview server with Ctrl+C, then start:
+
+```powershell
+node .\tools\encyclopedia-publisher\preview.mjs --folder $folder
+```
+
+Visit `http://127.0.0.1:4173/`. A local review page lists every eligible generated preview in the selected scope. It is not an Encyclopedia index and is never written to the website. Both `.html` and extensionless article URLs within the selected collection are served. The server verifies output ownership at startup and on article requests, and rejects unknown article paths. All selected articles must have generated previews before the server starts. If articles are added or removed, rebuild and restart the server to refresh its route list. The list is a snapshot, not a guarantee that previews reflect subsequently edited Markdown; rebuild after edits.
+
+Existing shared assets beneath `component/`, `image/`, `font/`, and `fonts/` remain accessible through the existing extension whitelist. Production article routes outside the batch, directory listings, raw Markdown, project files and unrelated repository files are not served as article previews. This is a loopback-only local review server, not a public server. Existing external or out-of-scope links may not resolve locally. Ctrl+C stops the server.
+
+Single-article workflow remains available for articles not yet managed by the collection manifest:
 
 ```powershell
 $article = 'library/encyclopedia/biographies/entertainment-figures/cab-calloway.md'
 node .\tools\encyclopedia-publisher\build.mjs --source $article --dry-run
-```
-
-Confirm the exit status (`$LASTEXITCODE` must be 0). The dry run reads the file, checks paths, renderer identity and shared component assets, parses YAML, renders the body, verifies generated HTML and checks preview ownership. It does not create the preview directory or change any article. Warnings about legacy or missing metadata are expected with the older fixture; the schema-pending warning remains until reconciliation.
-
-```powershell
 node .\tools\encyclopedia-publisher\build.mjs --source $article
-```
-
-Expected preview path:
-
-```text
-C:\MGU\.mgu-build\encyclopedia\preview\library\encyclopedia\biographies\entertainment-figures\cab-calloway.html
-```
-
-The candidate public URL is `https://maloneuniversity.org/library/encyclopedia/biographies/entertainment-figures/cab-calloway`. Routing is not certified until deployment testing. Do not copy the preview HTML to the public tree; it contains a deliberate noindex directive and preview ownership marker. Unknown publication dates remain unknown. Rebuilding does not change dates.
-
-### Browser preview
-
-```powershell
 node .\tools\encyclopedia-publisher\preview.mjs --source $article
 ```
 
-Open `http://127.0.0.1:4173/` in your browser (redirects to the article); stop the server with Ctrl+C. The server binds only to loopback and exposes the selected preview plus whitelisted asset extensions beneath `component/`, `image/`, `font/` and `fonts/`. It does not serve the entire repository, production article routes, arbitrary files or directory listings. Some links to other pages and assets outside the allowed roots will not resolve in this single-page preview. It is not a public web server. Test shared header/footer using HTTP, not `file://`.
+## 5. Eligibility and failure policy
 
-## 4. Automated and visual acceptance
+- Exactly one `--source`, `--folder`, or `--collection` is required. The approved source root is `library/encyclopedia`. Both use the same v0.1.0 lowercase kebab-case path policy; no absolute paths or traversal. The batch is a snapshot of the eligible sources at discovery time. Article-only discovery intentionally excludes `index.md` (collection mode processes authored indexes separately), README and other reserved documentation names, draft/private/archive folders, legacy `markdown/` and `content/`, assets/data, tests/templates and noncanonical directories. Symlinks/junctions are not traversed. Excluded subtrees are reported once rather than walked; other file extensions are ignored. Review the exclusion report for any collection naming exceptions before acceptance. File extension alone does not establish editorial publication approval.
+- Source and preview route collisions, invalid UTF-8, invalid metadata, unsafe syntax, renderer failures and unowned or externally modified previews block the batch. Empty collections fail explicitly. All selected articles are prepared and checked before any preview file is replaced. The accumulated rendered HTML is bounded at 128 MiB to avoid unbounded preparation memory; if reached, split into smaller subject folders. The existing per-article 200,000 UTF-16 code-unit limit and 900,000-byte source file limit apply.
+- Single and batch writers share the same `.mgu-build/encyclopedia/.write-lock`. Under the lock, the publisher rechecks sources and ownership before writing and again before each replacement. Each file uses same-filesystem temporary staging and rename. **A batch is not an all-or-nothing filesystem transaction:** an I/O failure or concurrent external modification after earlier writes may leave some new previews alongside earlier previews. The program reports completed writes and returns nonzero on failure. Resolve the error and rerun; no automatic deletion or production rollback is attempted. Do not edit/move source or output directories while a build is running. Inspect a stale lock before removing it manually, only when no writer is active.
+- The existing `MEPS-PREVIEW-1` ownership marker is retained for compatibility with accepted v0.1.0 previews. It is an accidental-edit guard, not authentication. Do not manually edit generated output. Stale previews are not deleted when sources disappear; the batch preview only exposes current eligible sources at server startup. Full stale-output management is deferred.
+- The final `mgu-article-metadata-standard.md` was not available for inspection; the provisional existing YAML adapter is unchanged and emits `SCHEMA_PENDING`. Unknown dates are not invented. Hero description is authored YAML. Legacy articles without descriptions remain title-only; Overview is automatically inserted above leading prose. Raw HTML remains prohibited. Images, math and descriptive section anchors are enabled only in the MEPS presentation pipeline; see the authoring contract below. No schema certification or deployment acceptance is asserted.
+
+## 6. Presentation authoring contract
+
+### Descriptive section anchors
+
+`## 1. Early life and family background` produces `#section-early-life-and-family-background`. Unique unchanged heading text retains its anchor across insertion, reordering and changes to the leading section number. Duplicate normalized headings receive `-2`, `-3`, etc.; avoid duplicate headings where external deep links matter. Renaming a heading changes its anchor. The old ordinal subsection anchors (`mgu-heading-2`, etc.) are retired; these were preview-only, not durable published identifiers. The hero and generated Overview retain their previous IDs. The sidebar always uses the generated IDs. Broken authored local anchors generate warnings.
+
+### Cross-references
+
+```markdown
+- [Louis Armstrong](louis-armstrong.md)
+- [Alan Turing](/library/encyclopedia/biographies/scientific-figures/alan-turing.md)
+- [Early life](#section-early-life-and-family-background)
+```
+
+Eligible relative or root-relative Encyclopedia `.md` links are converted to canonical extensionless article routes; `index.md` links become directory URLs ending in `/`. Fragments are retained. Ordinary web links are unchanged. Unlinked names in See also remain plain text: no title guessing or content rewriting. Existing links to articles outside the selected batch may not open in local preview. This release does not crawl the site or verify the existence of cross-article targets; catalog-based cross-reference checking is deferred.
+
+### Citations and references
+
+```markdown
+A documented claim. [1, 2]
+
+A second documented claim. [1–3]
+
+## References and further reading
+
+1. First source.
+2. Second source.
+3. Third source.
+```
+
+Within a recognized References, References and further reading, Sources, Sources and references, or Bibliography section, direct ordered list items and explicitly bracket-numbered paragraphs or list entries establish reference targets. Inline `[1]` is linked in full; adjacent `[1][2][3]` markers link separately. Grouped citations retain their punctuation; for a range, both printed endpoints link and all intervening numbers must exist. Missing numbers remain plain text with a `REFERENCE_UNRESOLVED` warning; ambiguous duplicate numbers are not linked and produce `REFERENCE_AMBIGUOUS`. External bibliographic links are untouched. Existing links, code, headings, math and reference entries are excluded from automatic linking. This is navigation, not bibliographic fact verification.
+
+### Sidebar-only article navigation
+
+An authored top-level `Contents` or `Table of contents` heading followed exclusively by local anchor navigation lists or paragraphs is suppressed in the published article and removed from the generated sidebar outline. The generated sidebar remains the sole article table of contents. Sections containing substantive prose or non-navigation links are retained to avoid deleting editorial content. All source Markdown remains unchanged.
+
+### Images and captions
+
+```markdown
+![Descriptive alternative text](/image/encyclopedia/example.jpg "Caption with attribution or context")
+```
+
+An image standing alone in its own paragraph becomes a responsive figure; its Markdown title becomes the caption. Inline images remain inline. Use a nonempty alt description and an existing root-relative raster asset under `/image/` (PNG, JPEG, WebP, GIF). Missing, case-mismatched, empty, oversized (>30 MB), symlinked or out-of-scope image assets fail the CLI build. Remote images, SVG, data URLs, raw HTML and traversal are not allowed. File existence and size are checked, not image decoding or licensing. Authors remain responsible for rights, attribution and accurate captions. No assets are bundled by this release.
+
+### Mathematical notation
+
+```markdown
+Inline: $E = mc^2$ or \(a+b\).
+
+$$
+\frac{d}{dx}x^n = nx^{n-1}
+$$
+```
+
+Both dollar and LaTeX-style delimiters are supported. Standalone `$$` or `\[` display blocks should close on their own line. KaTeX typesets with trust disabled, bounded macro expansion and size, and strict parsing. Unsupported or malformed recognized TeX blocks rendering; use fenced code for literal TeX and escape dollar signs when necessary. Native MathML requires a current compatible browser; inspect formulas in print as well as screen. Default non-MEPS renderer consumers retain legacy escaped math and image-disabled behavior unless `features.presentation` is explicitly enabled; KaTeX must now be installed for all imports of the central renderer.
+
+## 7. Acceptance tests and milestone lock
 
 ```powershell
-node --test .\tools\encyclopedia-publisher\tests\core.test.mjs
-node --test .\tools\encyclopedia-publisher\tests\website-renderer.test.mjs
-node --test .\tools\encyclopedia-publisher\tests\acceptance.test.mjs
+node --test .\tools\encyclopedia-publisher\tests\*.test.mjs
 ```
 
-Core tests use isolated temporary directories, including overwrite protection, case collision, symlink/junction checks, UTF-8 and failure recovery. The acceptance suite additionally requires the actual renderer and dependencies; it checks YAML, unsupported image and HTML syntax, unsafe links, metadata escaping, outlines, actual fixture content and repository article source integrity. Run the real article dry run and preview even after the suite passes. Review browser rendering of biography tables, references, one title, table-of-contents links, header, footer, breadcrumbs, bottom navigation, light/dark themes and mobile width. Inspect network errors. Verify the article's pre/post SHA-256 and ensure `git status --short` shows only intended software/dependency changes.
+Previous v0.3.1 packaging verification: 38/38 dependency-free tests passed in Node.js 22.16.0 on Linux (34 previous and four new regression tests). All `.mjs` syntax checks passed. The original Otis Redding Markdown was also processed with a Python Markdown-it-compatible parser and HTML tree adapter invoking the actual JavaScript presentation transformations: one authored Contents section removed, 49 reference targets, 83 citation links, zero citation diagnostics. This is a transformation check, not full production-renderer integration. The full real-renderer suite and browser acceptance still require the Windows repository and its npm dependencies; no additional packages are required. The exact Otis Redding legacy Markdown is included only as a test fixture, with a new real-renderer integration test. Verify article and bottom nav alignment, sidebar contents, full-width tables, citation jumps and external source links after rebuilding. Confirm no production HTML or source Markdown changed. Review `git status --short`.
 
-Acceptance is not complete until schema reconciliation, both suites, preview inspection and source preservation pass. Archive the verified project, relevant root npm manifests/lockfile, the website renderer and applicable npm dependency licenses, and README on your external backup drive (choose its actual drive letter). Do not advance to v0.2.0 until the gate is accepted.
+After successful local tests, reconcile the approved metadata standard, document acceptance, commit intended changes and preserve v0.4.0 on the external backup drive with the root manifests and README. Preview-only status is unchanged. No Netlify configuration, production publishing, site-wide search or metadata standard is modified.
 
-## 5. Internal layout
+## 8. Maintenance inventory
 
-```text
-tools/encyclopedia-publisher/
-  README.md
-  config.json
-  build.mjs
-  preview.mjs
-  src/       config, paths, discovery, metadata, rendering, template,
-             validation, output ownership, diagnostics and reporting
-  templates/article.html
-  tests/core.test.mjs
-  tests/website-renderer.test.mjs
-  tests/acceptance.test.mjs
-  tests/fixtures/cab-calloway-legacy.md
-component/encyclopedia/article.css
-component/mgu-markdown-renderer.mjs
+`build.mjs` is the CLI; `src/batch.mjs` coordinates discovery, preparation and promotion; `src/output.mjs` owns output integrity and the shared lock; `src/report.mjs` emits individual and batch reports. `preview.mjs` exposes the local collection review interface. `src/presentation.mjs` owns section IDs, explicit cross-reference rewriting, figures and citations. The other modules retain their existing parser, rendering, template and validation responsibilities. Tests are in `tests/`. `src/collection.mjs` manages directory paths and membership, public-format catalog, date register, private manifest and rollback of caught collection write failures. `templates/directory.html` reuses the shared shell. The shared component and scoped stylesheet remain at their existing canonical locations, not duplicated beneath the publisher.
+
+## 9. v0.4.0 collection workflow
+
+**Start with a subject collection.** The existing `--folder` and `--source` modes are article-only; once a source has a collection-manifest record, rebuild it using `--collection` on its containing directory instead. This prevents article-only builds from bypassing the manifest's ownership hash. Preview with `--collection` to see directory pages. No Git push or deployment is required.
+
+```powershell
+Set-Location C:\MGU
+$folder = 'library/encyclopedia/biographies/entertainment-figures'
+node .\tools\encyclopedia-publisher\build.mjs --collection $folder --dry-run
+if ($LASTEXITCODE -ne 0) { throw 'Collection validation failed.' }
+node .\tools\encyclopedia-publisher\build.mjs --collection $folder
+if ($LASTEXITCODE -ne 0) { throw 'Collection preview build failed.' }
+node .\tools\encyclopedia-publisher\preview.mjs --collection $folder
 ```
 
-The page template uses `/component/lib.css`, the existing header/footer loaders and `main.js`, and `/component/bottom-nav-loader.js`. Shared assets are not duplicated or modified by the build. All new CSS is scoped to the Encyclopedia article layout. The publisher is ESM, uses the central renderer's `outline` and `headingIds` options, and derives the source path and canonical identity without maintaining per-article JSON.
+At `http://127.0.0.1:4173/`, an authored and generated scope index opens if present, otherwise the review list opens. `/__meps-review` always opens the review list. Stop and restart the server after changes; it is a snapshot.
 
-## 6. Failure policy and known restrictions
+### Markdown-authored directory pages
 
-- The CLI accepts only one explicitly named, repository-relative lowercase kebab-case Markdown article under `library/encyclopedia/`. Directory indexes, legacy content roots, drafts, documentation and other excluded areas are rejected. This first-release naming constraint is intentionally narrow; it must be revisited if the real collection needs exceptions. No recursive scan or production write flag exists.
-- YAML is parsed with unique keys and safe core schema. Aliases and custom tags are rejected; only provisional known fields are consumed. No source files are rewritten; no publication date is invented. Legacy classification labels remain in the article; subject tags are recovered when possible.
-- Raw HTML and Markdown images in article prose are rejected, including reference-style images. Code examples remain valid. Math presentation and durable heading anchors are deferred. The renderer's 200,000 UTF-16 code-unit body limit applies. Literal links are preserved after scheme validation; complete cross-site link verification is deferred.
-- Generated preview files carry a source identity and SHA-256 marker; unowned or externally edited files are never overwritten. The marker is an accidental-edit guard, not an authentication mechanism. A write lock and same-filesystem staging protect normal local concurrent builds; do not manually edit/move directories while running a build. A failed validated write should preserve the earlier preview. After an interrupted build, inspect and manually remove a stale `.write-lock` directory only after confirming no writer is active.
-- The publisher and preview workspace must be excluded from public deployment, and internal documents must not be served merely because they are in a repository. A Git ignore rule is not a deployment exclusion. Review Netlify's actual publish configuration before deploying or committing these internal directories to any public source repository. No deployment configuration is changed by this release.
+Create `index.md` only in directories whose migration you intend to review; this archive creates no live or source indexes. Example for the entertainment collection:
 
-## 7. Next release
+```markdown
+---
+title: Entertainment Figures
+description: Biographies of figures in entertainment and the performing arts.
+---
+# Entertainment Figures
 
-v0.2.0 adds safe batch discovery and generation after v0.1.0 acceptance. The later global search, catalog and generated directory systems remain outside this release. Preserve the verified baseline before developing those features.
+This collection covers the lives and work of influential entertainment figures.
+```
 
-## Presentation refinement: opening overview
+A directory requires the explicit YAML title; a leading H1, if present, must match. The introduction and authored links are rendered, followed by generated direct child article and directory links (a child directory must itself have a valid `index.md`). Titles sort by `en-US`, case-insensitive, with a source-path tie-breaker. Directory routes end in `/`; the `.html` route is also available in preview. No descendant articles are duplicated in the parent's generated list. The directory template preserves the shared MGU shell and approved width; directory entries are not an article table of contents. The introduction is not altered to remove manually authored links.
 
-When the article starts with unheaded prose (after the leading H1 is moved to the hero), MEPS inserts an H2 Overview in generated HTML and the corresponding TOC entry. Existing opening headings are retained, and source Markdown is not edited. The heading inherits the existing article H2 accent CSS. The hero subtitle is the authored YAML `description`; legacy articles without a description have no subtitle until the author adds one. No summary is invented. The renderer and shared CSS are unchanged. This patch assumes the previous v0.1.0 renderer and presentation corrections are installed.
+### Migration review
+
+`MIGRATION comparison-required` means both a live `index.html` and a candidate from `index.md` exist. Compare the files manually, retain special introductions, curated links, and institutional navigation, and approve the migration separately. The diagnostic includes the legacy SHA-256 and preview path. `legacy-index-protected` means the existing index has no Markdown counterpart; `missing-index-source` means neither exists. Missing indexes are reported, not synthesized. A new directory candidate is not a migration approval. No existing live HTML is overwritten or adopted; production migration is deliberately not implemented. For example, after building, use VS Code's diff view if available:
+
+```powershell
+code --diff "$folder/index.html" ".mgu-build/encyclopedia/preview/$folder/index.html"
+```
+
+### Global catalog
+
+Only a successful **full-root** collection build creates the one public-format catalog, isolated in preview. Partial collections do not replace it, and mark an existing full catalog stale. A full-root dry run is recommended before writing; the 128 MiB prepared HTML limit still applies. If exceeded, subject previews remain supported, but global catalog generation requires a later scalable build implementation.
+
+```powershell
+$root = 'library/encyclopedia'
+node .\tools\encyclopedia-publisher\build.mjs --collection $root --dry-run
+if ($LASTEXITCODE -ne 0) { throw 'Full collection validation failed.' }
+node .\tools\encyclopedia-publisher\build.mjs --collection $root
+if ($LASTEXITCODE -ne 0) { throw 'Full collection build failed.' }
+Get-Content '.mgu-build/encyclopedia/preview/library/encyclopedia/data/article-catalog.json' -Raw | ConvertFrom-Json | Select-Object schemaVersion,@{Name='ArticleCount';Expression={$_.articles.Count}}
+node .\tools\encyclopedia-publisher\preview.mjs --collection $root
+```
+
+Catalog URL: `http://127.0.0.1:4173/library/encyclopedia/data/article-catalog.json`. Restart after a rebuild. Only a full-root collection preview serves a non-stale catalog whose source set and hashes match at startup and whose own output hash matches. The catalog is not a full-text search index. Schema version 1: `articles[]` records contain `id`, `title`, `description`, `contentType`, `language`, `tags`, `hierarchy`, `canonicalUrl`, `uploaded`, `updated`. Unknown optional fields are null/empty; only operator-verified dates appear in catalog dates. No source bodies, absolute paths, diagnostics, private state, or rendered HTML. Catalog records are validated preview candidates, not evidence of public publication. Review `SCHEMA_PENDING` and all warnings before production use.
+
+### Private manifest and dates
+
+`.mgu-build/encyclopedia/state/build-manifest.json` is durable, private state. It records identity, source/output paths, source/editorial/output hashes, directory membership hash, preview ownership, source-declared and verified dates, evidence, and build fingerprints. Back it up outside the repository together with the optional date register; do not treat it as disposable preview cache. No date is set to the day of a preview build. A CSS or template change never advances a date. Editorial changes also do not establish an updated publication date until verified release evidence exists. Existing source-declared dates remain visibly distinct in state; the catalog emits only verified dates. If a verified date conflicts with a declared one, the build fails for reconciliation. A verified date can supply a missing page footer date. A subsequent build preserves previously recorded verified dates even if the register is absent. Do not invent evidence or dates for older articles.
+
+To enter **independently verified** historical publication dates, manually create `.mgu-build/encyclopedia/state/verified-publication-dates.json` with the following schema, replacing the illustrative path/dates/evidence with actual reviewed records. Null is allowed for unknown dates. The example is not an actual publication claim and is not installed by the ZIP.
+
+```json
+{
+  "schemaVersion": 1,
+  "records": {
+    "library/encyclopedia/biographies/example.md": {
+      "uploaded": "2025-01-01",
+      "updated": null,
+      "evidence": "Replace with a specific verified release or archive record"
+    }
+  }
+}
+```
+
+The operator verifies evidence; the tool validates date format, ordering and conflict rules, not historical truth. Explicit register entries supersede earlier verified state. Restore a missing manifest from backup rather than guessing publication history. A surviving catalog without matching state is protected from overwrite. Removed source records remain in private state and no stale outputs are deleted; they are omitted from a freshly generated catalog. Rebuild parent collections after changes to child membership. State and reports must remain outside the deployed tree; confirm actual deployment exclusions separately before v1.0.0.
+
+Collection promotion uses the existing write lock, rechecks inputs and membership, stages all changes, and attempts rollback on caught write failures. This is not crash-safe multi-file transactionality: a power loss or process kill can leave an incomplete build. Inspect leftover staging directories and restore backed-up state before resuming. Never edit sources or generated outputs while building. If a managed output hash differs, investigate and move the conflicting preview aside only after preserving it; do not delete the manifest merely to bypass a conflict.
+
+## 10. v0.4.0 acceptance
+
+Dependency-free tests: **52/52 passed** under Node.js 22.16.0 on Linux, including directory membership, escaping, global/partial catalog, date retention, ownership, input changes and rollback tests. All JavaScript files are syntax-checked. Full-suite execution here was blocked at module loading by unavailable `yaml` and `markdown-it` dependencies; the actual Windows root dependencies and shared assets are required. No browser acceptance or production verification has been performed. Run the existing complete test suite in C:\MGU before locking this milestone. No new packages are introduced.
+
+Local acceptance: test a subject folder with and without an authored index; confirm the legacy index and Markdown hashes remain unchanged, directory links open, catalog is sorted and contains no private state, prior article citation jumps and layout still work, and a dry run does not modify outputs. Confirm the global catalog remains isolated and date register is not deployed. After acceptance, preserve the release and private state on your external backup drive before v0.5.0 (site-wide search).

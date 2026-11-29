@@ -1,6 +1,5 @@
 # Dinah Washington
 
-**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Dinah Washington (August 29, 1924 – December 14, 1963), born Ruth Lee Jones, was an American singer, pianist and recording artist whose work connected gospel, blues, swing, modern jazz, rhythm and blues (R&B) and mainstream popular music. Born in Tuscaloosa, Alabama, and raised in Chicago, Illinois, she developed her musical abilities in African American churches before entering the orchestra of Lionel Hampton during the Second World War. Her early recordings established her as a powerful blues interpreter; her subsequent association with Mercury Records produced a substantial body of popular singles, jazz albums and orchestral ballads. She became widely known as the Queen of the Blues, although her artistic practice extended well beyond that designation. Her recording of “What a Diff'rence a Day Makes” in 1959 won a Grammy Award for Best Rhythm & Blues Performance, while her 1960 duets with Brook Benton reached both R&B and mainstream popular audiences. Washington's distinctive articulation, rhythmic precision and command of the emotional implications of a lyric helped shape the development of postwar American vocal music. Her later influence extended into soul, jazz and popular singing, and she was inducted into the Rock & Roll Hall of Fame in 1993.[1][2][3][4]
 

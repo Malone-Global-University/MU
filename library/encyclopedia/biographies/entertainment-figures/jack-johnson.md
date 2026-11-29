@@ -1,6 +1,5 @@
 # Jack Johnson (1878–1946)
 
-**MGU Encyclopedia — Biographies — Entertainment Figures**
 
 John Arthur “Jack” Johnson, also identified in biographical sources as Arthur John Johnson (March 31, 1878 – June 10, 1946), was an American professional boxer, entertainer, nightclub proprietor and inventor. Known as the Galveston Giant, he became the first African American world heavyweight boxing champion by defeating Tommy Burns in Sydney, Australia, on December 26, 1908. He held the championship until his defeat by Jess Willard in Havana, Cuba, on April 5, 1915.
 

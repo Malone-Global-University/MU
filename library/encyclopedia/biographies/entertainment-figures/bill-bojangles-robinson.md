@@ -1,6 +1,5 @@
 # Bill “Bojangles” Robinson
 
-**Malone Global University | MGU Encyclopedia | Biographies | Entertainment Figures**
 
 Bill “Bojangles” Robinson (May 25, 1878 – November 25, 1949) was an American tap dancer, actor, singer and vaudeville entertainer who became one of the most prominent African American performers of the first half of the twentieth century. His distinctive upright carriage, economical movement, rhythmically exact footwork and celebrated staircase routine helped transform tap dancing into a major attraction in American popular entertainment. Following decades of work in traveling shows and vaudeville, Robinson achieved Broadway prominence in *Blackbirds of 1928* and subsequently became internationally recognizable through Hollywood films, particularly his appearances with Shirley Temple. His final feature, *Stormy Weather* (1943), presented him as the central figure in a musical history of Black American entertainment.
 

@@ -4,9 +4,10 @@
  * Returns HTML fragments, not complete website pages. No filesystem or DOM access.
  */
 import MarkdownIt from 'markdown-it';
+import katex from 'katex';
 
 export const RENDERER_NAME = 'mgu-website-markdown-renderer';
-export const RENDERER_VERSION = '1.0.0';
+export const RENDERER_VERSION = '1.1.0';
 export const MAX_SOURCE_LENGTH = 200_000;
 const cache = new Map();
 
@@ -16,9 +17,12 @@ export function safeHref(url) {
     (!/^[a-z][a-z0-9+.-]*:/i.test(url) || /^(https?:|mailto:)/i.test(url));
 }
 
-// Preserve TeX as escaped source, rather than interpreting it as Markdown.
-// Typesetting is deliberately left to a future website presentation component.
-function installMathSource(parser) {
+// Only same-site, explicitly rooted raster images; no remote or executable assets.
+export function safeImage(url) {
+  return typeof url === 'string' && url.startsWith('/image/') && /^\/image\/(?:[a-z0-9_-]+\/)*[a-z0-9_-][a-z0-9_.-]*\.(?:png|jpe?g|webp|gif)$/i.test(url) && !url.includes('..');
+}
+// Preserve the legacy source-only mode; presentation mode renders native MathML.
+function installMathSource(parser, typeset = false) {
   const escaped = (s, pos) => {
     let n = 0;
     while (pos > 0 && s[--pos] === '\\') n++;
@@ -90,6 +94,11 @@ function installMathSource(parser) {
     const block = t.type === 'mgu_math_block';
     const tag = block ? 'div' : 'span';
     t.attrSet('class', block ? 'mgu-math-source mgu-math-block' : 'mgu-math-source mgu-math-inline');
+    if (typeset) {
+      t.attrSet('class', block ? 'mgu-math mgu-math-block' : 'mgu-math mgu-math-inline');
+      const math = katex.renderToString(t.content, {output:'mathml', displayMode:block, throwOnError:true, trust:false, strict:'error', maxExpand:1000, maxSize:20});
+      return `<${tag}${self.renderAttrs(t)}>${math}</${tag}>${block ? '\n' : ''}`;
+    }
     const content = t.markup + (block ? '\n' : '') + t.content + (block ? '\n' : '') + t.meta.close;
     return `<${tag}${self.renderAttrs(t)}>${parser.utils.escapeHtml(content)}</${tag}>${block ? '\n' : ''}`;
   };
@@ -100,7 +109,8 @@ function installMathSource(parser) {
 function getParser(features = {}, inspection = false) {
   const keys = ['tables', 'fences', 'strikethrough', 'math'];
   const enabled = keys.map(k => features[k] !== false);
-  const key = `${inspection}:${enabled.map(Number).join('')}`;
+  const presentation = features.presentation === true;
+  const key = `${inspection}:${enabled.map(Number).join('')}:${presentation}`;
   if (cache.has(key)) return cache.get(key);
   const parser = new MarkdownIt('commonmark', {
     html: inspection, linkify: false, typographer: false, breaks: false, maxNesting: 20
@@ -108,12 +118,21 @@ function getParser(features = {}, inspection = false) {
   for (const [i, rule] of ['table', 'fence', 'strikethrough'].entries()) {
     if (enabled[i]) parser.enable(rule); else parser.disable(rule);
   }
-  if (enabled[3]) installMathSource(parser);
+  if (enabled[3]) installMathSource(parser, presentation);
   if (inspection) {
     // Recognize prohibited syntax and report it rather than hiding it as text.
     parser.validateLink = () => true;
   } else {
-    parser.disable('image');
+    if (!presentation) parser.disable('image');
+    else {
+      const originalImage = parser.renderer.rules.image;
+      parser.renderer.rules.image = (tokens, i, options, env, self) => {
+        const t = tokens[i];
+        if (!safeImage(t.attrGet('src')) || !headingText(t)) throw new Error('Image requires a descriptive alt text and approved /image/ raster path.');
+        t.attrSet('loading','lazy'); t.attrSet('decoding','async');
+        return originalImage(tokens,i,options,env,self);
+      };
+    }
     const originalValidate = parser.validateLink.bind(parser);
     parser.validateLink = url => safeHref(url) && originalValidate(url);
     for (const [rule, fallback] of [['link_open', '<span class="preview-link">'], ['link_close', '</span>']]) {
@@ -134,7 +153,10 @@ export function inspectMarkdown(source, { features = {} } = {}) {
   const error = (code, message) => diagnostics.push({severity:'error', code, message});
   const visit = tokens => {
     for (const t of tokens) {
-      if (t.type === 'image') error('UNSUPPORTED_CONTENT', 'Embedded Markdown images are not supported by this release.');
+      if (t.type === 'image') {
+        if (!features.presentation) error('UNSUPPORTED_CONTENT', 'Images require presentation mode.');
+        else if (!safeImage(t.attrGet('src')) || !headingText(t)) error('UNSAFE_IMAGE', 'Image requires descriptive alt text and an approved /image/ raster path.');
+      }
       if (t.type === 'html_block' || t.type === 'html_inline') error('UNSUPPORTED_CONTENT', 'Raw HTML in article prose is not supported. Use fenced examples for literal HTML.');
       if (t.type === 'link_open' && !safeHref(t.attrGet('href'))) error('UNSAFE_LINK', 'Disallowed hyperlink scheme or characters.');
       if (t.children) visit(t.children);
@@ -164,7 +186,7 @@ export function renderMarkdown(source, { inertLinks = false, sourceMap = false, 
     let math = false;
     const findMath = list => list.some(t => t.type === 'mgu_math_inline' || t.type === 'mgu_math_block' || (t.children && findMath(t.children)));
     math = findMath(tokens);
-    if (math) diagnostics.push({severity:'warning', code:'MATH_SOURCE_ONLY', message:'TeX is preserved safely; mathematical typesetting is not enabled.'});
+    if (math && !features.presentation) diagnostics.push({severity:'warning', code:'MATH_SOURCE_ONLY', message:'TeX is preserved safely; mathematical typesetting is not enabled.'});
     for (let i = 0; i < tokens.length; i++) {
       const t = tokens[i];
       if ((outline || headingIds) && t.type === 'heading_open' && Array.isArray(t.map)) {

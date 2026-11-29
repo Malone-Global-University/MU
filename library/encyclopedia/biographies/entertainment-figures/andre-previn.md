@@ -1,7 +1,5 @@
 # André Previn
 
-*MGU Encyclopedia — Biographies — Entertainment Figures*
-
 **André Previn** (April 6, 1929 or 1930 – February 28, 2019) was a German-born American pianist, composer, arranger, orchestrator and conductor whose career encompassed the Hollywood studio system, modern jazz, international symphony orchestras, chamber music, musical theater and opera. A Jewish refugee from Nazi Germany, Previn became a professional musician in California while still in his teens. He received his first Academy Award nomination for the musical biography *Three Little Words* (1950) and ultimately won four Academy Awards for film scoring. His subsequent appointments with major orchestras, particularly the London Symphony Orchestra, established a second public identity as a classical conductor. Throughout these transitions he continued to play the piano, record jazz and compose original music.
 
 Previn's historical importance rests not simply on the number of musical occupations he pursued, but on his ability to transfer knowledge among them. Film production taught him to organize large ensembles under commercial constraints; jazz demanded harmonic fluency and immediate musical invention; conducting required attention to inherited scores and institutional leadership; composition allowed him to create works independent of the film studio. His career also illustrates the difficulties faced by artists who challenge the conventional distinction between popular and concert music.

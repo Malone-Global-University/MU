@@ -3,32 +3,69 @@ import {discover} from './src/discover.mjs';
 import {requireCondition as check} from './src/errors.mjs';
 import fs from 'node:fs/promises';
 import {preflight,writePreview} from './src/output.mjs';
-import {report} from './src/report.mjs';
-const usage='Usage: node tools/encyclopedia-publisher/build.mjs --source library/encyclopedia/path/article.md [--dry-run]';
+import {report,reportBatch} from './src/report.mjs';
+import {prepareBatch,commitBatch} from './src/batch.mjs';
+import {prepareCollection,commitCollection,directoryLinks,reconcileDates,readState} from './src/collection.mjs';
+const usage='Usage: node tools/encyclopedia-publisher/build.mjs (--source <article.md> | --folder <subject-directory> | --collection <subject-directory>) [--dry-run]';
 try{
   const args=process.argv.slice(2);
   if(args.length===1&&args[0]==='--help'){console.log(usage);process.exit(0);}
-  let source,dryRun=false;
+  let source,folder,collection,dryRun=false;
   for(let i=0;i<args.length;i++){
     if(args[i]==='--source'&&!source){source=args[++i];check(source&&!source.startsWith('--'),'CLI_INVALID',usage);}
+    else if(args[i]==='--folder'&&!folder){folder=args[++i];check(folder&&!folder.startsWith('--'),'CLI_INVALID',usage);}
+    else if(args[i]==='--collection'&&!collection){collection=args[++i];check(collection&&!collection.startsWith('--'),'CLI_INVALID',usage);}
     else if(args[i]==='--dry-run'&&!dryRun)dryRun=true;
     else check(false,'CLI_INVALID',usage);
   }
-  check(source,'CLI_INVALID',usage);
+  check([source,folder,collection].filter(Boolean).length===1,'CLI_INVALID',usage);
   const c=await loadConfig();
   const {parseSource,normalizeMetadata}=await import('./src/metadata.mjs');
   const {loadRenderer,renderArticle}=await import('./src/render.mjs');
   const {assemble}=await import('./src/template.mjs');
-  const {validatePage,validateAssets}=await import('./src/validate.mjs');
+  const {validatePage,validateAssets,validateArticleImages}=await import('./src/validate.mjs');
   const renderer=await loadRenderer(c);
   await validateAssets(c);
-  const input=await discover(source,c);
-  const {text,...context}=input;
-  const normalized=normalizeMetadata(parseSource(text),context);
-  const rendered=renderArticle(normalized.record,renderer);
-  const html=await assemble(rendered);validatePage(html,rendered);
-  await preflight(c,rendered.record);
-  check(sha256(await fs.readFile(input.absolute))===input.sourceHash,'SOURCE_CHANGED','Source changed during build; retry.');
-  const output=dryRun?{}:await writePreview(c,rendered.record,html);
-  report({record:rendered.record,diagnostics:[...normalized.diagnostics,...rendered.diagnostics],dryRun,...output});
+  async function prepare(input,previous,approved,members=null){
+    const {text,...context}=input;
+    const parsed=parseSource(text);
+    const normalized=normalizeMetadata(parsed,context);
+    normalized.record.editorialHash=sha256(JSON.stringify({body:parsed.body,metadata:Object.fromEntries(Object.entries(parsed.rawMetadata).filter(([k])=>!['uploaded','updated'].includes(k)).sort(([a],[b])=>a<b?-1:a>b?1:0))}));
+    if(members!==null)check(normalized.record.title,'METADATA_REQUIRED','Directory index.md requires YAML title.');
+    const dates=collection?reconcileDates(normalized.record,previous,approved):null;
+    const rendered=renderArticle(normalized.record,renderer);
+    await validateArticleImages(c,rendered);
+    if(members!==null){
+      rendered.html+=directoryLinks(members);
+      rendered.toc.push({level:2,id:'meps-directory-entries',text:'Directory entries'});
+    }
+    const forTemplate=dates?{...rendered,record:{...rendered.record,uploaded:dates.verifiedDates.uploaded??rendered.record.uploaded,updated:dates.verifiedDates.updated??rendered.record.updated}}:rendered;
+    const html=await assemble(forTemplate);validatePage(html,rendered);
+    return {record:rendered.record,html,diagnostics:[...normalized.diagnostics,...rendered.diagnostics]};
+  }
+  if(collection){
+    const plan=await prepareCollection(c,collection,prepare,(input,members,previous,approved)=>prepare(input,previous,approved,members));
+    for(const x of plan.excluded)if(!x.path.endsWith('/index.md'))console.log(`SKIP ${x.path}: ${x.reason}`);
+    for(const m of plan.migration)console.log(`MIGRATION ${m.status}: ${m.directory}${m.legacyHash?` | legacy SHA-256 ${m.legacyHash}`:''}${m.previewPath?` | candidate ${m.previewPath}`:''}`);
+    for(const p of plan.plans){console.log(`VALIDATED ${p.record.sourcePath} -> ${p.record.previewPath}`);for(const d of p.diagnostics)console.log(`  ${d.severity.toUpperCase()} ${d.code??'RENDERER'}: ${d.message}`);}
+    for(const e of plan.errors)console.error(`FAIL ${e.path} [${e.code}]: ${e.message}`);
+    console.log(`Collection: ${plan.plans.length} validated page(s); global catalog: ${plan.global?'requested':'not generated for a partial scope'}.`);
+    if(plan.errors.length)process.exitCode=1;else if(dryRun)console.log('PASS: no files written.');else{const result=await commitCollection(c,plan);console.log(`PASS: ${result.written} files written (isolated preview and private state). No production files changed.`);}
+  }else if(folder){
+    const state=(await readState(c)).state;
+    const batch=await prepareBatch(c,folder,async input=>{check(!state.records[input.sourcePath],'COLLECTION_MANAGED','Use --collection for this manifest-managed article.');return prepare(input);});
+    let result={completed:[],error:null};
+    if(!dryRun&&!batch.errors.length){try{result=await commitBatch(c,batch);}catch(e){result.error={path:batch.scope,code:e.code??'BUILD_FAILED',message:e.message};}}
+    reportBatch(batch,result,dryRun);
+    if(batch.errors.length||result.error)process.exitCode=1;
+  }else{
+    const input=await discover(source,c);
+    const state=(await readState(c)).state;
+    check(!state.records[input.sourcePath],'COLLECTION_MANAGED','Use --collection on the containing folder for this manifest-managed article.');
+    const plan=await prepare(input);
+    await preflight(c,plan.record);
+    check(sha256(await fs.readFile(input.absolute))===input.sourceHash,'SOURCE_CHANGED','Source changed during build; retry.');
+    const output=dryRun?{}:await writePreview(c,plan.record,plan.html);
+    report({record:plan.record,diagnostics:plan.diagnostics,dryRun,...output});
+  }
 }catch(e){console.error(`FAIL ${e.code??'BUILD_FAILED'}: ${e.message}`);process.exitCode=1;}

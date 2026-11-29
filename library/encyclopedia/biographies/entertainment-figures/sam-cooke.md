@@ -1,6 +1,5 @@
 # Sam Cooke
 
-**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Samuel Cook (January 22, 1931 – December 11, 1964), known professionally as Sam Cooke, was an American singer, songwriter, producer and music entrepreneur who helped establish soul music as a major tradition of American popular culture. Raised in Chicago after his family's migration from Mississippi, Cooke first achieved national recognition with the gospel group the Soul Stirrers before entering secular music. His recordings “You Send Me,” “Chain Gang,” “Bring It On Home to Me” and “A Change Is Gonna Come” illustrate his integration of gospel-derived vocal technique, popular songwriting and rhythm and blues. Through Kags Music and SAR Records, he pursued greater participation in the economics of music production and supported other performers. His civil rights anthem and his premature death at age thirty-three became central elements of his public legacy.[1][2][6][32]
 
