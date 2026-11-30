@@ -81,7 +81,7 @@ The analytical task therefore required attention to both sides of the balance sh
 
 Graham also distinguished recorded facts from assumptions about the future. An annual report might establish that a corporation had earned a particular amount in the previous year; it could not establish that the same earnings would recur indefinitely. The analyst's function was to determine which evidence was representative, what could reasonably be inferred from it, and what remained uncertain.
 
-For example, a profitable company reporting $10 million in net income might have benefited from a $6 million nonrecurring asset-sale gain. Treating all $10 million as sustainable operating income could overstate the earnings base used in valuation. A different company reporting a temporary loss might possess durable assets or operations whose long-term economic position was stronger than its latest accounts suggested.
+For example, a profitable company reporting \$10 million in net income might have benefited from a $6 million nonrecurring asset-sale gain. Treating all $10 million as sustainable operating income could overstate the earnings base used in valuation. A different company reporting a temporary loss might possess durable assets or operations whose long-term economic position was stronger than its latest accounts suggested.
 
 Graham's method was not the invention of corporate accounting, bond analysis, or financial arithmetic. Those disciplines predated him. His contribution was to bring existing analytical practices into a coherent investment framework that explicitly addressed price, claim priority, uncertainty, and protection of capital. [5, 6, 10]
 
@@ -237,7 +237,7 @@ $$
 MOS=\frac{V-P}{V}\times100\%
 $$
 
-where $V$ is estimated intrinsic value and $P$ is market price. If a conservative value estimate is $60 per share and the purchase price is $36, the calculated discount is 40 percent. The possible gain if price eventually reaches that estimate is instead $(60-36)/36=66.7\%$. The discount to value and the upside from price use different denominators and should not be confused.
+where $V$ is estimated intrinsic value and $P$ is market price. If a conservative value estimate is \$60 per share and the purchase price is \$36, the calculated discount is 40 percent. The possible gain if price eventually reaches that estimate is instead $(60-36)/36=66.7\%$. The discount to value and the upside from price use different denominators and should not be confused.
 
 | Estimated value | Purchase price | Discount to estimated value |
 |---:|---:|---:|
