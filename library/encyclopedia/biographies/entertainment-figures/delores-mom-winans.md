@@ -1,5 +1,5 @@
 ---
-title: Delores "Mom" Winans
+title: Delores “Mom” Winans
 description: American gospel singer, pianist, recording artist, and matriarch of the Winans musical family.
 type: biography
 ---

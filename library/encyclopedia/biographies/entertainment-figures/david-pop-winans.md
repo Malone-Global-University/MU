@@ -1,5 +1,5 @@
 ---
-title: David "Pop" Winans Sr.
+title: David “Pop” Winans Sr.
 description: American gospel singer, church minister, music manager, recording artist, and patriarch of the Winans gospel music family.
 type: biography
 ---
