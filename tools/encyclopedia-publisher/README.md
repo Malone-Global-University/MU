@@ -27,12 +27,13 @@ Markdown remains the authoritative source. Neither the build nor the preview ser
 
 ## 2. Upgrade and dependencies
 
-Extract the v0.8.0 corrected ZIP outside `C:\MGU`, then run the guarded installer from the extracted directory. It checks the supplied v0.7.0 baseline or the earlier v0.8.0 candidate, backs up the application, and copies only publisher files. It does not modify article Markdown or existing HTML.
+This full v0.8.0 application refresh is based on the installed Windows publisher. Stop running MEPS processes, extract the ZIP outside `C:\MGU`, and run the included installer from the extracted directory. It backs up the publisher directory, copies only publisher files, and does not require historical file hashes or a README match. It does not modify articles, shared components, npm files, previews or private state.
 
 ```powershell
-Set-Location "$HOME\Downloads\meps-v0.8.0-corrected"
-.\install-meps-v0.8.0.ps1 -Root 'C:\MGU'
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\install-meps-v0.8.0.ps1 -Root 'C:\MGU'
 ```
+
+The acceptance refresh updates legacy tests to the v0.8.0 policy and corrects runtime version labels. No rendering, diagnostics, recovery or publication logic is changed. The full Windows regression suite and browser inspection remain necessary for formal acceptance. The next incremental collection build may refresh fingerprints because publisher source files changed.
 
 Use the existing Node.js 22 environment and root dependencies `markdown-it@15.0.3`, `yaml@2.8.2`, `parse5@7.3.0`. The shared renderer is upgraded to v1.1.0 and now imports KaTeX. If a compatible KaTeX 0.16 release is already installed for the Markdown Editor, reuse it; otherwise install the pinned version from the repository root:
 

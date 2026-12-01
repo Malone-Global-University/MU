@@ -9,7 +9,7 @@ export const sha256 = bytes => createHash('sha256').update(bytes).digest('hex').
 export async function loadConfig() {
   const root = await fs.realpath(path.resolve(projectRoot,'../..'));
   const c = JSON.parse(await fs.readFile(path.join(projectRoot,'config.json'),'utf8'));
-  check(c.schemaVersion===1 && c.publicationMode==='preview' && c.sourceRoot==='library/encyclopedia' && c.previewRoot==='.mgu-build/encyclopedia/preview' && c.rendererPath==='component/mgu-markdown-renderer.mjs' && c.siteOrigin==='https://maloneuniversity.org' && c.rendererName==='mgu-website-markdown-renderer' && c.rendererVersion==='1.1.0', 'CONFIG_INVALID', 'Unsupported config or renderer identity. v0.4.0 is preview-only.');
+  check(c.schemaVersion===1 && c.publicationMode==='preview' && c.sourceRoot==='library/encyclopedia' && c.previewRoot==='.mgu-build/encyclopedia/preview' && c.rendererPath==='component/mgu-markdown-renderer.mjs' && c.siteOrigin==='https://maloneuniversity.org' && c.rendererName==='mgu-website-markdown-renderer' && c.rendererVersion==='1.1.0', 'CONFIG_INVALID', 'Unsupported config or renderer identity. v0.8.0 is preview-only.');
   await checkedPath(root,c.sourceRoot);
   await checkedPath(root,c.previewRoot,{missing:true});
   return {...c,root};
