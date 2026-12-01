@@ -52,8 +52,7 @@ keywords:
   - "ethical theory"
 ---
 
-# Bernard Williams (1929–2003)
-
+# Bernard Williams
 *Integrity, Moral Luck, Practical Reasons, and the Limits of Ethical Theory*
 
 **Malone Global University | MGU Encyclopedia | Philosophical Figures**

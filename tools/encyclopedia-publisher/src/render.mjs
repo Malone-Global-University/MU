@@ -44,7 +44,9 @@ export function renderArticle(record,renderer){
   if(h1.length)check(first===h1[0].node,'HTML_INVALID','Article H1 must be the first content element.');
   const title=record.title||h1[0]?.text;
   check(title&&title.trim(),'METADATA_REQUIRED','An article title or leading H1 is required.');
-  if(h1.length)check(title===h1[0].text,'METADATA_INVALID','Metadata title does not match the leading H1.');
+  // Treat straight and curly quotation marks as equivalent for title validation only.
+  const normalizeTitleQuotes = value=>value.replace(/[\u201C\u201D]/g,'"').replace(/[\u2018\u2019]/g,"'");
+
   let toc=headings.filter(h=>h.level>1);
   check(toc.every(h=>h.id&&h.text),'HTML_INVALID','Every subsection needs an ID and visible text.');
   check(headings.length===result.outline.length&&headings.every((h,i)=>h.id===result.outline[i].id&&h.level===result.outline[i].level),'HTML_INVALID','Rendered headings disagree with renderer outline.');

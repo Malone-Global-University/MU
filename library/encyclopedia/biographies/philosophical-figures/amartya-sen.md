@@ -54,7 +54,7 @@ keywords:
   - "Mahbub ul Haq"
 ---
 
-# Amartya Sen (1933– )
+# Amartya Sen
 
 *Social Choice, Human Capabilities, Freedom, and the Comparative Pursuit of Justice*
 
