@@ -6,6 +6,7 @@ import {preflight,writePreview} from './src/output.mjs';
 import {report,reportBatch} from './src/report.mjs';
 import {prepareBatch,commitBatch} from './src/batch.mjs';
 import {prepareCollection,commitCollection,directoryLinks,reconcileDates,readState} from './src/collection.mjs';
+import {ensureNoPending} from './src/recovery.mjs';
 const usage='Usage: node tools/encyclopedia-publisher/build.mjs (--source <article.md> | --folder <subject-directory> | --collection <subject-directory>) [--dry-run] [--incremental (collection only)]';
 try{
   const args=process.argv.slice(2);
@@ -22,6 +23,7 @@ try{
   check([source,folder,collection].filter(Boolean).length===1,'CLI_INVALID',usage);
   check(!incremental||collection,'CLI_INVALID','--incremental requires --collection.');
   const c=await loadConfig();
+  await ensureNoPending(c);
   const {parseSource,normalizeMetadata}=await import('./src/metadata.mjs');
   const {loadRenderer,renderArticle}=await import('./src/render.mjs');
   const {assemble}=await import('./src/template.mjs');

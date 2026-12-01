@@ -7,6 +7,7 @@ import {cacheFor,cachedPlan,possibleRenames} from './incremental.mjs';
 import {folderPath,prepareBatch,scanFolder} from './batch.mjs';
 import {decodeUTF8} from './discover.mjs';
 import {preflight,withWriteLock,ownedHTML,verifyOwned} from './output.mjs';
+import {ensureNoPending,promote} from './recovery.mjs';
 import {requireCondition as check} from './errors.mjs';
 const stateRoot='.mgu-build/encyclopedia/state';
 export const manifestPath=`${stateRoot}/build-manifest.json`;
@@ -53,6 +54,7 @@ async function fingerprints(c){
 }
 function err(p,e){return {path:p,code:e.code??'BUILD_FAILED',message:e.message};}
 export async function prepareCollection(c,folder,prepareArticle,prepareDirectory,{fingerprint=()=>fingerprints(c),incremental=false,validateImages=async()=>{}}={}){
+  await ensureNoPending(c);
   const old=await readState(c), register=await readDates(c), fp=await fingerprint();
   const dates={}, migration=[], dirs=[];
   const tryCache=async input=>{
@@ -106,6 +108,7 @@ export async function prepareCollection(c,folder,prepareArticle,prepareDirectory
 // All files are staged before promotion. Rollback restores earlier bytes on caught I/O failures;
 // process termination/power loss still requires inspection and recovery (v0.6).
 export async function commitCollection(c,batch){check(!batch.errors.length,'BATCH_INVALID','Collection validation failed; no writes.');return withWriteLock(c,async()=>{
+  await ensureNoPending(c);
   check(hash(await readOptional(c,manifestPath))===batch.manifestOldHash&&hash(await readOptional(c,datesPath))===batch.registerHash,'STATE_CHANGED','State or verified date register changed; rebuild.');
   check(json(await batch.fingerprint())===json(batch.fp),'SOURCE_CHANGED','Build dependencies changed; rebuild.');
   const scan=await scanFolder(batch.scope,c);check(!scan.errors.length&&json(scan.sources.map(r=>r.sourcePath))===json(batch.sourceList),'SOURCE_CHANGED','Collection membership changed; rebuild.');
@@ -127,11 +130,6 @@ export async function commitCollection(c,batch){check(!batch.errors.length,'BATC
   }
   if(batch.catalog!==null){const rel=`${c.previewRoot}/${catalogPath}`,before=await readOptional(c,rel);check(hash(before)===batch.catalogOldHash,'OUTPUT_UNOWNED','Catalog changed after validation.');addChange(rel,before,batch.catalog);}
   addChange(manifestPath,await readOptional(c,manifestPath),batch.manifest);
-  const staged=[],promoted=[],recovery=new Set();try{
-    for(const change of changes){const dest=await checkedPath(c.root,change.rel,{missing:true});await fs.mkdir(path.dirname(dest),{recursive:true});await checkedPath(c.root,change.rel,{missing:true});const dir=await fs.mkdtemp(path.join(path.dirname(dest),'.meps-collection-'));const item={...change,dest,dir,temp:path.join(dir,'new'),backup:path.join(dir,'old')};staged.push(item);await fs.writeFile(item.temp,item.after,{flag:'wx'});if(item.before!==null)await fs.writeFile(item.backup,item.before,{flag:'wx'});}
-    for(const item of staged){check(hash(await readOptional(c,item.rel))===hash(item.before),'OUTPUT_UNOWNED',`Output changed: ${item.rel}`);await fs.rename(item.temp,item.dest);promoted.push(item);}
-  }catch(e){for(const item of promoted.reverse()){try{if(item.before===null)await fs.unlink(item.dest);else await fs.rename(item.backup,item.dest);}catch(x){recovery.add(item.dir);}}if(recovery.size)throw new Error(`${e.message}; rollback incomplete. Recover from ${[...recovery].join(', ')}`);throw e;
-  }finally{for(const item of staged){if(!recovery.has(item.dir))await fs.rm(item.dir,{recursive:true,force:true});}}
-  return {written:changes.length};
+  return {written:await promote(c,changes)};
 });}
 export async function collectionRoutes(c,scan){const routes=[];for(const dir of scan.directories){const input=await directoryInput(c,dir);if(!input)continue;const bytes=await readOptional(c,input.previewPath);if(!bytes)continue;verifyOwned(decodeUTF8(bytes),input.sourcePath);routes.push(input);}return routes;}
