@@ -1,5 +1,6 @@
 # Sarah Vaughan
 
+**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Sarah Lois Vaughan (March 27, 1924 – April 3, 1990), known professionally as Sarah Vaughan and nicknamed Sassy and the Divine One, was an American jazz singer, pianist and recording artist whose vocal flexibility, harmonic imagination and rhythmic independence helped establish a model of modern jazz singing. Raised in Newark, New Jersey, she developed her musical skills through church performance and piano study before entering the swing-era orchestras of Earl Hines and Billy Eckstine. Her recordings with Dizzy Gillespie and Charlie Parker documented her early participation in the emergence of bebop. During a career extending from the 1940s to the late 1980s, she worked in a wide range of musical settings, including small jazz ensembles, popular orchestras, international festivals and symphonic concerts. Her celebrated recordings include the 1954 sessions with Clifford Brown, the 1957 performances at Mister Kelly's, *Live in Japan* and the Grammy-winning *Gershwin Live!*. Vaughan's work demonstrates the creative possibilities of interpreting the American popular song as an improvising musician. She received the National Endowment for the Arts Jazz Masters award and the Recording Academy Lifetime Achievement Award in 1989.[1][2][31][33]
 

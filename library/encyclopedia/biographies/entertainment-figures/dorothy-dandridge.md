@@ -1,5 +1,6 @@
 # Dorothy Dandridge (1922–1965)
 
+**Malone Global University | MGU Encyclopedia | Biographies | Entertainment Figures**
 
 Dorothy Jean Dandridge was an American actress, singer, dancer and nightclub entertainer whose career stretched from childhood touring acts to international concert engagements and major Hollywood films. Her performance in *Carmen Jones* (1954) made her the first African American performer nominated for the Academy Award for Best Actress. Her work in *Bright Road* (1953), *Island in the Sun* (1957), *Tamango* (1958) and *Porgy and Bess* (1959) further demonstrated the possibilities and limitations of Black screen stardom during the final decades of the classical studio system.
 

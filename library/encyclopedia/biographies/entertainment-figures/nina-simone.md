@@ -1,5 +1,6 @@
 # Nina Simone
 
+**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Nina Simone (February 21, 1933 – April 21, 2003), born Eunice Kathleen Waymon, was an American pianist, singer, composer, arranger and civil rights activist whose music united traditions frequently separated by the recording industry. Educated in classical piano and African American church music, she developed a distinctive approach to popular song that incorporated counterpoint, gospel, blues, jazz, folk music and theatrical interpretation. Her recordings ranged from intimate love songs and instrumental passages to direct indictments of racial injustice. During the 1960s she became an important musical voice of the Black freedom struggle through works including “Mississippi Goddam,” “Four Women” and “To Be Young, Gifted and Black.” Her later career extended across Africa, the Caribbean and Europe, and her recorded performances continued to reach new audiences after her death. Widely known as the High Priestess of Soul, Simone resisted attempts to confine her to a single genre.[1][2][3]
 

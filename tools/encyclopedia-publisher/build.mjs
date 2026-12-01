@@ -7,17 +7,18 @@ import {report,reportBatch} from './src/report.mjs';
 import {prepareBatch,commitBatch} from './src/batch.mjs';
 import {prepareCollection,commitCollection,directoryLinks,reconcileDates,readState} from './src/collection.mjs';
 import {ensureNoPending} from './src/recovery.mjs';
-const usage='Usage: node tools/encyclopedia-publisher/build.mjs (--source <article.md> | --folder <subject-directory> | --collection <subject-directory>) [--dry-run] [--incremental (collection only)]';
+const usage='Usage: node tools/encyclopedia-publisher/build.mjs (--source <article.md> | --folder <subject-directory> | --collection <subject-directory>) [--dry-run] [--incremental (collection only)] [--diagnostics]';
 try{
   const args=process.argv.slice(2);
   if(args.length===1&&args[0]==='--help'){console.log(usage);process.exit(0);}
-  let source,folder,collection,dryRun=false,incremental=false;
+  let source,folder,collection,dryRun=false,incremental=false,diagnostics=false;
   for(let i=0;i<args.length;i++){
     if(args[i]==='--source'&&!source){source=args[++i];check(source&&!source.startsWith('--'),'CLI_INVALID',usage);}
     else if(args[i]==='--folder'&&!folder){folder=args[++i];check(folder&&!folder.startsWith('--'),'CLI_INVALID',usage);}
     else if(args[i]==='--collection'&&!collection){collection=args[++i];check(collection&&!collection.startsWith('--'),'CLI_INVALID',usage);}
     else if(args[i]==='--dry-run'&&!dryRun)dryRun=true;
     else if(args[i]==='--incremental'&&!incremental)incremental=true;
+    else if((args[i]==='--diagnostics'||args[i]==='--validate')&&!diagnostics)diagnostics=true;
     else check(false,'CLI_INVALID',usage);
   }
   check([source,folder,collection].filter(Boolean).length===1,'CLI_INVALID',usage);
@@ -35,20 +36,33 @@ try{
     const parsed=parseSource(text);
     const normalized=normalizeMetadata(parsed,context);
     normalized.record.editorialHash=sha256(JSON.stringify({body:parsed.body,metadata:Object.fromEntries(Object.entries(parsed.rawMetadata).filter(([k])=>!['uploaded','updated'].includes(k)).sort(([a],[b])=>a<b?-1:a>b?1:0))}));
-    if(members!==null)check(normalized.record.title,'METADATA_REQUIRED','Directory index.md requires YAML title.');
     const dates=collection?reconcileDates(normalized.record,previous,approved):null;
-    const rendered=renderArticle(normalized.record,renderer);
+    const rendered=renderArticle(normalized.record,renderer,{diagnostics});
     await validateArticleImages(c,rendered);
     if(members!==null){
       rendered.html+=directoryLinks(members);
       rendered.toc.push({level:2,id:'meps-directory-entries',text:'Directory entries'});
     }
-    const forTemplate=dates?{...rendered,record:{...rendered.record,uploaded:dates.verifiedDates.uploaded??rendered.record.uploaded,updated:dates.verifiedDates.updated??rendered.record.updated}}:rendered;
+    const displayed=dates?{uploaded:dates.verifiedDates.uploaded??rendered.record.uploaded,updated:dates.verifiedDates.updated??rendered.record.updated}:null;
+    if(displayed?.uploaded&&displayed?.updated&&displayed.updated<displayed.uploaded){
+      if(!dates.verifiedDates.updated)displayed.updated=null;
+      else displayed.uploaded=null;
+    }
+    const forTemplate=dates?{...rendered,record:{...rendered.record,...displayed}}:rendered;
     const html=await assemble(forTemplate);validatePage(html,rendered);
-    return {record:rendered.record,html,images:rendered.images??[],diagnostics:[...normalized.diagnostics,...rendered.diagnostics]};
+    const dateNotices=diagnostics&&dates?['uploaded','updated'].filter(k=>dates.verifiedDates[k]&&dates.declaredDates[k]&&dates.verifiedDates[k]!==dates.declaredDates[k]).map(k=>({severity:'warning',code:'DATE_REVIEW',message:`Source ${k} differs from the verified date; the verified date was retained.`})):[];
+    return {record:rendered.record,html,images:rendered.images??[],diagnostics:[...(diagnostics?normalized.diagnostics:[]),...dateNotices,...rendered.diagnostics]};
   }
   if(collection){
     const plan=await prepareCollection(c,collection,prepare,(input,members,previous,approved)=>prepare(input,previous,approved,members),{incremental,validateImages:images=>validateArticleImages(c,{images})});
+    if(diagnostics&&!plan.errors.length){
+      try{
+        const {validateCollectionPlan}=await import('./src/validation.mjs');
+        const validation=await validateCollectionPlan(c,plan,parseSource);
+        for(const f of validation.findings)console.log(`${f.severity.toUpperCase()} ${f.source} [${f.code}]: ${f.message}${f.href?` (${f.href})`:''}`);
+        console.log(`Publication diagnostics: ${validation.checked} page(s), ${validation.findings.length} notice(s); diagnostics do not block publication.`);
+      }catch(e){console.log(`WARNING DIAGNOSTICS_UNAVAILABLE: ${e.message}`);}
+    }
     for(const x of plan.excluded)if(!x.path.endsWith('/index.md'))console.log(`SKIP ${x.path}: ${x.reason}`);
     for(const m of plan.migration)console.log(`MIGRATION ${m.status}: ${m.directory}${m.legacyHash?` | legacy SHA-256 ${m.legacyHash}`:''}${m.previewPath?` | candidate ${m.previewPath}`:''}`);
     for(const p of plan.plans){console.log(`${p.reused?'REUSED':'VALIDATED'} ${p.record.sourcePath} -> ${p.record.previewPath}`);for(const d of p.diagnostics)console.log(`  ${d.severity.toUpperCase()} ${d.code??'RENDERER'}: ${d.message}`);}

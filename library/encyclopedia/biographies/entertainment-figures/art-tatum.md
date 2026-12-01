@@ -1,5 +1,6 @@
 # Art Tatum
 
+**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Arthur “Art” Tatum Jr. (October 13, 1909 – November 5, 1956) was an American jazz pianist whose command of improvisation, harmony, rhythm and keyboard technique established him as one of the most influential instrumentalists in twentieth-century American music. Emerging from the musical community of Toledo, Ohio, Tatum developed a personal style grounded in stride piano, blues and popular song. His solo performances transformed familiar melodies through elaborate harmonic substitutions, independent melodic lines, sudden changes of texture and remarkable rhythmic precision. Although he was known principally as a soloist, his work with singers, guitarists, bassists and other jazz instrumentalists documented a complementary tradition of small-group performance. His extensive recordings for producer Norman Granz during the final years of his life preserved a substantial part of his repertoire for later generations.
 

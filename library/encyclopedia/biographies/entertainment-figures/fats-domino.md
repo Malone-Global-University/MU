@@ -1,5 +1,6 @@
 # Fats Domino
 
+**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Antoine Dominique “Fats” Domino Jr. (February 26, 1928 – October 24, 2017) was an American pianist, singer, songwriter and recording artist who helped establish rock and roll as a major form of popular music. Born and raised in New Orleans, he developed a piano-centered style grounded in blues, boogie-woogie and local dance rhythms. His longstanding collaboration with producer and songwriter Dave Bartholomew yielded a major Imperial Records catalog, including “The Fat Man,” “Ain't That a Shame,” “I'm Walkin'” and “Walking to New Orleans.” His 1956 interpretation of “Blueberry Hill” became one of his best-known recordings. His career demonstrates the significance of New Orleans musicians, independent record companies and regional recording infrastructure in the development of American popular music.[1][2][3]
 

@@ -10,7 +10,8 @@ export const recoveryRoot='.mgu-build/encyclopedia/recovery';
 const digest=b=>b===null?null:sha256(b);
 async function current(c,rel){const p=await checkedPath(c.root,rel,{missing:true});try{const s=await fs.lstat(p);check(s.isFile()&&!s.isSymbolicLink(),'RECOVERY_CONFLICT',`Not a regular file: ${rel}`);return await fs.readFile(p);}catch(e){if(e.code==='ENOENT')return null;throw e;}}
 async function durableWrite(p,bytes){const h=await fs.open(p,'wx');try{await h.writeFile(bytes);await h.sync();}finally{await h.close();}}
-async function durableDirectory(p){const h=await fs.open(p,'r');try{await h.sync();}finally{await h.close();}}
+// Node.js directory fsync is unsupported on Windows; keep regular-file sync intact.
+async function durableDirectory(p){if(process.platform==='win32')return;const h=await fs.open(p,'r');try{await h.sync();}finally{await h.close();}}
 function validateRel(c,rel){check(typeof rel==='string'&&(rel.startsWith(c.previewRoot+'/')||rel==='.mgu-build/encyclopedia/state/build-manifest.json')&&!rel.includes('\\'),'RECOVERY_INVALID',`Unexpected transaction destination: ${rel}`);}
 export async function pending(c){const root=await checkedPath(c.root,recoveryRoot,{missing:true});try{return (await fs.readdir(root,{withFileTypes:true})).filter(x=>x.isDirectory()).map(x=>x.name).sort();}catch(e){if(e.code==='ENOENT')return [];throw e;}}
 export async function ensureNoPending(c){const names=await pending(c);check(!names.length,'RECOVERY_PENDING',`Pending recovery transaction(s): ${names.join(', ')}. Run --recover before building or pruning.`);}

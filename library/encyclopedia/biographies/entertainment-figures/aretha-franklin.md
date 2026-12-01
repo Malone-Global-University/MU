@@ -1,5 +1,6 @@
 # Aretha Franklin
 
+**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Aretha Louise Franklin (March 25, 1942 – August 16, 2018) was an American singer, pianist, songwriter and recording artist whose work brought African American gospel traditions into a wide range of secular musical settings. Raised in Detroit in the household of Baptist minister C. L. Franklin, she recorded sacred music as a teenager before signing with Columbia Records in 1960. Her association with Atlantic Records produced a major commercial breakthrough in 1967 and a succession of influential soul recordings, including “Respect,” “Think” and “(You Make Me Feel Like) A Natural Woman.” Her 1972 album *Amazing Grace* documented her continuing engagement with gospel, while her later Arista recordings extended her career into contemporary rhythm and blues and pop. An active supporter of the civil rights movement, Franklin became widely known as the Queen of Soul. She was the first woman inducted into the Rock & Roll Hall of Fame in 1987 and received a posthumous Pulitzer special citation in 2019.[1][2][3]
 

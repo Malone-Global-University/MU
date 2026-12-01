@@ -1,5 +1,6 @@
 # Oscar Peterson
 
+**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Oscar Emmanuel Peterson (August 15, 1925 – December 23, 2007) was a Canadian jazz pianist, composer, bandleader and educator whose combination of swing, blues phrasing, harmonic fluency and keyboard virtuosity made him a major figure in international jazz. Raised in Montreal in a family of Caribbean origin, Peterson established a national reputation through radio, dance orchestras and recordings before making his American concert debut with Norman Granz's Jazz at the Philharmonic in 1949. His long association with bassist Ray Brown helped establish two influential small-group configurations: a piano–guitar–bass trio with Herb Ellis and a piano–bass–drums trio with Ed Thigpen. Peterson's recorded work ranged from interpretations of American popular songs to large-scale original compositions, including *Canadiana Suite* and “Hymn to Freedom.” An advocate of racial equality and a prominent figure in Canadian cultural life, he continued performing after a serious stroke in 1993 impaired his left hand.
 

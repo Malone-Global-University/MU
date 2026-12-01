@@ -1,5 +1,5 @@
 ---
-title: Roebuck “Pops” Staples
+title: Roebuck "Pops" Staples
 description: American gospel and blues guitarist, singer, songwriter, civil rights-era performer, and founder of the Staple Singers.
 type: biography
 ---

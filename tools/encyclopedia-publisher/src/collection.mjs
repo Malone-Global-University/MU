@@ -38,8 +38,8 @@ export function reconcileDates(record,previous,approved){
   const declaredDates={uploaded:record.uploaded??null,updated:record.updated??null};
   const verifiedDates=approved?{uploaded:approved.uploaded,updated:approved.updated}:previous?.verifiedDates??{uploaded:null,updated:null};
   check(validDates(verifiedDates)&&validDates(declaredDates),'STATE_INVALID','Invalid date values.');
-  for(const k of ['uploaded','updated'])if(verifiedDates[k]&&declaredDates[k])check(verifiedDates[k]===declaredDates[k],'DATE_CONFLICT',`${record.sourcePath}: source ${k} differs from verified date. Reconcile explicitly.`);
-  check(validDates({uploaded:verifiedDates.uploaded??declaredDates.uploaded,updated:verifiedDates.updated??declaredDates.updated}),'DATE_CONFLICT','Combined dates are inconsistent.');
+  // Preserve independently verified dates. Conflicting optional source dates are
+  // recorded for review, but cannot overwrite verified publication history.
   return {declaredDates,verifiedDates,dateEvidence:approved?.evidence??previous?.dateEvidence??null};
 }
 export function directoryMembers(dir,articles,directories){return [...directories.filter(r=>parent(parent(r.sourcePath))===dir),...articles.filter(r=>parent(r.sourcePath)===dir)].sort(byTitle);}

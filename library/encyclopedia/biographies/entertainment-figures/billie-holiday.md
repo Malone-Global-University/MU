@@ -1,5 +1,6 @@
 # Billie Holiday
 
+**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Eleanora Fagan (April 7, 1915 – July 17, 1959), professionally known as Billie Holiday and nicknamed Lady Day, was an American jazz singer, songwriter and recording artist whose rhythmic freedom, melodic reinterpretation and attention to the expressive possibilities of language transformed twentieth-century vocal music. Raised principally in Baltimore, she entered the New York entertainment industry as a teenager and made her first commercial recordings in 1933. Her collaborations with Teddy Wilson, Lester Young, Count Basie and Artie Shaw established her within the musical culture of the swing era. Her subsequent recordings for Commodore, Decca, Clef, Verve, Columbia and MGM documented a continually evolving approach to the American popular song. Her 1939 recording of Abel Meeropol's anti-lynching composition “Strange Fruit” became a landmark in the history of American protest music. Holiday's career also exposed the consequences of racial segregation, discriminatory employment practices and punitive drug enforcement. Despite substantial restrictions on her professional opportunities, she continued to record and perform until shortly before her death at the age of forty-four.
 

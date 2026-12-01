@@ -1,5 +1,6 @@
 # Otis Redding
 
+**Malone Global University | MGU Encyclopedia | Entertainment Figures**
 
 Otis Ray Redding Jr. (September 9, 1941 – December 10, 1967) was an American singer, songwriter, producer and recording entrepreneur who became a defining figure in Southern soul. Raised in Macon, Georgia, Redding established his national recording career through the Memphis-based Stax and Volt Records operation. His distinctive vocal delivery, gospel-derived phrasing, songwriting and collaborative arrangements made recordings such as “These Arms of Mine,” “I've Been Loving You Too Long,” “Respect,” and “Try a Little Tenderness” enduring examples of soul music. He expanded his professional activities through music publishing, record production and artist development, while European tours and the Monterey International Pop Festival introduced his work to broader audiences. Following his death at age twenty-six, “(Sittin' On) The Dock of the Bay,” written with Steve Cropper, became the first posthumous single to top the Billboard Hot 100.[1][2][3][40]
 
