@@ -1,5 +1,4 @@
-// v0.8.0 validation of concrete metadata contradictions and Encyclopedia HTML links.
-// The approved editorial schema is not bundled; missing fields remain review warnings.
+// Optional publication diagnostics. Findings never control publication.
 import fs from 'node:fs/promises';
 import {checkedPath,articlePaths} from './paths.mjs';
 import {verifyOwned} from './output.mjs';
@@ -12,15 +11,13 @@ function attrs(raw){const out={};for(const m of raw.matchAll(/([^\s=/>]+)\s*=\s*
 export function htmlLinks(html){const links=[],ids=new Set();const visible=html.replace(/<!--[\s\S]*?-->/g,'').replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,'');for(const m of visible.matchAll(/<([a-z][\w:-]*)(\s[^<>]*?)?\s*\/?>/gi)){
   const a=attrs(m[2]??'');if(a.id)ids.add(a.id);if(m[1].toLowerCase()==='a'&&a.href!==undefined)links.push(a.href);
 }return {links,ids};}
-const result=(source,code,severity,message,href)=>({...{source,code,severity,message},...(href?{href}:{} )});
+const result=(source,code,_severity,message,href)=>({...{source,code,severity:'warning',message},...(href?{href}:{} )});
 export function validateMetadata(raw,record,body=''){const source=record.sourcePath,issues=[];
-  if(!Object.keys(raw).length)issues.push(result(source,'METADATA_LEGACY','warning','No front matter; editorial fields are not certified.'));
-  else{
-    for(const key of ['title','description','type'])if(!Object.hasOwn(raw,key))issues.push(result(source,'METADATA_MISSING','warning',`No ${key} in front matter.`));
-    const normalizedTitle=x=>x.replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/\s+/g,' ').trim();
-    if(raw.title&&record.title&&normalizedTitle(raw.title)!==normalizedTitle(record.title))issues.push(result(source,'METADATA_TITLE_CONFLICT','error','Front matter title differs from rendered title.'));
+  if(Object.keys(raw).length){
+    const normalizedTitle=x=>String(x).replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/\s+/g,' ').trim();
+    if(typeof raw.title==='string'&&record.title&&normalizedTitle(raw.title)!==normalizedTitle(record.title))issues.push(result(source,'METADATA_TITLE_CONFLICT','error','Front matter title differs from rendered title.'));
     const heading=/^#\s+(.+?)\s*#*\s*$/m.exec(body)?.[1];
-    if(raw.title&&heading&&normalizedTitle(raw.title)!==normalizedTitle(heading))issues.push(result(source,'METADATA_HEADING_REVIEW','warning','Front matter title and the first H1 differ; review the intended display title.'));
+    if(typeof raw.title==='string'&&heading&&normalizedTitle(raw.title)!==normalizedTitle(heading))issues.push(result(source,'METADATA_HEADING_REVIEW','warning','Front matter title and the first H1 differ; review the intended display title.'));
     if(source.includes('/biographies/')&&raw.type&&raw.type!=='biography')issues.push(result(source,'METADATA_TYPE_CONFLICT','error','Biography path declares a different type.'));
     if(Array.isArray(raw.tags)&&new Set(raw.tags.map(x=>String(x).trim().toLowerCase())).size!==raw.tags.length)issues.push(result(source,'METADATA_TAG_DUPLICATE','warning','Tags contain duplicates after case normalization.'));
   }return issues;
@@ -67,5 +64,5 @@ export async function validateCollectionPlan(c,plan,parseSource){
       }catch(e){issues.push(result(source,e.code??'LINK_INVALID','error',e.message,href));}
     }
   }
-  return {schemaVersion:1,scope:plan.scope,checked:plan.plans.length,errors:issues.filter(x=>x.severity==='error').length,warnings:issues.filter(x=>x.severity==='warning').length,findings:issues};
+  return {schemaVersion:1,scope:plan.scope,checked:plan.plans.length,warnings:issues.length,findings:issues};
 }

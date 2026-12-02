@@ -51,5 +51,5 @@ try{
     }catch{res.writeHead(404,{'Content-Type':'text/plain; charset=utf-8',...headers});res.end('Not available in the selected preview.');}
   });
   server.on('error',e=>{console.error(`Preview server: ${e.message}`);process.exitCode=1;});
-  server.listen(4173,'127.0.0.1',()=>console.log(`MEPS v0.9.0 preview: http://127.0.0.1:4173/${batchMode?'':first.slice(1)}\n${scan.sources.length} article(s). Loopback only. Ctrl+C to stop.`));
+  server.listen(4173,'127.0.0.1',()=>console.log(`MEPS v1.0.0 preview: http://127.0.0.1:4173/${batchMode?'':first.slice(1)}\n${scan.sources.length} article(s). Loopback only. Ctrl+C to stop.`));
 }catch(e){console.error(e.message);process.exitCode=1;}

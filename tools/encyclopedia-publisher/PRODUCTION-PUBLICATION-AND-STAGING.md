@@ -53,6 +53,6 @@ Run recovery only if MEPS reports pending recovery and no writer is active. An a
 2. Choose a single new article or small reviewed collection. Run publication dry run; inspect protected/create/update actions and ensure no files change.
 3. Publish the selected scope. Confirm public HTML contains the proper canonical URL and `index, follow`, while the preview stays `noindex, nofollow`. Inspect the browser layout and `git diff`.
 4. Rerun the same publication; confirm unchanged HTML produces no production writes. Confirm legacy HTML-only files and Markdown are untouched.
-5. Archive the release plus private state. Commit/push only the intended production HTML and source changes; keep `.mgu-build` out of the deployed website and Git staging. Full production acceptance remains pending until these checks run on Windows.
+5. Archive the release plus private state. Commit/push only the intended production HTML and source changes; keep `.mgu-build` out of the deployed website and Git staging. The v0.9.0 baseline was accepted on Windows on December 1, 2026. For the v1.0.0 release use the current README and PRODUCTION-OPERATIONS.md.
 
 Existing renderer source and preview limits remain; production planning has an additional 256 MiB combined before/after HTML limit. If reached, publish smaller scopes. The first build after upgrade may rerender due to changed application fingerprints. No SSR is introduced.

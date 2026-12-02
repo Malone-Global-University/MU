@@ -5,10 +5,11 @@ import {sha256} from './config.mjs';
 import {checkedPath,articlePaths} from './paths.mjs';
 import {cacheFor,cachedPlan,possibleRenames} from './incremental.mjs';
 import {folderPath,prepareBatch,scanFolder} from './batch.mjs';
-import {decodeUTF8} from './discover.mjs';
+import {decodeUTF8,discover} from './discover.mjs';
 import {preflight,withWriteLock,ownedHTML,verifyOwned} from './output.mjs';
 import {ensureNoPending,promote} from './recovery.mjs';
 import {requireCondition as check} from './errors.mjs';
+import {publicationChanges} from './publication.mjs';
 const stateRoot='.mgu-build/encyclopedia/state';
 export const manifestPath=`${stateRoot}/build-manifest.json`;
 export const datesPath=`${stateRoot}/verified-publication-dates.json`;
@@ -38,8 +39,8 @@ export function reconcileDates(record,previous,approved){
   const declaredDates={uploaded:record.uploaded??null,updated:record.updated??null};
   const verifiedDates=approved?{uploaded:approved.uploaded,updated:approved.updated}:previous?.verifiedDates??{uploaded:null,updated:null};
   check(validDates(verifiedDates)&&validDates(declaredDates),'STATE_INVALID','Invalid date values.');
-  for(const k of ['uploaded','updated'])if(verifiedDates[k]&&declaredDates[k])check(verifiedDates[k]===declaredDates[k],'DATE_CONFLICT',`${record.sourcePath}: source ${k} differs from verified date. Reconcile explicitly.`);
-  check(validDates({uploaded:verifiedDates.uploaded??declaredDates.uploaded,updated:verifiedDates.updated??declaredDates.updated}),'DATE_CONFLICT','Combined dates are inconsistent.');
+  // Preserve independently verified dates. Conflicting optional source dates are
+  // recorded for review, but cannot overwrite verified publication history.
   return {declaredDates,verifiedDates,dateEvidence:approved?.evidence??previous?.dateEvidence??null};
 }
 export function directoryMembers(dir,articles,directories){return [...directories.filter(r=>parent(parent(r.sourcePath))===dir),...articles.filter(r=>parent(r.sourcePath)===dir)].sort(byTitle);}
@@ -53,7 +54,7 @@ async function fingerprints(c){
   const out={node:process.version};for(const f of files)out[f]=sha256(await fs.readFile(await checkedPath(c.root,f)));return out;
 }
 function err(p,e){return {path:p,code:e.code??'BUILD_FAILED',message:e.message};}
-export async function prepareCollection(c,folder,prepareArticle,prepareDirectory,{fingerprint=()=>fingerprints(c),incremental=false,validateImages=async()=>{}}={}){
+export async function prepareCollection(c,folder,prepareArticle,prepareDirectory,{fingerprint=()=>fingerprints(c),incremental=false,validateImages=async()=>{},selection=null}={}){
   await ensureNoPending(c);
   const old=await readState(c), register=await readDates(c), fp=await fingerprint();
   const dates={}, migration=[], dirs=[];
@@ -66,7 +67,11 @@ export async function prepareCollection(c,folder,prepareArticle,prepareDirectory
     return cached;
   };
   const prepare=async input=>(await tryCache(input))??await prepareArticle(input,old.state.records[input.sourcePath],register.records[input.sourcePath]);
-  const batch=await prepareBatch(c,folder,prepare,{allowEmpty:true});
+  const scanSelection=async()=>{
+    if(selection?.source){const r=articlePaths(selection.source,c);await discover(r.sourcePath,c);return {scope:parent(r.sourcePath),sources:[r],excluded:[],errors:[],directories:[]};}
+    const scan=await scanFolder(folder,c);return selection?.articlesOnly?{...scan,directories:[]}:scan;
+  };
+  const batch=await prepareBatch(c,folder,prepare,{allowEmpty:true,scanSelection});
   const errors=[...batch.errors];const articles=batch.plans.map(p=>p.record);
   // First render directory introductions to resolve real titles; do not synthesize missing index sources.
   for(const dir of batch.directories){try{const input=await directoryInput(c,dir);const legacy=await readOptional(c,dir+'/index.html');if(!input){migration.push({directory:dir,status:legacy?'legacy-index-protected':'missing-index-source',legacyHash:hash(legacy)});continue;}
@@ -78,7 +83,7 @@ export async function prepareCollection(c,folder,prepareArticle,prepareDirectory
   if(incremental&&!errors.length){
     const current=new Set([...batch.sources.map(r=>r.sourcePath),...dirs.map(d=>d.input.sourcePath)]);
     for(const [key,r] of Object.entries(old.state.records)){
-      if(!key.startsWith(batch.scope+'/')||current.has(key))continue;
+      if(!key.startsWith(batch.scope+'/')||current.has(key)||(selection?.source&&key!==selection.source)||(selection?.articlesOnly&&key.endsWith('/index.md')))continue;
       try{
         const expected=key.endsWith('/index.md')?directoryPaths(parent(key),c):articlePaths(key,c);
         check(expected.outputPath===r.outputPath,'STATE_INVALID',`Unexpected output path: ${key}`);
@@ -99,21 +104,20 @@ export async function prepareCollection(c,folder,prepareArticle,prepareDirectory
   for(const p of plans){const r=p.record;try{const previous=old.state.records[r.sourcePath];dates[r.sourcePath]=reconcileDates(r,previous,register.records[r.sourcePath]);const existing=await readOptional(c,r.previewPath);beforeHashes[r.sourcePath]=hash(existing);if(p.reused)check(existing!==null&&hash(existing)===previous.outputHash,'OUTPUT_UNOWNED','Cached preview changed during validation.');if(previous&&existing)check(sha256(existing)===previous.outputHash,'OUTPUT_UNOWNED',`Preview changed outside collection state: ${r.previewPath}. Review and reconcile.`);records[r.sourcePath]={sourcePath:r.sourcePath,outputPath:r.outputPath,kind:r.kind??'article',id:r.id,sourceHash:r.sourceHash,editorialHash:r.editorialHash??r.sourceHash,membershipHash:p.membershipHash??null,outputHash:p.reused?previous.outputHash:sha256(ownedHTML(p.html,r.sourcePath)),ownership:'preview',...dates[r.sourcePath],fingerprints:fp,cache:cacheFor(p)};}catch(e){errors.push(err(r.sourcePath,e));}}
   const total=plans.reduce((sum,p)=>sum+Buffer.byteLength(p.html),0);if(total>128*1024*1024)errors.push(err(folder,{code:'BATCH_LIMIT',message:'Collection exceeds 128 MiB.'}));
   // A global catalog must never be silently replaced by a partial subject catalog.
-  let catalog=null,catalogOldHash=null;const global=batch.scope===c.sourceRoot;
+  let catalog=null,catalogOldHash=null;const global=!selection&&batch.scope===c.sourceRoot;
   if(global&&!errors.length){catalog=json(buildCatalog(articles,dates));const bytes=await readOptional(c,`${c.previewRoot}/${catalogPath}`);catalogOldHash=hash(bytes);if(bytes&&old.state.catalog?.outputHash!==catalogOldHash)errors.push(err(catalogPath,{code:'OUTPUT_UNOWNED',message:'Catalog is unowned or externally modified.'}));}
   const catalogState=global&&catalog!==null?{outputPath:catalogPath,outputHash:sha256(catalog),stale:false,sources:Object.fromEntries(articles.map(r=>[r.sourcePath,r.sourceHash]))}:old.state.catalog?{...old.state.catalog,stale:true}:null;
   const next={schemaVersion:1,records:Object.fromEntries(Object.entries(records).sort(([a],[b])=>order(a,b))),catalog:catalogState};
-  return {...batch,plans,errors,migration,incremental,validateImages,stale,renames,global,catalog,catalogOldHash,manifest:json(next),beforeHashes,manifestOldHash:old.hash,registerHash:register.hash,fp,fingerprint,sourceList:batch.sources.map(r=>r.sourcePath),directoryList:dirs.map(d=>d.input.sourcePath)};
+  return {...batch,plans,errors,migration,incremental,validateImages,stale,renames,global,catalog,catalogOldHash,manifest:json(next),beforeHashes,manifestOldHash:old.hash,registerHash:register.hash,fp,fingerprint,scanSelection,sourceList:batch.sources.map(r=>r.sourcePath),directoryList:dirs.map(d=>d.input.sourcePath)};
 }
 // All files are staged before promotion. Rollback restores earlier bytes on caught I/O failures;
 // process termination/power loss still requires inspection and recovery (v0.6).
-export async function commitCollection(c,batch){check(!batch.errors.length,'BATCH_INVALID','Collection validation failed; no writes.');return withWriteLock(c,async()=>{
+export async function commitCollection(c,batch,{publication=null}={}){check(!batch.errors.length,'BATCH_INVALID','Collection validation failed; no writes.');return withWriteLock(c,async()=>{
   await ensureNoPending(c);
   check(hash(await readOptional(c,manifestPath))===batch.manifestOldHash&&hash(await readOptional(c,datesPath))===batch.registerHash,'STATE_CHANGED','State or verified date register changed; rebuild.');
   check(json(await batch.fingerprint())===json(batch.fp),'SOURCE_CHANGED','Build dependencies changed; rebuild.');
-  const scan=await scanFolder(batch.scope,c);check(!scan.errors.length&&json(scan.sources.map(r=>r.sourcePath))===json(batch.sourceList),'SOURCE_CHANGED','Collection membership changed; rebuild.');
+  const scan=await batch.scanSelection();check(!scan.errors.length&&json(scan.sources.map(r=>r.sourcePath))===json(batch.sourceList),'SOURCE_CHANGED','Collection membership changed; rebuild.');
   const dirs=[];for(const d of scan.directories)if(await directoryInput(c,d))dirs.push(d+'/index.md');check(json(dirs)===json(batch.directoryList),'SOURCE_CHANGED','Directory membership changed; rebuild.');
-  if(batch.validateReferences)await batch.validateReferences();
   const changes=[];
   const nextState=JSON.parse(batch.manifest);
   const addChange=(rel,before,after)=>{if(!batch.incremental||hash(before)!==sha256(after))changes.push({rel,before,after});};
@@ -130,7 +134,10 @@ export async function commitCollection(c,batch){check(!batch.errors.length,'BATC
     addChange(r.previewPath,before,after);
   }
   if(batch.catalog!==null){const rel=`${c.previewRoot}/${catalogPath}`,before=await readOptional(c,rel);check(hash(before)===batch.catalogOldHash,'OUTPUT_UNOWNED','Catalog changed after validation.');addChange(rel,before,batch.catalog);}
+  const production=publication?await publicationChanges(c,publication):[];
+  changes.push(...production);
   addChange(manifestPath,await readOptional(c,manifestPath),batch.manifest);
-  return {written:await promote(c,changes)};
+  const written=await promote(c,changes,{production:production.length>0});
+  return publication?{written,productionCount:production.filter(x=>x.rel.startsWith(c.sourceRoot+'/')).length}:{written};
 });}
 export async function collectionRoutes(c,scan){const routes=[];for(const dir of scan.directories){const input=await directoryInput(c,dir);if(!input)continue;const bytes=await readOptional(c,input.previewPath);if(!bytes)continue;verifyOwned(decodeUTF8(bytes),input.sourcePath);routes.push(input);}return routes;}

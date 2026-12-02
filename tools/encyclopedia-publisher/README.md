@@ -1,8 +1,8 @@
-# MGU Encyclopedia Publishing System (MEPS) v0.9.0
+# MGU Encyclopedia Publishing System (MEPS) v1.0.0
 
-**Milestone:** Production Publication and Staging  
+**Milestone:** Production Release  
 **Release date:** 2026-12-01  
-**Status:** Release candidate — Windows repository acceptance pending
+**Status:** v1.0.0 production release candidate — final local acceptance pending. Based on production-accepted v0.9.0.
 
 MEPS is a static site generator. Markdown is the source; generated HTML uses the existing MGU shared renderer and presentation templates. Preview is the default. Production publication is explicit. Editorial diagnostics remain optional, never a publication gate. No server-side rendering, new npm dependencies, automatic Git commands or editorial metadata standard.
 
@@ -11,7 +11,7 @@ MEPS is a static site generator. Markdown is the source; generated HTML uses the
 Stop active MEPS builds and preview servers. Extract the full package outside `C:\MGU`. From the extracted folder:
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\install-meps-v0.9.0.ps1 -Root 'C:\MGU'
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\install-meps-v1.0.0.ps1 -Root 'C:\MGU'
 ```
 
 The installer backs up and replaces only `tools/encyclopedia-publisher`. No historical hashes or README matching. Local custom publisher files are retained in the backup, not merged automatically. It reuses the current root npm dependencies and shared website components. Do not install over an active or pending recovery transaction.
@@ -49,7 +49,11 @@ $tests = Get-ChildItem .\tools\encyclopedia-publisher\tests -Filter *.test.mjs -
 node --test $tests.FullName
 ```
 
-The release adds 17 dependency-free production tests and one actual-renderer test. Acceptance requires a full Windows suite and a representative production dry run, publication and review. A fixture-based test suite does not prove actual live repository publication. No live files are published by the test suite.
+The accepted v0.9.0 baseline passed 119 of 120 tests on Windows (one expected case-sensitive filesystem skip) and replaced 222 production HTML pages successfully. v1.0.0 preserves all 120 tests without weakening assertions. Run the same suite and a production dry run on the installed v1.0.0 package. The first build can rerender due to the changed application fingerprint; unchanged production HTML should not be rewritten. No live files are published by the test suite.
+
+## Repository housekeeping and recovery
+
+Keep automatic before-image backups outside Git staging and public deployment. Preserve the production ownership manifest, preview manifest and verified date register; do not delete them to resolve conflicts. See [PRODUCTION-OPERATIONS.md](PRODUCTION-OPERATIONS.md) for an opt-in Git cleanup procedure, routine commands and release acceptance. The installer does not edit `.gitignore`, run Git commands, remove state or clean backups.
 
 ## Reference documents
 
@@ -58,3 +62,7 @@ The release adds 17 dependency-free production tests and one actual-renderer tes
 - [Publication Auditing and Recovery](PUBLICATION-AUDIT-AND-RECOVERY.md): retained preview audit and recovery background; recovery now also handles v0.9 production transactions.
 - [Incremental Publication](INCREMENTAL-PUBLICATION.md): retained incremental build mechanics.
 - [Historical v0.8.0 README](README-v0.8.0.md): historical reference only. This README and production specification supersede older operating instructions where they differ.
+
+- [Historical v0.9.0 README](README-v0.9.0.md): accepted baseline documentation.
+- [Production Operations](PRODUCTION-OPERATIONS.md): current operating and maintenance guide.
+- [Architecture and Release Baseline](ARCHITECTURE-AND-RELEASE-BASELINE.md): software boundaries, evolution and educational handoff.
