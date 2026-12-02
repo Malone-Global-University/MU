@@ -1,0 +1,15 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import http from 'node:http';
+import {parseArgs} from 'node:util';
+import {checked,eligibleHTML} from './index.mjs';
+const {values:v}=parseArgs({options:{root:{type:'string',default:process.cwd()},port:{type:'string',default:'4174'},stage:{type:'string'},include:{type:'string',multiple:true}}});
+const root=await fs.realpath(v.root);const stage=v.stage?await fs.realpath(v.stage):null;if(stage&&path.dirname(stage)!==path.join(root,'.mgss-build'))throw Error('Stage must be a direct .mgss-build run directory');
+const port=Number(v.port);if(!Number.isInteger(port)||port<1024||port>65535)throw Error('Invalid port');
+const types={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.ico':'image/x-icon'};
+const server=http.createServer(async(req,res)=>{try{if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);return res.end();}const url=new URL(req.url,'http://127.0.0.1');let rel=decodeURIComponent(url.pathname).slice(1);if(!rel||rel.endsWith('/'))rel+='index.html';let file;
+ if(/^search\/data\/(?:manifest|shard-[a-f0-9]{64})\.json$/.test(rel)&&stage)file=await checked(stage,'data/'+path.basename(rel));
+ else if(/^search\/(?:index\.html|data\/(?:manifest|shard-[a-f0-9]{64})\.json)$/.test(rel)||/^component\/(?:search\/[a-z-]+\.(?:mjs|css)|[a-z0-9-]+\.css|header\.html|main\.js|footer\.html|bottom-nav-loader\.js|bottom-nav\.html|bottom-nav-sibling\.html)$/.test(rel)||/^image\/(?:logo\.png|global\/favicon\.ico)$/.test(rel))file=await checked(root,rel);
+ else if(eligibleHTML(rel)&&(v.include??[]).some(i=>rel===i||rel.startsWith(i+'/')))file=await checked(root,rel);else throw Error('Not allowed');
+ const st=await fs.stat(file);if(!st.isFile()||st.size>32*1024**2)throw Error('Not a preview file');const body=await fs.readFile(file);res.writeHead(200,{'Content-Type':types[path.extname(file)]??'application/octet-stream','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(req.method==='HEAD'?undefined:body);
+ }catch{res.writeHead(404,{'Content-Type':'text/plain'});res.end('Not available in the approved local preview.');}});server.listen(port,'127.0.0.1',()=>console.log(`MGSS preview: http://127.0.0.1:${port}/search/`));

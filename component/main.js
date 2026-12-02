@@ -1,3 +1,5 @@
+// MGSS: independently load the shared search component.
+import("/component/search/search.mjs").catch(error => console.warn("MGSS unavailable", error));
 (function() {
   const root = document.documentElement;
   const toggleBtn = document.getElementById("theme-toggle");

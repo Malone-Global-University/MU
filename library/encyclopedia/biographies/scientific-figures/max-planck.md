@@ -179,7 +179,7 @@ $$
 Here $k_B$ is the Boltzmann constant. Although the formula works at low frequency, its total energy density is mathematically divergent:
 
 $$
-\int_0^\inftyu_\nu^{\mathrm{RJ}}\,d\nu=\infty.
+\int_0^{\infty} u_\nu^{\mathrm{RJ}}\,d\nu=\infty.
 $$
 
 **Worked example: the effect of a frequency cutoff.** If a classical calculation artificially counts only modes below a cutoff frequency $\nu_c$, the predicted energy density is
