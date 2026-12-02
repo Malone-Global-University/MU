@@ -1,5 +1,5 @@
 export function report({record,diagnostics,dryRun,output,outputHash}){
-  console.log(`MEPS v0.8.0 | ${dryRun?'DRY RUN':'PREVIEW'} | ${record.title}`);
+  console.log(`MEPS v0.9.0 | ${dryRun?'DRY RUN':'PREVIEW'} | ${record.title}`);
   for(const d of diagnostics)console.log(`${d.severity.toUpperCase()} ${d.code??'RENDERER'}: ${d.message}`);
   console.log(`Source: ${record.sourcePath}\nSource SHA-256: ${record.sourceHash}\nCandidate canonical: ${record.canonicalUrl}\nPreview: ${output??record.previewPath}`);
   if(outputHash)console.log(`Preview SHA-256: ${outputHash}`);
@@ -10,7 +10,7 @@ export function report({record,diagnostics,dryRun,output,outputHash}){
 export function reportBatch(batch,result,dryRun){
   const written=new Set(result.completed.map(p=>p.record.sourcePath));
   const failures=[...batch.errors,...(result.error?[result.error]:[])];
-  console.log(`MEPS v0.8.0 | ${dryRun?'BATCH DRY RUN':'BATCH PREVIEW'} | ${batch.scope}`);
+  console.log(`MEPS v0.9.0 | ${dryRun?'BATCH DRY RUN':'BATCH PREVIEW'} | ${batch.scope}`);
   for(const e of batch.excluded)console.log(`SKIP ${e.path}: ${e.reason}`);
   for(const p of batch.plans){
     const r=p.record;

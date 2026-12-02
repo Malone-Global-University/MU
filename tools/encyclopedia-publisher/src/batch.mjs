@@ -45,8 +45,8 @@ export async function scanFolder(folder,c){
 const errorInfo=(path,e)=>({path,code:e.code??'BUILD_FAILED',message:e.message});
 const MAX_BATCH_BYTES=128*1024*1024;
 // prepare() is injected to reuse the existing parser/template pipeline and test filesystem controls independently.
-export async function prepareBatch(c,folder,prepare,{allowEmpty=false}={}){
-  const scan=await scanFolder(folder,c);
+export async function prepareBatch(c,folder,prepare,{allowEmpty=false,scanSelection=()=>scanFolder(folder,c)}={}){
+  const scan=await scanSelection();
   const plans=[],errors=[...scan.errors];let total=0;
   for(const item of scan.sources){
     try{
