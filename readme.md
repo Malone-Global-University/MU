@@ -1,3 +1,0 @@
-# MEPS v0.7.0 — guarded upgrade
-
-Extract outside `C:\MGU`. Review and run `install-meps-v0.7.0.ps1` against an accepted v0.6.0 application; do not expand this ZIP directly into the repository. The installer checks the installed source hashes, backs up the application, and installs only the listed MEPS files. Read `tools/encyclopedia-publisher/PUBLICATION-AUDIT-AND-RECOVERY.md` for the commands, acceptance checks and limits. This overlay requires the earlier v0.4.0 and v0.6.0 application files. Windows installation and full renderer/browser acceptance remain to be verified on the user's machine.
