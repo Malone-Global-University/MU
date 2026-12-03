@@ -39,17 +39,188 @@ export function validateManifest(data){
  for(const s of data.shards){if(!/^shard-[a-f0-9]{64}\.json$/.test(s.file)||names.has(s.file)||!Number.isSafeInteger(s.pages)||s.pages<1||s.pages>10000||!Number.isSafeInteger(s.bytes)||s.bytes<1||s.bytes>MAX_SHARD_BYTES)throw Error('Invalid search shard');if(s.lookupFile!==undefined&&(!/^lookup-[a-f0-9]{64}\.json$/.test(s.lookupFile)||!Number.isSafeInteger(s.lookupBytes)||s.lookupBytes<1||s.lookupBytes>MAX_SHARD_BYTES||names.has(s.lookupFile)))throw Error('Invalid inverted lookup file');if(s.lookupFile)names.add(s.lookupFile);decodeBloom(s.bloom);names.add(s.file);pages+=s.pages;}
  if(pages!==data.pages)throw Error('Invalid search page count');return data;
 }
-export function createSearchAdapter({url='/search/data/manifest.json',fetcher=globalThis.fetch}={}){
- let manifestPromise,cache=null,lookupCache=null;
- const load=()=>manifestPromise??=(async()=>{const r=await fetcher(url,{cache:'no-cache'});if(!r.ok)throw Error('Search index unavailable');return validateManifest(await r.json());})().catch(e=>{manifestPromise=undefined;throw e;});
- const get=async(file,signal)=>{const r=await fetcher(url.slice(0,url.lastIndexOf('/')+1)+file,{signal,cache:'force-cache'});if(!r.ok)throw Error('Search shard unavailable');return r.json();};
- async function body(shard,signal){if(cache?.file===shard.file)return cache.data;const data=validateIndex(await get(shard.file,signal));if(data.pages.length!==shard.pages)throw Error('Search shard page count mismatch');cache={file:shard.file,data};return data;}
- return {async initialize(){await load();},async search({query='',filters={},offset=0,limit=20,signal}={}){
- const {q,words}=queryTerms(query);if(!q.length)return {total:0,results:[]};offset=Number.isFinite(offset)?Math.min(100000,Math.max(0,Math.trunc(offset))):0;limit=Number.isFinite(limit)?Math.min(100,Math.max(1,Math.trunc(limit))):20;
- const manifest=await load();let total=0,best=[];
- for(const shard of manifest.shards){signal?.throwIfAborted();const bits=decodeBloom(shard.bloom);if(!q.every(t=>mayContain(bits,t)))continue;
- if(shard.lookupFile){let lookup;if(lookupCache?.file===shard.lookupFile)lookup=lookupCache.data;else{lookup=validateLookup(await get(shard.lookupFile,signal),shard.pages);lookupCache={file:shard.lookupFile,data:lookup};}const results=lookupMatches(lookup,q,filters,filter,words);total+=results.length;best=best.concat(results.slice(0,offset+limit).map(r=>({...r,shard}))).sort(compareResults).slice(0,offset+limit);}
- else{const data=await body(shard,signal);const result=await createMemoryAdapter(data).search({query,filters,limit:Math.min(shard.pages,offset+limit),includeRank:true});total+=result.total;best=best.concat(result.results).sort(compareResults).slice(0,offset+limit);}}
- const selected=best.slice(offset,offset+limit),hydrated=[];for(const r of selected){signal?.throwIfAborted();if(!r.shard){const {rank,...rest}=r;hydrated.push(rest);continue;}const p=(await body(r.shard,signal)).pages[r.index];if(!p||p.url!==r.url)throw Error('Search lookup does not match body shard');const section=p.sections[r.section];if(!section)throw Error('Search lookup section mismatch');hydrated.push({title:p.title,url:p.url,excerpt:excerpt(section.text,q,words),...(section.anchor&&r.score>0?{sectionUrl:p.url+'#'+encodeURIComponent(section.anchor),heading:section.heading}:{}),classifications:p.classifications});}signal?.throwIfAborted();return {total,results:hydrated};
- }};
+// MGSS v1.0.1: concurrency and bounded decoded-JSON caches.
+// This function replaces ONLY createSearchAdapter in the sharded v1.0.0 adapter.
+export function createSearchAdapter({url='/search/data/manifest.json',fetcher=globalThis.fetch}={}) {
+  const LOOKUP_BUDGET = 64 * 1024 * 1024;
+  const BODY_BUDGET = 24 * 1024 * 1024;
+  const MAX_CONCURRENT = 6;
+  const lookupCache = new Map();
+  const bodyCache = new Map();
+  const lookupPending = new Map();
+  const bodyPending = new Map();
+  let lookupCacheBytes = 0;
+  let bodyCacheBytes = 0;
+  let manifestPromise;
+
+  // LRU budgets use the serialized byte counts already declared in the manifest.
+  // Decoded JavaScript objects can use more memory than these source byte counts.
+  function readCache(map, key) {
+    if (!map.has(key)) return undefined;
+    const entry = map.get(key);
+    map.delete(key);
+    map.set(key, entry);
+    return entry.data;
+  }
+  function putCache(map, key, data, declaredBytes, budget, type) {
+    if (!Number.isSafeInteger(declaredBytes) || declaredBytes < 1 || declaredBytes > budget) return;
+    if (map.has(key)) {
+      const old = map.get(key);
+      if (type === 'lookup') lookupCacheBytes -= old.bytes;
+      else bodyCacheBytes -= old.bytes;
+      map.delete(key);
+    }
+    map.set(key, {data, bytes: declaredBytes});
+    if (type === 'lookup') lookupCacheBytes += declaredBytes;
+    else bodyCacheBytes += declaredBytes;
+    while (map.size && (type === 'lookup' ? lookupCacheBytes : bodyCacheBytes) > budget) {
+      const oldest = map.keys().next().value;
+      const removed = map.get(oldest);
+      map.delete(oldest);
+      if (type === 'lookup') lookupCacheBytes -= removed.bytes;
+      else bodyCacheBytes -= removed.bytes;
+    }
+  }
+
+  // A cancelled search stops waiting immediately. Shared downloads continue to
+  // completion for other consumers and cache warming, so one search cannot abort
+  // another search's request for the same asset.
+  function awaitWithAbort(promise, signal) {
+    if (!signal) return promise;
+    signal.throwIfAborted();
+    return new Promise((resolve, reject) => {
+      const onAbort = () => reject(signal.reason ?? new DOMException('Aborted', 'AbortError'));
+      signal.addEventListener('abort', onAbort, {once:true});
+      promise.then(
+        value => { signal.removeEventListener('abort', onAbort); resolve(value); },
+        error => { signal.removeEventListener('abort', onAbort); reject(error); }
+      );
+    });
+  }
+  function shared(pending, key, loader, signal) {
+    signal?.throwIfAborted();
+    let promise = pending.get(key);
+    if (!promise) {
+      promise = Promise.resolve().then(loader);
+      pending.set(key, promise);
+      const clear = () => { if (pending.get(key) === promise) pending.delete(key); };
+      promise.then(clear, clear);
+    }
+    return awaitWithAbort(promise, signal);
+  }
+
+  const load = () => manifestPromise ??= (async() => {
+    const r = await fetcher(url, {cache:'no-cache'});
+    if (!r.ok) throw Error('Search index unavailable');
+    return validateManifest(await r.json());
+  })().catch(e => { manifestPromise = undefined; throw e; });
+
+  const dataURL = url.slice(0, url.lastIndexOf('/') + 1);
+  async function get(file) {
+    const r = await fetcher(dataURL + file, {cache:'force-cache'});
+    if (!r.ok) throw Error('Search shard unavailable');
+    return r.json();
+  }
+  async function lookup(shard, signal) {
+    const key = shard.lookupFile;
+    const cached = readCache(lookupCache, key);
+    if (cached !== undefined) {
+      signal?.throwIfAborted();
+      return cached;
+    }
+    return shared(lookupPending, key, async () => {
+      const data = validateLookup(await get(key), shard.pages);
+      putCache(lookupCache, key, data, shard.lookupBytes, LOOKUP_BUDGET, 'lookup');
+      return data;
+    }, signal);
+  }
+  async function body(shard, signal) {
+    const key = shard.file;
+    const cached = readCache(bodyCache, key);
+    if (cached !== undefined) {
+      signal?.throwIfAborted();
+      return cached;
+    }
+    return shared(bodyPending, key, async () => {
+      const data = validateIndex(await get(key));
+      if (data.pages.length !== shard.pages) throw Error('Search shard page count mismatch');
+      putCache(bodyCache, key, data, shard.bytes, BODY_BUDGET, 'body');
+      return data;
+    }, signal);
+  }
+
+  // Results are assigned to source indexes and merged in manifest/result order;
+  // network completion order never changes sorting, pagination or score ties.
+  async function mapBounded(items, worker, signal) {
+    const results = new Array(items.length);
+    let next = 0, failure = null;
+    async function work() {
+      while (next < items.length && !failure) {
+        if (signal?.aborted) { failure = signal.reason ?? new DOMException('Aborted', 'AbortError'); return; }
+        const i = next++;
+        try { results[i] = await worker(items[i], i); }
+        catch (error) { if (!failure) failure = error; return; }
+      }
+    }
+    await Promise.all(Array.from({length:Math.min(MAX_CONCURRENT, items.length)}, work));
+    if (failure) throw failure;
+    signal?.throwIfAborted();
+    return results;
+  }
+
+  return {
+    async initialize() { await load(); },
+    async search({query='', filters={}, offset=0, limit=20, signal}={}) {
+      const {q,words} = queryTerms(query);
+      if (!q.length) return {total:0, results:[]};
+      offset = Number.isFinite(offset) ? Math.min(100000, Math.max(0, Math.trunc(offset))) : 0;
+      limit = Number.isFinite(limit) ? Math.min(100, Math.max(1, Math.trunc(limit))) : 20;
+      const manifest = await awaitWithAbort(load(), signal);
+      signal?.throwIfAborted();
+      const candidates = manifest.shards.filter(shard => {
+        const bits = decodeBloom(shard.bloom);
+        return q.every(t => mayContain(bits, t));
+      });
+      const contributions = await mapBounded(candidates, async shard => {
+        if (shard.lookupFile) {
+          const data = await lookup(shard, signal);
+          const matches = lookupMatches(data, q, filters, filter, words);
+          return {total:matches.length, results:matches.slice(0, offset+limit).map(r => ({...r,shard}))};
+        }
+        const data = await body(shard, signal);
+        const match = await createMemoryAdapter(data).search({
+          query, filters, limit:Math.min(shard.pages,offset+limit), includeRank:true
+        });
+        return {total:match.total, results:match.results};
+      }, signal);
+      let total = 0, best = [];
+      for (const contribution of contributions) {
+        total += contribution.total;
+        best = best.concat(contribution.results).sort(compareResults).slice(0, offset+limit);
+      }
+      const selected = best.slice(offset, offset+limit);
+      const hydrated = await mapBounded(selected, async r => {
+        if (!r.shard) {
+          const {rank,...rest} = r;
+          return rest;
+        }
+        const p = (await body(r.shard, signal)).pages[r.index];
+        if (!p || p.url !== r.url) throw Error('Search lookup does not match body shard');
+        const section = p.sections[r.section];
+        if (!section) throw Error('Search lookup section mismatch');
+        return {
+          title:p.title,
+          url:p.url,
+          excerpt:excerpt(section.text,q,words),
+          ...(section.anchor && r.score > 0 ? {
+            sectionUrl:p.url+'#'+encodeURIComponent(section.anchor),
+            heading:section.heading
+          } : {}),
+          classifications:p.classifications
+        };
+      }, signal);
+      signal?.throwIfAborted();
+      return {total, results:hydrated};
+    }
+  };
 }
