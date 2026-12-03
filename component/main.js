@@ -10,7 +10,7 @@ import("/component/search/search.mjs").catch(error => console.warn("MGSS unavail
   const saved = localStorage.getItem("theme-preference") || "dark";
   setTheme(saved);
 
-  toggleBtn.addEventListener("click", () => {
+  toggleBtn?.addEventListener("click", () => {
     const current = localStorage.getItem("theme-preference") || "dark";
     const next = current === "dark" ? "light" : "dark";
     setTheme(next);
@@ -21,24 +21,24 @@ import("/component/search/search.mjs").catch(error => console.warn("MGSS unavail
     root.classList.add(mode);
     localStorage.setItem("theme-preference", mode);
     updateIcon(mode);
-    toggleBtn.setAttribute("aria-pressed", mode === "dark");
+    toggleBtn?.setAttribute("aria-pressed", mode === "dark");
   }
 
   function updateIcon(mode) {
-    toggleBtn.textContent = mode === "light" ? "☀️" : "🌙";
+    if (toggleBtn) toggleBtn.textContent = mode === "light" ? "☀️" : "🌙";
   }
 
   // ------------------------------
   // MOBILE NAV + HAMBURGER ANIMATION
   // ------------------------------
-  navToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("show");
+  navToggle?.addEventListener("click", () => {
+    navLinks?.classList.toggle("show");
     navToggle.classList.toggle("active");   // <-- ADDED
   });
 
-  navToggle.addEventListener("keypress", (e) => {
+  navToggle?.addEventListener("keypress", (e) => {
     if (e.key === "Enter" || e.key === " ") {
-      navLinks.classList.toggle("show");
+      navLinks?.classList.toggle("show");
       navToggle.classList.toggle("active"); // <-- ADDED
     }
   });
@@ -70,28 +70,14 @@ function buildBreadcrumbs() {
   const breadcrumb = document.getElementById("breadcrumb");
   if (!breadcrumb) return;
 
-  const parts = window.location.pathname
-    .split("/")
-    .filter(Boolean)
-    .filter(part => part !== "index.html");
-
-  let path = "/";
-
-  const items = [`<li><a href="/">Home</a></li>`];
-
-  parts.forEach((part, index) => {
-    path += part + "/";
-    const name = titleCaseSlug(part);
-    const isLast = index === parts.length - 1;
-
-    if (isLast) {
-      items.push(`<li aria-current="page">${name}</li>`);
-    } else {
-      items.push(`<li><a href="${path}">${name}</a></li>`);
-    }
-  });
-
-  breadcrumb.innerHTML = `<ol>${items.join("")}</ol>`;
+  const parts = window.location.pathname.split('/').filter(Boolean);
+  if (parts.at(-1) === 'index.html') parts.pop();
+  const ol = document.createElement('ol');
+  function item(name, href) { const li=document.createElement('li'); if(href){const a=document.createElement('a');a.href=href;a.textContent=name;li.append(a);}else{li.textContent=name;li.setAttribute('aria-current','page');}ol.append(li); }
+  item('Home', parts.length ? '/index.html' : null);
+  let route='/';
+  parts.forEach((part,i)=>{route+=part+'/';item(titleCaseSlug(part.replace(/\.html$/i,'')),i===parts.length-1?null:route+'index.html');});
+  breadcrumb.replaceChildren(ol);
 }
 
 if (document.readyState === "loading") {

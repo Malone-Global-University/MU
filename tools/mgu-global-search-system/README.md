@@ -1,28 +1,16 @@
-# MGU Global Search System — v1.0.0 release candidate
+# MGU Global Search System — v1.0.0 Revised Production Candidate
 
-**Purpose:** Standalone, static website search, independent of MEPS and any Markdown publisher. This is a consolidated first-generation candidate, not a production acceptance or lock declaration.
+**Status:** Revised candidate for local acceptance. Based directly on the initial standalone MGSS v1.0.0 archive. Original MEPS v0.5.0 is reference only; MEPS v1.0.0 remains frozen. No MEPS changes, editorial rewrites, npm package edits or Netlify edits.
 
-## Requirements
+**Interface refinement (December 2, 2026):** The secondary breadcrumb search has been removed at operator direction. Existing staged search indexes are compatible; no reindexing is required. Apply the separate interface patch to the installed revised candidate.
 
-- Node.js 22 recommended; MGU's existing root `parse5` 7.3.0 dependency must be installed (`npm ls parse5 --depth=0`). The installer does not install packages or change the package/lockfile.
-- MGU public pages use the supplied shared header and main.js, or explicitly load `/component/search/search.mjs` as a module.
-- No Express, SQLite, external service, runtime API, or MEPS import. The existing static hosting arrangement can serve the generated assets.
+## 1. Installation — Windows PowerShell 5.1
 
-## Files
-
-- `component/header.html`, `component/main.js`: minimal shared-component changes, guarded by the supplied baseline hashes.
-- `component/search/`: original search interface, ranking/filter adapter, styles, new sharding helper.
-- `search/index.html`: advanced public search. `search/data/` is generated only at publication.
-- `tools/mgu-global-search-system/`: standalone CLI, extraction, tests and operational documentation. This new path was chosen to avoid overwriting the earlier `tools/global-search/` baseline. Its relative imports currently assume this path; relocating requires updating them.
-- `.mgss-build/`: local staging and backup workspace. Do not commit or deploy it. Add `/.mgss-build/` to your local Git exclusion or `.gitignore` after reviewing existing rules.
-
-## Installation (Windows PowerShell)
-
-Extract distribution OUTSIDE C:\MGU. Run the installer with `--root C:\MGU` to preflight; add `--apply` to install. Installer refuses unexpected existing files and modified baseline components, checks distribution hashes, backs up original shared files, and attempts rollback on write failure. It does not delete unrelated files. Do not extract directly over C:\MGU.
+Node.js 22, existing root `parse5` 7.3.0 dependency, and the existing MGU website components are required. Extract outside the repository. Stop any MGSS preview or build first. Do not restore or run the legacy MEPS v0.5.0 search experiment.
 
 ```powershell
-$zip = "$HOME\Downloads\mgu-global-search-system-v1.0.0.zip"
-$dist = "$HOME\Downloads\mgss-v1.0.0"
+$zip = "$HOME\Downloads\mgu-global-search-system-v1.0.0-revised-production-candidate.zip"
+$dist = "$HOME\Downloads\mgss-v1.0.0-revised-production-candidate"
 Expand-Archive -LiteralPath $zip -DestinationPath $dist
 node "$dist\install.mjs" --root C:\MGU
 node "$dist\install.mjs" --root C:\MGU --apply
@@ -33,52 +21,123 @@ $tests = Get-ChildItem "$mgss\tests" -Filter '*.test.mjs' -File | Select-Object 
 node --test $tests
 ```
 
-If the parser is missing, install the already-declared dependency using your normal repository npm workflow (e.g. `npm ci` if appropriate for the existing environment). The real parser test must pass before accepting the release; a skip is not a pass.
+Preflight accepts the exact initial candidate or original shared-component files. Unknown modifications cause a refusal before writes. The installer creates a backup of overwritten files under `.mgss-build/install-backups/` and rolls back applied files on a handled error. It does not install npm packages, delete unrelated files, publish indexes, or write MEPS. If parse5 is missing, use the existing MGU npm workflow to install declared dependencies. Real-parser integration must pass. Expected suite: 29 tests, all pass on the target with parse5; no parser skip at acceptance. The developer environment recorded 28 pass, 0 fail, 1 skipped (parse5 not installed; registry DNS unavailable).
 
-## Staged indexing, then preview
+## 2. Pilot index and normal browsing
 
-Choose **only public HTML paths**. No implicit repository crawl, no copying the repository, and no default publish. A scope is relative to the website root and is not an artificial URL prefix. Index generation only reads the selected paths, writes local search staging, and leaves source pages unchanged. Use a small public folder first:
+Index scope and browse scope are separate. First build a small index to validate search, using actual public paths. No automatic repository crawl.
 
 ```powershell
-node "$mgss\build.mjs" --include library/encyclopedia/biographies/entertainment-figures
+$folder = 'library/encyclopedia/biographies/entertainment-figures'
+node "$mgss\build.mjs" --include $folder
 ```
 
-The command prints a completed `Staged:` path and report. Select that exact path (not the newest failed or unreviewed run). Preview runs on loopback only:
+The build reports progress and prints an exact `Staged:` directory. Copy that path:
 
 ```powershell
 $stage = 'C:\MGU\.mgss-build\run-REPLACE-WITH-PRINTED-PATH'
-node "$mgss\preview.mjs" --stage $stage --include library/encyclopedia/biographies/entertainment-figures
+node "$mgss\preview.mjs" --stage $stage
 ```
 
-Open http://127.0.0.1:4174/search/ and test queries, category filters, paging, section links, header dropdown and breadcrumb search on approved source pages. Preview serves a restricted set of assets and approved HTML, not an unrestricted copy of the site. Some unrelated page assets may not load in this preview; use your regular local static server for full layout checks after publishing locally. Ctrl+C stops preview.
+Open **http://127.0.0.1:4174/index.html**. The server is loopback only. Default browse scope: `index.html`, `orientation`, `community`, `library`, `department`, `news`, `image`, plus shared component and search assets. This does not change the index coverage. An explicit browse scope can include other reviewed public directories and asset folders:
 
-## Full public scope and production publication
+```powershell
+node "$mgss\preview.mjs" --stage $stage --browse-include index.html --browse-include library --browse-include department --browse-include orientation --browse-include community --browse-include news
+```
 
-For a broader build, review actual root folders. Example (omit any nonexistent or nonpublic entries, and add other reviewed public paths):
+Repeat `--browse-include` to add other actual public directories; it replaces the default set. Legacy preview `--include` is an alias for browse scope, not an index filter. Preview permits ordinary public HTML, CSS, JavaScript, JSON, fonts, common image, document and media files within approved scopes; it denies known private, tool, draft and backup paths, unsafe traversal and symlinks/junctions. Directory URLs are served through explicit index pages; old extensionless paths redirect to an existing directory index first, or a matching individual HTML file. Explicit `/library/a.html` and `/library/a/index.html` remain separate. Existing `/orientation/contact` is preserved because its intended route was not confirmed; preview resolves it if present.
+
+Preview injects the search module into HTML responses when needed, without writing source pages. Pages using the normal shared MGU header and main.js mount the same UI in preview and production. Other pages with an institutional header can load the module directly; a legacy page without a header gets a fallback search bar if the module is loaded. No secondary search control is mounted beneath breadcrumbs; the primary header search and dedicated Advanced Search page are the supported interfaces. Legacy pages without shared components or module inclusion require future deliberate integration for production, not editorial rewriting. HTML files larger than 16 MiB stream unchanged in preview; media stream without full buffering. Default scope is intended for trusted local public website review; do not point it at a sensitive repository or expose it beyond loopback. Add separately approved public assets when needed. The server does not emulate Netlify rewrites, backend APIs or SSR.
+
+## 3. Interface acceptance
+
+- Permanent horizontal search row directly below the institutional logo/nav row; results drop below the input, not into a hidden nav popover.
+- Five live preliminary results after typing; title and separate matching-section link; excerpt and classification; View all results; always visible Advanced Search link.
+- Breadcrumbs remain navigation-only, without a redundant secondary search control.
+- `/search/index.html` uses shared header, theme, breadcrumbs and footer; separate website-division and resource-type selectors before submit. Input/filter changes do not run advanced searches until submission. Results opened from quick search prepopulate and run; twenty results per page with URL pagination.
+- Existing MGU color variables, responsive controls, visible focus, keyboard submission and Escape/outside dismissal on quick search.
+
+Manually test desktop and mobile widths, light/dark toggle, header/hero spacing, the primary quick search surface, preliminary results, View all results, advanced criteria before submission, pagination, distinct directory and article URLs, exact section anchors, and normal navigation outside the indexed collection. Test different MGU division templates and pages with local assets. Check browser network panel: a narrow query should not fetch irrelevant lookups; broad queries should fetch article-body shards only for displayed results. Initial browser visual acceptance demonstrated the primary search and advanced search in desktop dark mode; the operator then requested removal of the breadcrumb control. Broader visual acceptance remains incomplete: developer Chromium navigation was blocked by administrator policy; HTTP preview tests passed separately. Original screenshots were not recovered; layout is based on the supplied shared components, legacy search source and stated interface requirements.
+
+## 4. Index architecture and maintenance
+
+Published HTML is the input boundary, independent of MEPS, SSG, static HTML authoring or future SSR rendering. Dynamic-only CSI/CSR/SSR content must expose an indexable HTML snapshot or a future source adapter; client-only data is not executed by the indexer. No PDF extraction, fuzzy search, stemming or Pagefind integration.
+
+Discovery → bounded sequential HTML read → SHA-256 fingerprint → extraction or cache reuse → section-aware term lookup and article body shard → Bloom manifest → immutable staged output. Per-shard lookup records are inverted term postings with page IDs, title weights and section weights. Query all-term intersection, exact token matching, case/accent folding, title/heading/body ranking, category filtering and deterministic pagination are retained. Browser queries fetch the manifest, matching inverted lookup shards, and only body shards containing the displayed result page. Common terms can still require all lookup shards; this is not a guarantee of constant network time. No full corpus of article text is loaded into memory. A body shard and lookup shard are retained in bounded adapter caches; a result window is retained for ranking. No monolithic JSON corpus. Existing schema-2 body-only manifests remain readable, but rebuild old stages to get explicit URLs and improved selective retrieval.
+
+Default build ceilings: 100,000 HTML files; 2 GiB eligible input bytes; 3 MiB individual HTML file; 1 MiB target body batch; 4 MiB hard ceiling per body or lookup file; 1,024 paired shards. A batch that exceeds a shard ceiling splits; a single oversized inverted lookup fails the stage rather than publishing partial coverage. Oversized source files/invalid/noindex/alias pages are reported as exclusions. Large corpora require a measured test; the prior 434.08 MiB monolithic index is not evidence of full-site revised performance. RSS is logged at first page and every 250 discovered pages. The resource bounds are algorithmic, not an OS-enforced heap cap. Lower `--max-pages` and `--max-input-mib` for diagnostic runs; a ceiling breach aborts the stage. No old heap-increase experiment required.
+
+Incremental builds are automatic within the same sorted set of include paths and origin. Each input is read and fingerprinted, unchanged extraction records are reused, changed/new pages parsed, deleted paths excluded and reported. Stage cache records are private and verified by digest. Damaged records are regenerated; missing/damaged state triggers full extraction. A completed stage updates the cache pointer last; failed stages do not replace it. Scope changes establish a separate baseline. Use `--rebuild` to ignore cache and regenerate from source. Each build still assembles a full staged index, reusing unchanged content hashes when published; it is not a partial public index update. Retain reviewed stages for recovery. Old stages consume disk, and can be removed deliberately after confirming no process uses them (missing cache stages cause re-extraction). Do not remove active build locks while a process is running.
+
+The extractor ignores known chrome, hidden attributes, scripts, forms, robots noindex, redirects, legacy unpublished markers and canonical aliases. Canonical compatibility recognizes same-file legacy extensionless spellings without merging `/a.html` and `/a/index.html`. It never changes HTML or generates missing section anchors. Non-slug paths are excluded. CSS/HTTP auth visibility is not interpreted; approve public paths explicitly.
+
+## 5. Full build and publication — only after acceptance
+
+Review all public paths, then build a single full-scope stage:
 
 ```powershell
 node "$mgss\build.mjs" --include index.html --include orientation --include community --include library --include department --include news
 ```
 
-The build aborts at its configured hard resource ceilings rather than silently publishing a partial index. Large pages or pages without extractable text may be excluded and reported. Inspect `report.json` and verify coverage. Build reports are local; the public manifest includes shard metadata only. **Each published manifest replaces the entire previous search coverage.** Do not publish a small pilot over a full index. Publish the exact reviewed full stage:
+Add other actual approved public paths; omit absent paths. Inspect `report.json`: pages, exclusions, fingerprints' change counts, input/index/body/lookup bytes, time, shards. Test the full stage in preview. No publication has been performed by this package. Do not publish a pilot over full coverage. After explicit approval, publish the exact reviewed full stage:
 
 ```powershell
 $stage = 'C:\MGU\.mgss-build\run-REPLACE-WITH-PRINTED-PATH'
 node "$mgss\publish.mjs" --stage $stage --apply
 ```
 
-`build.mjs --publish` also supports an explicit build-and-publish operation; avoid it until acceptance. Publication validates content-addressed shards, writes missing ones, then replaces `search/data/manifest.json` last. Previous manifests are saved in the new run and old shard files remain available for clients holding older manifests. Content-addressed unchanged shards are reused during publication. The build still scans all selected HTML on each invocation; there is no per-file incremental extraction cache yet. Old shards and stage directories require deliberate maintenance. If removing sensitive content, remove old shards and invalidate hosting caches and address Git history as appropriate; the exclusions do not retroactively erase old data. Do not index content that is not meant to be publicly downloadable.
+Publisher validates hashes and sizes of body and lookup shards, copies immutable files first, and atomically switches the manifest last. Previous manifests and old shards are retained. To restore a reviewed prior stage, rerun the publish command with that stage path. Old shards can contain previously published content; if removal is needed, review old indexes, hosting caches, Git history and the old stages. Never index confidential content. Keep `.mgss-build/` and temporary locks out of Git and public deployment. Inspect `git status --short`; commit only approved software/assets/index data. No automatic Git or Netlify deployment. Verify actual Netlify publish root and static file routing separately. Production release lock follows user acceptance only.
 
-Inspect `git status --short`; commit only intended public/runtime and engineering files, never `.mgss-build/` or temporary lock files. Existing Netlify configuration and root package files remain unchanged. Deployment is not automatic from this tool. Verify host serves `.mjs` as JavaScript, `/search/` and JSON assets, and deploy intended public files together. No claim that existing Netlify build settings publish the entire repository: verify the actual configured publish root.
+## Coverage and relevance refinement — December 2, 2026
 
-## Architecture and limits
+This standalone patch follows the accepted interface refinement; it does not modify MEPS, the header, styles, preview server, source HTML or production data. It remains MGSS v1.0.0 pending acceptance.
 
-- Static HTML5 parser: uses main/article region or visible body fallback; ignores scripts, hidden attributes, nav/header/footer/aside/forms and known chrome. Excludes noindex, canonical aliases, redirects, obvious nonpublic paths, symlinks/junctions and unpublished preview markers. Path checks do not substitute for an approved public input scope. CSS-driven visibility and HTTP auth/header directives are not evaluated.
-- Default limits: 100,000 discovered HTML files, 2 GiB input bytes, 3 MiB individual HTML file, ~512 KiB target shard, 4 MiB hard shard limit, 1,024 shards. `--max-pages` and `--max-input-mib` can lower or explicitly adjust scan ceilings. No implicit full crawl; a ceiling breach aborts the stage. A shard may be larger than target for an individual page. Very large text corpora may need a new provider.
-- Browser downloads manifest lazily, tests per-shard Bloom filters, loads candidate shards one by one, keeps a single last-shard adapter cache and merges ranked results. Bloom filters can yield false positives (extra reads); broad terms can still touch all shards. No eager whole-site page-text load. Ranking matches exact normalized tokens, all query terms across a page, title/heading/body weights, section links when valid. No fuzzy search or stemming. Compact widgets show five results; advanced search pages twenty.
-- HTML present on disk is indexed. Dictionary records, documents, and content only fetched/rendered in the browser or on a server require future source adapters or rendered HTML exports. The UI works wherever shared main.js is loaded; legacy pages with no shared scripts need an explicit module inclusion. Files with non-slug paths are skipped. No PDF extraction in this candidate.
-- Local operations are intended for a trusted, stable workspace; do not run concurrent repository modifications. Lock files prevent simultaneous builds/publication, and may need manual removal after an interrupted process only after confirming no process is running.
+### Ranking
 
-## Acceptance
+Exact normalized title (including a title with a trailing parenthetical year range) wins over a contiguous title phrase, then all query terms in a title, then partial title/section/body matches. All-term retrieval, category filters, section IDs, stable pagination and selective hydration are retained. The selected section prioritizes the number of distinct query terms covered; displayed excerpts prefer a contiguous query phrase when present, otherwise a window with broad query coverage. This is not phrase-only retrieval, stemming, fuzzy matching or mathematical rendering. Existing staged indexes remain compatible with the new ranker; the extraction revision requires a new staged build for coverage diagnostics.
 
-Automated tests cover original search semantics, independent discovery, filters, sharded ranking, cancellation, safe paths, resource caps, stage/publish integrity, and legacy body extraction. Real parse5 integration, browser acceptance, full-scale performance, Windows installation and Netlify deployment must be checked on the target system. The distribution was smoke-tested against the supplied shared component files without any MEPS installation. Do not lock v1.0.0 until acceptance passes.
+### Coverage and safety
+
+The old indexer excluded any raw occurrence of an ownership-marker comment. The new engine recognizes actual parsed ownership comments (and leading legacy markers), not escaped or script examples. Metadata title fallback uses existing Open Graph/Twitter title text when no H1 or HTML title is present. It still excludes pages with no authoritative title or no searchable content.
+
+Genuine previews remain blocked. A marker-bearing page that passes every other extraction rule is a candidate for explicit operator approval only. Noindex, canonical alias, redirect, private-path, size and other safeguards remain in force. A verified public page can be admitted via a reviewed path and SHA-256 fingerprint in an independent local JSON Lines approval file. Changed bytes invalidate that approval automatically; an approval never bypasses other exclusion rules. No source content is rewritten and no MEPS metadata or state is consulted at runtime. The marker format is treated as historical input metadata only.
+
+Each completed stage contains:
+
+- `report.json` — original summary plus `coverage.approved`, `reviewable`, `blockedPreview`, `unusedApprovals`.
+- `coverage-review.jsonl` — complete scanned-file exclusion inventory (not limited to the first 200 examples) and accepted marker decisions. Blocked previews include the underlying reason, robots or canonical target when available; these diagnostic values are truncated to 500 characters. Path-discovery exclusions (private folders, symlinks, non-HTML, etc.) are deliberately outside the scanned-file inventory.
+- `coverage-candidates.jsonl` — marker-only pages that pass other extraction checks, with relative path, SHA-256 and abbreviated title. This is NOT an approved list. Never approve a candidate without confirming that the exact local content is intended for public search.
+
+The new extraction cache version forces one fresh extraction pass. Subsequent builds with the same scope can reuse extraction records even when approvals change, because approval evaluation occurs after cache retrieval. Old stages and publication remain untouched.
+
+### Operator workflow (PowerShell 5.1)
+
+Stop preview, install the patch outside the repository, run all tests (38 expected, no skips when parse5 is installed). Build the same public scope dry, then capture the actual stage:
+
+```powershell
+Set-Location C:\MGU
+$mgss = '.\tools\mgu-global-search-system'
+$scope = @('--include','index.html','--include','orientation','--include','community','--include','library','--include','department','--include','news')
+node "$mgss\build.mjs" @scope | Tee-Object -Variable buildOutput
+if ($LASTEXITCODE -ne 0) { throw 'MGSS build failed' }
+$stage = ($buildOutput | Where-Object { $_ -match '^Staged:' } | Select-Object -Last 1) -replace '^Staged:\s*', ''
+if (-not $stage -or -not (Test-Path -LiteralPath (Join-Path $stage 'report.json'))) { throw 'Use the exact Staged path printed above' }
+Get-Content (Join-Path $stage 'report.json') -Raw | ConvertFrom-Json | Select-Object pages,scanned,coverage,excludedCounts
+node "$mgss\preview.mjs" --stage $stage
+```
+
+Stop preview before any further build. Inspect the review inventory and candidate paths. If Rockefeller (or another confirmed public page) is present as a candidate, and you have independently verified that its exact local content is authorized for public search, create a local approvals file from only those selected candidate records. Example for a single independently reviewed page:
+
+```powershell
+$relative = 'library/encyclopedia/biographies/business-figures/john-d-rockefeller.html'
+$candidate = @(Get-Content (Join-Path $stage 'coverage-candidates.jsonl') | Where-Object { (ConvertFrom-Json -InputObject $_).relative -eq $relative })
+if ($candidate.Count -ne 1) { throw 'Not an eligible marker-only candidate; inspect coverage-review.jsonl' }
+$approvals = 'C:\MGU\.mgss-build\coverage-approvals.jsonl'
+if (Test-Path -LiteralPath $approvals) { throw 'Approval file exists; review and merge records deliberately' }
+$candidate | Set-Content -LiteralPath $approvals -Encoding UTF8
+node "$mgss\build.mjs" @scope --coverage-approvals $approvals
+```
+
+Use the newly printed staging directory after every successful build. Retain and supply the reviewed approvals file on future builds; a build without it defaults to no approvals. Never copy the entire candidate inventory into an approvals file without reviewing each record. Noindex and canonical exclusions must be reviewed separately at their source; do not globally disable them. Dynamic dictionary entry templates are still not indexed as individual definitions.
+
+No production publication has been performed. The Windows full-site corpus and actual recovered page count require local acceptance. The developer environment passed 36 of 38 tests; two parser integrations skipped because parse5 is unavailable.
