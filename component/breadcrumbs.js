@@ -1,3 +1,5 @@
+// MEPS shared navigation: explicit HTML routes.
+(function () {
 function titleCaseSlug(slug) {
   const specialNames = {
     "mgu": "MGU",
@@ -15,7 +17,7 @@ function titleCaseSlug(slug) {
   if (specialNames[slug]) return specialNames[slug];
 
   return slug
-    .replace(/[-_]/g,)
+    .replace(/[-_]/g, " ")
     .replace(/\b\w/g, char => char.toUpperCase());
 }
 
@@ -23,28 +25,20 @@ function buildBreadcrumbs() {
   const breadcrumb = document.getElementById("breadcrumb");
   if (!breadcrumb) return;
 
-  const parts = window.location.pathname
-    .split("/")
-    .filter(Boolean)
-    .filter(part => part !== "index.html");
-
-  let path = "/";
-
-  const items = [`<li><a href="/">Home</a></li>`];
-
-  parts.forEach((part, index) => {
-    path += part + "/";
-    const name = titleCaseSlug(part);
-    const isLast = index === parts.length - 1;
-
-    if (isLast) {
-      items.push(`<li aria-current="page">${name}</li>`);
-    } else {
-      items.push(`<li><a href="${path}">${name}</a></li>`);
-    }
-  });
-
-  breadcrumb.innerHTML = `<ol>${items.join("")}</ol>`;
+  const parts = window.location.pathname.split('/').filter(Boolean);
+  if (parts.at(-1) === 'index.html') parts.pop();
+  const ol = document.createElement('ol');
+  function item(name, href) { const li=document.createElement('li'); if(href){const a=document.createElement('a');a.href=href;a.textContent=name;li.append(a);}else{li.textContent=name;li.setAttribute('aria-current','page');}ol.append(li); }
+  item('Home', parts.length ? '/index.html' : null);
+  let route='/';
+  parts.forEach((part,i)=>{route+=part+'/';item(titleCaseSlug(part.replace(/\.html$/i,'')),i===parts.length-1?null:route+'index.html');});
+  breadcrumb.replaceChildren(ol);
 }
 
-document.addEventListener("DOMContentLoaded", buildBreadcrumbs);
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", buildBreadcrumbs);
+} else {
+  buildBreadcrumbs();
+}
+
+})();
