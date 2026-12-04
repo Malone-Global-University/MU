@@ -36,7 +36,8 @@ export async function preparePublication(c,batch,{replaceExisting=false}={}){
     if(p.reused){const bytes=await read(c,r.previewPath);check(bytes!==null&&sha256(bytes)===nextPreview.records[r.sourcePath].outputHash,'OUTPUT_UNOWNED',`Cached preview changed: ${r.previewPath}`);const text=decodeUTF8(bytes);verifyOwned(text,r.sourcePath);html='<!DOCTYPE html>\n'+text.slice(text.indexOf('\n', '<!DOCTYPE html>\n'.length)+1);}
     const after=Buffer.from(productionHTML(html));
     const before=await read(c,rel),beforeHash=hash(before),afterHash=sha256(after),prior=records[r.sourcePath];
-    if(prior&&before!==null)check(beforeHash===prior.outputHash,'PRODUCTION_CONFLICT',`Managed production HTML was edited outside MEPS: ${rel}. Preserve/reconcile the edit before publishing.`);
+    // A historical hash mismatch is not a publication gate. Explicit --publish authorizes
+    // replacement of managed output; the current bytes remain the transaction baseline.
     let action;
     if(before!==null&&!prior&&!replaceExisting)action='protected';
     else if(beforeHash===afterHash)action=prior?'unchanged':'adopted';

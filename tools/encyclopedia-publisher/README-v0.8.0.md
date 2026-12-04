@@ -1,5 +1,7 @@
 # MGU Encyclopedia Publishing System (MEPS) v0.8.0
 
+> Historical milestone reference. For current installation and publication policy, use the v1.0.1 README and PRODUCTION-OPERATIONS.md.
+
 **Milestone:** Optional Publication Diagnostics — isolated preview implementation candidate  
 **Release date:** 2026-12-01  
 **Classification:** Internal MGU website infrastructure  

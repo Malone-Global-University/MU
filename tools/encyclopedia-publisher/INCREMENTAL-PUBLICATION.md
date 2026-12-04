@@ -1,5 +1,7 @@
 # MEPS v0.6.0 — Incremental Publication
 
+> Historical milestone reference. For current installation and publication policy, use the v1.0.1 README and PRODUCTION-OPERATIONS.md.
+
 Release candidate | November 28, 2026 | Internal MGU website infrastructure
 
 ## Scope and baseline

@@ -112,7 +112,7 @@ export async function prepareCollection(c,folder,prepareArticle,prepareDirectory
 }
 // All files are staged before promotion. Rollback restores earlier bytes on caught I/O failures;
 // process termination/power loss still requires inspection and recovery (v0.6).
-export async function commitCollection(c,batch,{publication=null}={}){check(!batch.errors.length,'BATCH_INVALID','Collection validation failed; no writes.');return withWriteLock(c,async()=>{
+export async function commitCollection(c,batch,{publication=null,backupProduction=false}={}){check(!batch.errors.length,'BATCH_INVALID','Collection validation failed; no writes.');return withWriteLock(c,async()=>{
   await ensureNoPending(c);
   check(hash(await readOptional(c,manifestPath))===batch.manifestOldHash&&hash(await readOptional(c,datesPath))===batch.registerHash,'STATE_CHANGED','State or verified date register changed; rebuild.');
   check(json(await batch.fingerprint())===json(batch.fp),'SOURCE_CHANGED','Build dependencies changed; rebuild.');
@@ -137,7 +137,7 @@ export async function commitCollection(c,batch,{publication=null}={}){check(!bat
   const production=publication?await publicationChanges(c,publication):[];
   changes.push(...production);
   addChange(manifestPath,await readOptional(c,manifestPath),batch.manifest);
-  const written=await promote(c,changes,{production:production.length>0});
+  const written=await promote(c,changes,{production:production.length>0,backupProduction});
   return publication?{written,productionCount:production.filter(x=>x.rel.startsWith(c.sourceRoot+'/')).length}:{written};
 });}
 export async function collectionRoutes(c,scan){const routes=[];for(const dir of scan.directories){const input=await directoryInput(c,dir);if(!input)continue;const bytes=await readOptional(c,input.previewPath);if(!bytes)continue;verifyOwned(decodeUTF8(bytes),input.sourcePath);routes.push(input);}return routes;}

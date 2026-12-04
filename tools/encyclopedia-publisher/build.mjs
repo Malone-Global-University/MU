@@ -8,11 +8,11 @@ import {prepareBatch,commitBatch} from './src/batch.mjs';
 import {prepareCollection,commitCollection,directoryLinks,reconcileDates,readState} from './src/collection.mjs';
 import {ensureNoPending} from './src/recovery.mjs';
 import {preparePublication,reportPublication} from './src/publication.mjs';
-const usage='Usage: node tools/encyclopedia-publisher/build.mjs (--source <article.md> | --folder <subject-directory> | --collection <subject-directory>) [--dry-run] [--incremental (collection or publication)] [--diagnostics] [--publish [--replace-existing]]';
+const usage='Usage: node tools/encyclopedia-publisher/build.mjs (--source <article.md> | --folder <subject-directory> | --collection <subject-directory>) [--dry-run] [--incremental (collection or publication)] [--diagnostics] [--publish [--replace-existing] [--backup-production]]';
 try{
   const args=process.argv.slice(2);
   if(args.length===1&&args[0]==='--help'){console.log(usage);process.exit(0);}
-  let source,folder,collection,dryRun=false,incremental=false,diagnostics=false,publish=false,replaceExisting=false;
+  let source,folder,collection,dryRun=false,incremental=false,diagnostics=false,publish=false,replaceExisting=false,backupProduction=false;
   for(let i=0;i<args.length;i++){
     if(args[i]==='--source'&&!source){source=args[++i];check(source&&!source.startsWith('--'),'CLI_INVALID',usage);}
     else if(args[i]==='--folder'&&!folder){folder=args[++i];check(folder&&!folder.startsWith('--'),'CLI_INVALID',usage);}
@@ -21,12 +21,14 @@ try{
     else if(args[i]==='--incremental'&&!incremental)incremental=true;
     else if(args[i]==='--publish'&&!publish)publish=true;
     else if(args[i]==='--replace-existing'&&!replaceExisting)replaceExisting=true;
+    else if(args[i]==='--backup-production'&&!backupProduction)backupProduction=true;
     else if((args[i]==='--diagnostics'||args[i]==='--validate')&&!diagnostics)diagnostics=true;
     else check(false,'CLI_INVALID',usage);
   }
   check([source,folder,collection].filter(Boolean).length===1,'CLI_INVALID',usage);
   check(!incremental||collection||publish,'CLI_INVALID','--incremental requires --collection or --publish.');
   check(!replaceExisting||publish,'CLI_INVALID','--replace-existing requires --publish.');
+  check(!backupProduction||publish,'CLI_INVALID','--backup-production requires --publish.');
   const c=await loadConfig();
   await ensureNoPending(c);
   const {parseSource,normalizeMetadata}=await import('./src/metadata.mjs');
@@ -83,7 +85,7 @@ try{
       const publication=await preparePublication(c,plan,{replaceExisting});
       reportPublication(publication);
       if(dryRun)console.log('PASS: production dry run; no files written.');
-      else{const result=await commitCollection(c,plan,{publication});console.log(`PASS: ${result.productionCount} production HTML file(s) written; ${result.written} total files written including preview and private state. No Git commit or push performed.`);}
+      else{const result=await commitCollection(c,plan,{publication,backupProduction});console.log(`PASS: ${result.productionCount} production HTML file(s) written; ${result.written} total files written including preview and private state. No Git commit or push performed.`);}
     }else if(dryRun)console.log('PASS: no files written.');else{const result=await commitCollection(c,plan);console.log(`PASS: ${result.written} files written (isolated preview and private state). No production files changed.`);}
   }else if(folder){
     const state=(await readState(c)).state;

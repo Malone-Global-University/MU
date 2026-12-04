@@ -8,7 +8,6 @@ description: "Albert King (1923–1992), Mississippi-associated and Arkansas-rai
 
 # Albert King
 
-**Malone Global University | MGU Encyclopedia | Biographies**
 
 ## 1. Overview
 

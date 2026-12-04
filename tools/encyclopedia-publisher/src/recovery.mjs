@@ -17,7 +17,7 @@ function validateRel(c,rel,production=false){check(typeof rel==='string'&&(rel.s
 export async function pending(c){const root=await checkedPath(c.root,recoveryRoot,{missing:true});try{return (await fs.readdir(root,{withFileTypes:true})).filter(x=>x.isDirectory()).map(x=>x.name).sort();}catch(e){if(e.code==='ENOENT')return [];throw e;}}
 export async function ensureNoPending(c){const names=await pending(c);check(!names.length,'RECOVERY_PENDING',`Pending recovery transaction(s): ${names.join(', ')}. Run --recover before building or pruning.`);}
 async function replace(c,rel,bytes){const dest=await checkedPath(c.root,rel,{missing:true});if(bytes===null){try{await fs.unlink(dest);}catch(e){if(e.code!=='ENOENT')throw e;}return;}await fs.mkdir(path.dirname(dest),{recursive:true});const tmp=path.join(path.dirname(dest),`.meps-recover-${randomUUID()}`);try{await durableWrite(tmp,bytes);await fs.rename(tmp,dest);}finally{await fs.rm(tmp,{force:true});}}
-export async function promote(c,changes,{production=false}={}){
+export async function promote(c,changes,{production=false,backupProduction=false}={}){
   if(!changes.length)return 0;
   await ensureNoPending(c);
   const base=await checkedPath(c.root,recoveryRoot,{missing:true});await fs.mkdir(base,{recursive:true});
@@ -35,9 +35,9 @@ export async function promote(c,changes,{production=false}={}){
       if(after!==null)await durableWrite(path.join(dir,`${i}.after`),after);
       entries.push({rel:change.rel,beforeHash:digest(before),afterHash:digest(after)});
     }
-    // Keep a separate before-image backup of production changes, including ownership state.
+    // Optional persistent before-images; the temporary recovery journal is always retained until completion.
     // An interrupted backup cannot have altered public destinations.
-    if(production){
+    if(production&&backupProduction){
       const backupRel=`${publicationBackupRoot}/${id}`;
       const backup=await checkedPath(c.root,backupRel,{missing:true});await fs.mkdir(backup,{recursive:true});await checkedPath(c.root,backupRel);
       const saved=[];

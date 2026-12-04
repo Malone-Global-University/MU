@@ -1,5 +1,7 @@
 # MEPS v0.7.0 — Publication Auditing and Recovery
 
+> Historical milestone reference. For current installation and publication policy, use the v1.0.1 README and PRODUCTION-OPERATIONS.md.
+
 Release candidate | December 1, 2026 | Internal MGU website infrastructure
 
 ## Scope

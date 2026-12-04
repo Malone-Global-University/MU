@@ -1,5 +1,7 @@
 # MEPS v0.8.0 — Optional Publication Diagnostics
 
+> Historical milestone reference. For current installation and publication policy, use the v1.0.1 README and PRODUCTION-OPERATIONS.md.
+
 MEPS is a static site publisher. It prepares HTML previews from eligible Markdown, applies the shared presentation shell, and maintains collection state. An approved MGU Article Metadata Standard is not a release prerequisite. Editorial consistency and link completeness are decisions for authors and reviewers, not conditions for a successful build.
 
 ## Ordinary publishing

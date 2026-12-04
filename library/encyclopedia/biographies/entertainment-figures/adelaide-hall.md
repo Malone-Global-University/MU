@@ -1,6 +1,5 @@
 # Adelaide Hall (1901–1993)
 
-**MGU Encyclopedia — Biographies — Entertainment Figures**
 
 Adelaide Louise Estelle Hall (October 20, 1901 – November 7, 1993) was an American-born jazz singer, dancer, actress, recording artist, broadcaster and nightclub proprietor whose career linked African American musical theater, the development of jazz vocal technique and British popular entertainment. She established her reputation on the American stage during the 1920s, recorded a celebrated wordless vocal with Duke Ellington in 1927, and became a leading performer in Lew Leslie's *Blackbirds of 1928*. She later worked with pianist Art Tatum, developed entertainment businesses with her husband, Bertram Hicks, and settled in Britain before the Second World War.
 
