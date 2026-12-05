@@ -7,8 +7,8 @@ directory: "encyclopedia"
 subdirectory: "biographies"
 category: "entertainment-figures"
 extension: ".html"
-ledger_id: "ent_0001"
-permanent_id: "f55166b1-97f8-48dd-9c18-bf75aaa2a79a"
+ledger_id: "ENT_0001"
+uuid: "f55166b1-97f8-48dd-9c18-bf75aaa2a79a"
 
 tags:
   - african-american-history
