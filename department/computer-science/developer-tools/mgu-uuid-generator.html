@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>MGU UUID Generator</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color-scheme:light;--ink:#172536;--muted:#546576;--edge:#d7e0e8;--blue:#185c8e;--pale:#f3f7fb;--bg:#eaf0f6}
+    *{box-sizing:border-box}
+    body{margin:0;padding:32px 16px;background:var(--bg);color:var(--ink)}
+    main{max-width:850px;margin:auto;background:white;border:1px solid var(--edge);border-radius:16px;padding:clamp(20px,4vw,38px);box-shadow:0 12px 38px rgba(34,54,74,.08)}
+    header{border-bottom:1px solid var(--edge);padding-bottom:20px;margin-bottom:20px}
+    .overline{text-transform:uppercase;letter-spacing:.11em;color:var(--blue);font-size:11px;font-weight:700}
+    h1{font-size:clamp(25px,4vw,35px);margin:7px 0 8px}
+    p{color:var(--muted);line-height:1.5;margin:6px 0}
+    .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0}
+    button{font:inherit;cursor:pointer;border:1px solid var(--edge);border-radius:9px;padding:11px 15px;background:white;color:var(--ink);font-weight:600}
+    button:focus-visible{outline:3px solid #69b5ee;outline-offset:2px}
+    button.primary{border-color:var(--blue);background:var(--blue);color:white}
+    button:hover{filter:brightness(.95)}
+    .small{font-size:13px;padding:8px 12px}
+    .outline{border-style:dashed}
+    .results{list-style:none;margin:0;padding:0;max-height:450px;overflow:auto;border:1px solid var(--edge);border-radius:10px}
+    .results li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 13px;border-bottom:1px solid var(--edge)}
+    .results li:last-child{border-bottom:0}
+    .uuid{min-width:0;word-break:break-word;font-family:Consolas,"Courier New",monospace;font-size:15px;font-variant-numeric:tabular-nums;user-select:all}
+    .below{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin:12px 0 18px}
+    .meta{font-size:13px;color:var(--muted)}
+    .sample{background:var(--pale);border:1px solid var(--edge);border-radius:9px;padding:15px;margin-top:16px}
+    code{font-family:Consolas,"Courier New",monospace;overflow-wrap:anywhere}
+    .status{min-height:1.5em;font-size:13px;color:#21603a}
+    .error{color:#b42318}
+    @media(max-width:650px){.results li{align-items:flex-start}.uuid{font-size:13px}.controls button{flex:1}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="overline">Malone Global University · Development Utilities</div>
+    <h1>UUID Generator</h1>
+    <p>Generate standard <strong>UUID version 4</strong> identifiers for the <code>permanent_id</code> field in MGU Markdown front matter. Each ID is generated locally in your browser using cryptographically secure random bytes.</p>
+  </header>
+  <div class="controls">
+    <button type="button" class="primary" id="one">Generate 1 UUID</button>
+    <button type="button" id="ten">Generate 10 UUIDs</button>
+    <button type="button" id="hundred">Generate 100 UUIDs</button>
+  </div>
+  <div class="below">
+    <span id="count" class="meta">0 UUIDs generated</span>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <button type="button" id="copyAll" class="small">Copy all</button>
+      <button type="button" id="download" class="small">Download .txt</button>
+      <button type="button" id="clear" class="small outline">Clear</button>
+    </div>
+  </div>
+  <ol id="results" class="results" aria-label="Generated UUIDs"></ol>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="sample">
+    <p><strong>MGU YAML example</strong></p>
+    <code id="yaml">permanent_id: ""</code>
+    <p class="meta">The YAML preview uses the newest UUID; click its Copy button to paste it into a biography.</p>
+  </div>
+</main>
+<script>
+(function(){
+'use strict';
+const ids=[];
+const results=document.getElementById('results');
+const count=document.getElementById('count');
+const status=document.getElementById('status');
+const yaml=document.getElementById('yaml');
+function notify(message,error=false){status.textContent=message;status.classList.toggle('error',error);}
+function uuidV4(){
+  if(!window.crypto || typeof window.crypto.getRandomValues!=='function') throw new Error('A browser with Web Crypto support is required.');
+  const b=new Uint8Array(16);window.crypto.getRandomValues(b);
+  b[6]=(b[6]&0x0f)|0x40;b[8]=(b[8]&0x3f)|0x80;
+  const h=Array.from(b,v=>v.toString(16).padStart(2,'0'));
+  return h.slice(0,4).join('')+'-'+h.slice(4,6).join('')+'-'+h.slice(6,8).join('')+'-'+h.slice(8,10).join('')+'-'+h.slice(10).join('');
+}
+async function copyText(value){
+  // Clipboard API may be restricted for locally opened HTML, so provide a fallback.
+  if(navigator.clipboard && window.isSecureContext){try{await navigator.clipboard.writeText(value);return true;}catch(e){}}
+  const el=document.createElement('textarea');el.value=value;el.setAttribute('readonly','');el.style.position='fixed';el.style.opacity='0';document.body.appendChild(el);el.select();
+  let ok=false;try{ok=document.execCommand('copy');}catch(e){}el.remove();
+  if(!ok){window.prompt('Copy the UUID text:',value);return false;}return true;
+}
+function render(){
+  results.replaceChildren();
+  const fragment=document.createDocumentFragment();
+  for(const value of ids){
+    const li=document.createElement('li');const display=document.createElement('span');display.className='uuid';display.textContent=value;
+    const btn=document.createElement('button');btn.type='button';btn.className='small';btn.textContent='Copy';btn.setAttribute('aria-label','Copy UUID '+value);
+    btn.addEventListener('click',async()=>{if(await copyText(value))notify('UUID copied.');});
+    li.append(display,btn);fragment.appendChild(li);
+  }
+  results.appendChild(fragment);
+  count.textContent=ids.length+' UUID'+(ids.length===1?'':'s')+' generated';
+  yaml.textContent='permanent_id: "'+(ids[0]||'')+'"';
+}
+function generate(n){
+  try{
+    const current=new Set(ids);
+    for(let i=0;i<n;i++){let v;do{v=uuidV4();}while(current.has(v));current.add(v);ids.unshift(v);}
+    render();notify(n+' new UUID'+(n===1?'':'s')+' generated.');
+  }catch(e){notify(e.message,true);}
+}
+document.getElementById('one').addEventListener('click',()=>generate(1));
+document.getElementById('ten').addEventListener('click',()=>generate(10));
+document.getElementById('hundred').addEventListener('click',()=>generate(100));
+document.getElementById('copyAll').addEventListener('click',async()=>{if(!ids.length){notify('Generate a UUID first.',true);return;}if(await copyText(ids.join('\n')))notify('All UUIDs copied.');});
+document.getElementById('download').addEventListener('click',()=>{if(!ids.length){notify('Generate a UUID first.',true);return;}const url=URL.createObjectURL(new Blob([ids.join('\r\n')+'\r\n'],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='mgu-uuids.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);notify('UUID list downloaded.');});
+document.getElementById('clear').addEventListener('click',()=>{ids.length=0;render();notify('List cleared.');});
+generate(1);
+})();
+</script>
+</body>
+</html>
