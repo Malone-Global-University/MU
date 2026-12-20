@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Lead Belly
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Huddie William Ledbetter**, widely known as **Lead Belly** (born **circa 1888**; died **December 6, 1949**), was an American singer, instrumentalist, composer, arranger, and interpreter of vernacular song whose career linked the musical worlds of Louisiana, Texas, the prison system, the recording studio, and the northern folk revival. Associated above all with a resonant **twelve-string guitar**, he also played accordion and other instruments and knew an extraordinary repertoire encompassing **blues, work songs, spirituals, children's songs, dance tunes, ballads, cowboy songs, topical compositions, and popular music**. Lead Belly was not simply a “blues singer,” although blues was fundamental to his repertoire. His significance lay partly in his ability to move among musical forms that later commercial categories tended to separate. [1–4]
 

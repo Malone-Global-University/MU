@@ -27,7 +27,8 @@ reviewed_date: null
 last_edited_by: null
 last_edited_date: null
 ---
-# Shirley Temple (1928–2014)
+
+## Overview
 
 **MGU Encyclopedia — Biographies — Entertainment Figures**
 

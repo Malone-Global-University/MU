@@ -29,12 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Lowell Fulson
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
-
+## Overview
 **Lowell Fulson** (**March 31, 1921 – March 6 or 7, 1999**), also billed on many releases as **Lowell Fulsom**, was an American blues guitarist, singer, songwriter, bandleader and recording artist whose career linked the country blues of Oklahoma and Texas with the electric, jazz-inflected music of postwar California. Beginning with small-combo records made in Oakland after World War II, he helped establish a commercially successful West Coast blues language, scored rhythm-and-blues hits, developed influential younger musicians in his touring ensembles, and repeatedly adapted his work to changing tastes without surrendering his recognizable guitar phrasing or vocal identity. His best-known recordings include **“Three O'Clock Blues,” “Blue Shadows,” “Lonesome Christmas,” “Every Day I Have the Blues,” “Reconsider Baby,” “Black Nights,”** and **“Tramp.”** [1–3, 5–7]
 
 Fulson's importance rests on several achievements that need to be considered together. As a guitarist he could play direct, blues-centered single-note lines with a deliberate singing quality while fitting them into arrangements that employed piano, saxophones, and a strong rhythm section. As a singer he preferred an unhurried, conversational delivery whose sense of disappointment, wounded pride, sly humor, or determination was clear without exaggerated theatrical effects. As a songwriter he produced enduring material that other artists adapted into their own repertoires. And as a professional bandleader he helped organize a style of urban Black popular music that crossed the customary boundaries between blues, jump blues, rhythm and blues, and later soul. [2–3, 6–7]

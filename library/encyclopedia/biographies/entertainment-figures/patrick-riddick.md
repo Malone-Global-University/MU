@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Patrick Riddick
+## Overview
 
 **Patrick D. Riddick**, frequently styled **Elder Patrick Riddick**, is an American gospel choir director, vocalist, musical arranger, educator, and Christian minister associated with the Hampton Roads region of Virginia. He is the founder and conductor of **D'vyne Worship**, a large gospel choir organized in Virginia Beach in **2001** from a young-adult choir at New Jerusalem Church of God in Christ. Riddick's career links the musical practices of African American Pentecostal congregations with university choirs, denominational conferences, commercial gospel recordings, and television. His conducting is known for a highly animated yet structured approach to rehearsal and live performance. His work with D'vyne Worship has included traditional gospel, contemporary compositions, anthems, and worship music intended for congregational participation. [1–3]
 

@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Daniel Winans
+## Overview
 
 **Daniel Winans** (born circa 1960) is an American gospel singer, songwriter, producer, and recording artist from Detroit, Michigan. A son of David “Pop” Winans and Delores “Mom” Winans, he belongs to one of the most influential musical families in modern American gospel. Unlike his brothers Ronald, Michael, Carvin, and Marvin, who formed the quartet **the Winans**, Daniel pursued a separately identified recording career, initially as the leader of **Daniel Winans & the Second Half** and subsequently under his own name. His most important early recordings include *Daniel Winans and the Second Half* (1987), *Brotherly Love* (1989; subsequently cataloged by some digital distributors as 1990), and *Not in My House* (1994). His later catalog includes *First Love* (2011), *Family* (2014), and *Duets with Daniel* (2026). [1–8]
 

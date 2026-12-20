@@ -30,7 +30,8 @@ reviewed_date: null
 last_edited_by: null
 last_edited_date: null
 ---
-# Red Skelton
+
+## Overview
 
 **Richard Bernard “Red” Skelton (July 18, 1913 – September 17, 1997)** was an American comedian, actor, pantomimist, writer, radio broadcaster, television host and painter. His career extended from traveling variety shows and vaudeville to Hollywood feature films, nationally sponsored radio and two decades of weekly network television. He became one of the best-known American interpreters of physical comedy, combining elaborate facial expressions, vocal characterization, slapstick and sentimental clowning.
 

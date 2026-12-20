@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Albertina Walker
+## Overview
 
 **Albertina Walker** (August 29, 1929 – October 8, 2010) was an American gospel singer, songwriter, group leader, and recording artist whose career helped establish Chicago as a national center of African American sacred music. Widely known as the **Queen of Gospel**, Walker achieved prominence during the 1950s as the leader of the Caravans, an ensemble distinguished by its powerful individual singers, flexible vocal arrangements, and collective approach to religious expression. Her deep contralto, deliberate phrasing, and commanding delivery made her one of the characteristic voices of traditional gospel.
 

@@ -29,7 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Thurston Frazier
+## Overview
 
 **Thurston Gilbert Frazier** (1930–1974), professionally known as **Thurston G. Frazier**, was an African American gospel singer, composer, arranger, choir director, music publisher, and educator. A prominent participant in the development of gospel music in Southern California during the 1950s and 1960s, he helped transform the large church choir into an important vehicle for modern gospel composition, commercial recording, religious broadcasting, and musical instruction. His work connected the older tradition of arranged spirituals with the increasingly rhythmically expressive gospel chorus.
 

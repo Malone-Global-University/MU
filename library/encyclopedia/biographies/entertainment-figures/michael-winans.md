@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Michael Winans
+## Overview
 
 **Michael Winans** (born **June 5, 1959**, according to widely reproduced biographical listings) is an American gospel singer, songwriter, recording artist, and producer best known as the youngest member of the original four-man **Winans** vocal quartet. Alongside his brothers **Ronald, Carvin, and Marvin Winans**, he participated in a series of influential gospel recordings that connected church-rooted harmony with contemporary soul, rhythm and blues, and eventually new jack swing. The brothers became one of the most visible gospel ensembles of the 1980s and early 1990s. Michael's identity within that history is not simply that of a relative of famous musicians: he was one of the quartet's four voices, a contributor to its writing and performance, and a musician who could explain its aesthetic and religious commitments in his own words. [1–5]
 

@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Israel Houghton
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Israel Houghton** (born **May 19, 1971**) is an American gospel and contemporary Christian music singer, songwriter, guitarist, keyboardist, music producer, arranger, and worship leader. Born in **Oceanside, California**, and formed musically in churches across the American Southwest, he became widely known as the artistic leader of **Israel & New Breed**, the performing and recording community whose rhythmic, multilingual, and genre-crossing worship music influenced congregations well beyond its original audience. His repertoire includes the widely sung **“You Are Good,” “Friend of God,” “Again I Say Rejoice,” “Not Forgotten,” “Moving Forward,” “Jesus at the Center,”** and **“Your Presence Is Heaven.”** Some of these songs are his own compositions, others were written with collaborators, and still others became associated with his performances despite originating with different authors. The distinctions are essential to describing his career accurately. [1–5, 18–20]
 

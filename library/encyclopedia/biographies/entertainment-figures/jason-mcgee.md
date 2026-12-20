@@ -21,14 +21,14 @@ tags:
 written_by: "ChatGPT Sol-6.0"
 written_date: "2026-12-08"
 
-reviewed_by: "Unrecorded"
-reviewed_date: "2026-11-30"
+reviewed_by: null
+reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jason McGee
+## Overview
 
 **Jason McGee** is an American gospel singer, choir director, vocal arranger, actor, and creative producer from Bakersfield, California. He is known both for his lead singing with Bishop Noel Jones and the City of Refuge Sanctuary Choir and for founding and directing the Los Angeles-based ensemble **Jason McGee & The Choir** in 2015. His work connects African American church choral traditions with commercial recording, televised performances, film soundtracks, and collaborations across popular-music genres. Rather than restricting a gospel choir to church concerts, he has developed ensembles capable of functioning as worship groups, studio collaborators, and large-scale performance units. [1–4]
 

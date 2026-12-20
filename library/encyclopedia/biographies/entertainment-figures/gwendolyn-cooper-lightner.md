@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Gwendolyn Cooper Lightner
+## Overview
 
 **Gwendolyn Cooper Lightner** (June 28, 1925 – August 22, 1999), also known as **Gwen Lightner**, was an African American gospel pianist, arranger, choir organizer, music educator, and accompanist. Her work helped establish Los Angeles as a major center of African American gospel music during the decades following the Second World War. Trained in classical music and subsequently immersed in the developing gospel tradition of Chicago, she became an important interpreter of rhythmically expressive gospel piano accompaniment on the West Coast.
 

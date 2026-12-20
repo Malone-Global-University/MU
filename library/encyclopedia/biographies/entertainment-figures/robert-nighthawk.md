@@ -27,11 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Robert Nighthawk
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Robert Nighthawk** (**November 30, 1909 – November 5, 1967**), born **Robert Lee McCollum** and sometimes rendered **McCullum**, was an American blues singer, guitarist, harmonica player, and itinerant bandleader whose slide-guitar playing created a vital bridge between the rural Mississippi Delta and the developing electric blues of Chicago. During the 1930s he made records as **Robert Lee McCoy**, and also appeared under names including **Rambling Bob** and **Peetie's Boy**. His eventual professional name came from his 1937 record **“Prowling Night-Hawk.”** His recording career encompassed Bluebird and Decca sessions before World War II, important **Aristocrat/Chess** sides around 1949–1950, and work for **United/States** in 1951–1952. Among his most enduring recordings are **“Prowling Night-Hawk,” “Annie Lee Blues,” “Black Angel Blues,” “The Moon Is Rising,” “Crying Won't Help You,” “Take It Easy Baby,”** and **“Bricks in My Pillow.”** [1–7]
 

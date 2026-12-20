@@ -25,11 +25,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Doris Akers
+## Overview
+
 
 **Doris Mae Akers** (May 21, 1923 – July 26, 1995) was an American gospel singer, songwriter, pianist, arranger, music publisher, and choir director. Often called Miss Gospel Music, Akers became a significant figure in the development of gospel music on the West Coast and in the circulation of African American religious songs across denominational and racial boundaries. Her best-known compositions include “Lead Me, Guide Me,” “Sweet, Sweet Spirit,” “You Can't Beat God Giving,” and “Lord, Don't Move the Mountain,” the last associated with her collaboration with Mahalia Jackson.
 

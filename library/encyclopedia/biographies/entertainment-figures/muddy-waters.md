@@ -29,11 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Muddy Waters
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **McKinley Morganfield**, known professionally as **Muddy Waters** (**April 4, probably 1913 – April 30, 1983**), was an American blues singer, guitarist, songwriter, recording artist, and bandleader whose career connected the rural musical culture of the Mississippi Delta to the electrically amplified sound of postwar Chicago. His recordings and bands helped establish a model of Chicago blues in which the lead singer's voice and guitar interacted with amplified harmonica, a second guitar, piano, bass, and drums. His repertoire—among it **“I Can't Be Satisfied,” “I Feel Like Going Home,” “Rollin' Stone,” “I'm Your Hoochie Coochie Man,” “I Just Want to Make Love to You,” “Mannish Boy,”** and **“Got My Mojo Working”**—became foundational for blues performance and rock and roll. He did not invent either the blues or its electrical amplification. His achievement was to make a particular combination of Delta vocal rhetoric, slide-guitar phrasing, ensemble dynamics, and forceful stage identity into an enduring urban musical language. [1–3, 7, 9]
 

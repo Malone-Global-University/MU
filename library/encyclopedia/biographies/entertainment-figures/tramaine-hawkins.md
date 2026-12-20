@@ -27,7 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Tramaine Hawkins
+## Overview
 
 **Tramaine Aunzola Davis** (born October 11, 1951), professionally known as **Tramaine Hawkins** and also credited on some recordings simply as **Tramaine**, is an American gospel singer whose career has connected the African American church, the Hawkins family's influential recordings, national concert stages, and several branches of the commercial music industry. Raised in the San Francisco Bay Area, she first recorded as a child with the Heavenly Tones, participated in the musical circle associated with Edwin and Walter Hawkins, and became a defining solo voice of the *Love Alive* repertory. Her interpretations of “Changed” and “Goin' Up Yonder” helped make those songs enduring standards of contemporary gospel. [1–4]
 

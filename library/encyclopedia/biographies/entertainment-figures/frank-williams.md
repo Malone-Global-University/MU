@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Frank Williams
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Franklin Delano “Frank” Williams** (**1947 – March 22, 1993**) was an American gospel singer, guitarist, songwriter, producer, recording executive, and founder of the **Mississippi Mass Choir**. Born in southwest Mississippi into a family deeply involved in gospel music, he first performed with family ensembles and became a prominent member of the **Jackson Southernaires**. He later assumed leadership of gospel operations at Jackson-based **Malaco Records**, helping build a durable commercial home for singers and groups rooted in African American church traditions. In 1988, while still a major figure in quartet music and the recording business, he organized the Mississippi Mass Choir: a statewide ensemble that rapidly became one of gospel music's most commercially successful choirs. [1–7]
 

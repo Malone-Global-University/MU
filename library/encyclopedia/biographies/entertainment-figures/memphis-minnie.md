@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Memphis Minnie
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Memphis Minnie** (**1897 – August 6, 1973**), born **Lizzie Douglas** and also known early in life as **“Kid” Douglas**, was an American blues singer, guitarist, songwriter, and working bandleader. Her recorded career began in **1929** with guitarist and vocalist **Kansas Joe McCoy** and continued into the early 1950s. Over those decades, she developed an unusually durable musical identity that crossed regional and commercial categories: country-blues guitar duets, Memphis street entertainment, small-group Chicago blues, electric-guitar performance, and recordings intended for African American audiences navigating the Great Depression, migration, war, and postwar change. Her most widely remembered recordings include **“Bumble Bee,” “When the Levee Breaks,” “In My Girlish Days,” “Nothing in Rambling,” “Looking the World Over,” “Black Rat Swing,”** and **“Me and My Chauffeur Blues.”** [1–5]
 

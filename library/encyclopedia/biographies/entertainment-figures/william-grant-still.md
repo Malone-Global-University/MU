@@ -29,7 +29,7 @@ reviewed_date: null
 last_edited_by: null
 last_edited_date: null
 ---
-# William Grant Still
+## Overview
 
 **William Grant Still (May 11, 1895 – December 3, 1978)** was an American composer, conductor, instrumentalist, arranger and orchestrator whose career joined the commercial music industry of the Jazz Age to the institutions of American concert music. His works encompassed symphonies, operas, ballets, chamber music, art songs, choral compositions and music for broadcasting and motion pictures. He is particularly associated with his *Afro-American Symphony*, first performed in 1931, and *Troubled Island*, produced by the New York City Opera in 1949.
 

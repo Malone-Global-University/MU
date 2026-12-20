@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Karen Clark Sheard
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Karen Clark Sheard** (born **November 15, 1960**, in Detroit, Michigan) is an American gospel singer, songwriter, recording artist, and entrepreneur. A member of **the Clark Sisters**, the influential family vocal ensemble developed under the leadership of their mother, Dr. **Mattie Moss Clark**, she helped establish a style of modern gospel singing noted for wide-ranging soprano passages, rapidly ornamented melodies, dramatic shifts of vocal color, and an intense connection to the expressive practices of the Black church. Her career has combined decades of ensemble work with an independently significant solo catalog, beginning with *Finally Karen* in 1997 and extending through *Still Karen* in 2024. [1–5]
 

@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Rev. Milton Brunson
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Reverend Milton R. Brunson** (**June 28, 1929 – April 1, 1997**) was an American gospel musician, choir director, recording producer, preacher, pastor, broadcaster, and advocate for young people. Born and raised in **Chicago, Illinois**, he established the **Thompson Community Singers** in **1948** while still a student at McKinley High School. The ensemble, popularly called **the Tommies**, became an exceptionally durable model for an African American community choir assembled across congregational boundaries. Its membership, repertoire, touring work, and recordings helped connect the early gospel-chorus movement with the mass-choir sound of the 1980s and 1990s. Brunson was more than the public name on the records: he created the organization, sustained its working relationships, developed young performers, pastored a church, and introduced a practical institutional structure through which Black sacred music could reach national audiences. [1–5]
 

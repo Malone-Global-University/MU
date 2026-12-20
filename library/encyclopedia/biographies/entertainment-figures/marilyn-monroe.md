@@ -26,7 +26,8 @@ reviewed_date: null
 last_edited_by: null
 last_edited_date: null
 ---
-# Marilyn Monroe
+
+## Overview
 
 **Marilyn Monroe** (born **Norma Jeane Mortenson**, June 1, 1926 – August 1962) was an American actress, model, singer, and film producer who became one of the most recognizable personalities of twentieth-century cinema. A major star of the Hollywood studio system during the 1950s, she appeared in films that included *Niagara* (1953), *Gentlemen Prefer Blondes* (1953), *The Seven Year Itch* (1955), *Bus Stop* (1956), *Some Like It Hot* (1959), and *The Misfits* (1961). Her performances combined glamour, comic timing, musical ability, and an unusual capacity to convey vulnerability within commercial entertainment.
 

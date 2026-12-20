@@ -31,11 +31,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Mamie Smith
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Mamie Smith** (born **Mamie Robinson**, **May 26, 1891**, according to later Cincinnati archival research; died **1946**) was an American singer, dancer, stage entertainer, and film actress whose recording of **“Crazy Blues”** with her Jazz Hounds in **1920** became a turning point in the history of blues and American popular recording. She came to commercial recording as an experienced vaudeville performer rather than as an unknown singer suddenly discovered by a record executive. Her ability to project a theatrical song, sustain a commanding stage presence, and communicate expressive feeling through a studio microphone made it possible for her work to reach audiences far beyond the theaters where she had established her reputation. [1–7]
 

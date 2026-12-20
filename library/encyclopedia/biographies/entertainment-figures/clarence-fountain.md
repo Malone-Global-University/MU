@@ -23,11 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Clarence Fountain
+## Overview
 
 **Clarence Fountain** (November 28, 1929 – June 3, 2018) was an American gospel singer, ensemble leader, and founding member of the **Blind Boys of Alabama**, one of the most enduring groups in African American sacred music. Recognized for his commanding baritone, impassioned lead singing, and ability to direct an ensemble through intensely expressive live performances, Fountain helped carry Black gospel quartet music from segregated southern churches and schools to major concert halls, theaters, record labels, and international festivals. His career lasted nearly eight decades, beginning with schoolmates singing in Talladega, Alabama, in 1939 and continuing, through recordings and occasional late appearances, into the twenty-first century. [1–4]
 

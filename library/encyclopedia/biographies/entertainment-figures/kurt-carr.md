@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Kurt Carr
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Kurt Carr** is an American gospel composer, pianist, arranger, producer, choir director, recording artist, and educator whose songs have become part of the repertoire of African American churches and diverse Christian congregations internationally. A native of Hartford, Connecticut, he studied music at the University of Connecticut before working with **James Cleveland**, **Andraé Crouch**, and the **West Angeles Church of God in Christ**. He formed the **Kurt Carr Singers**, an ensemble through which he developed a recognizable approach to congregational anthems: direct spiritual language, strong melodic hooks, intricate gospel vocal writing, and sustained passages that invite a room to sing together. His best-known compositions and associated recordings include “For Every Mountain,” “In the Sanctuary,” “I Almost Let Go,” “God Blocked It,” “God Great God,” and “The Presence of the Lord Is Here.” [1–6]
 

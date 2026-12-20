@@ -25,11 +25,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Dorothy Combs Morrison
+## Overview
+
 
 **Dorothy Marie Combs** (born May 8, 1944), professionally known as **Dorothy Combs Morrison** or **Dorothy Morrison**, is an American gospel, soul, and blues vocalist whose lead performance on the Edwin Hawkins Singers’ recording of **“Oh Happy Day”** helped bring an African American church sound to international popular-music audiences. Raised in the San Francisco Bay Area after her birth in Longview, Texas, Morrison developed her singing within a large musical family and the Church of God in Christ. Her voice—rhythmically flexible, dramatically expressive, and firmly anchored in congregational call-and-response—became the human center of a recording that reached No. 4 on the *Billboard* Hot 100 in 1969. The song received the Grammy Award for Best Soul Gospel Performance at the 1970 ceremony, under the Edwin Hawkins credit. [1–7]
 

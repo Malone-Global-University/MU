@@ -25,11 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jessy Dixon
+## Overview
 
 **Jessy Dixon** (March 12, 1938 – September 26, 2011) was an American gospel singer, pianist, songwriter, choir leader, and Christian minister. Born in San Antonio, Texas, he developed his musical ability in church, moved into Chicago's flourishing gospel community through an association with the Reverend James Cleveland, and established a career that reached Black church congregations, commercial gospel audiences, international concert halls, popular-music recording studios, and television viewers. His repertory combined the direct emotional language of traditional gospel with rhythmic ideas drawn from soul, blues, jazz, and contemporary Christian music. [1–5]
 

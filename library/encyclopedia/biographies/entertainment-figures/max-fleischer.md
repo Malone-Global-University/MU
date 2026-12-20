@@ -27,7 +27,8 @@ reviewed_date: null
 last_edited_by: null
 last_edited_date: null
 ---
-# Max Fleischer
+
+## Overview
 
 **Max Fleischer** (1883 – September 11, 1972) was an American animator, inventor, film producer, and studio executive who helped establish animation as a major form of commercial motion-picture entertainment. Together with his younger brother Dave Fleischer, he developed the *Out of the Inkwell* cartoons and founded the production company that became Fleischer Studios. During the 1930s and early 1940s, the company produced animated films featuring Koko the Clown, Betty Boop, Popeye the Sailor, and Superman, as well as two feature-length animated films.
 

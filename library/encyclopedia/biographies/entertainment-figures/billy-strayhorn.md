@@ -24,12 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# Billy Strayhorn (1915–1967)
 
-**MGU Encyclopedia — Biographies — Entertainment Figures**
+## Overview
 
 William Thomas "Billy" Strayhorn was an American composer, pianist, arranger and lyricist whose work helped transform the language of twentieth-century jazz. His nearly three-decade association with Duke Ellington produced some of the most enduring music in the American orchestral repertoire. Strayhorn wrote *Take the 'A' Train*, *Lush Life*, *Chelsea Bridge*, *A Flower Is a Lovesome Thing*, *Passion Flower* and numerous other works, and contributed to extended compositions that enlarged the artistic possibilities of the jazz orchestra.
 

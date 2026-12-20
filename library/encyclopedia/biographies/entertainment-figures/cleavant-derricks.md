@@ -26,11 +26,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Cleavant Derricks
+## Overview
 
 **Cleavant Derricks** (May 13, 1910 – April 14, 1977), also known as **the Reverend Cleavant Derricks** or **Cleavant Derricks Sr.**, was an American Baptist minister, gospel songwriter, choir director, music arranger, and recording artist. He is best remembered for “Just a Little Talk with Jesus,” a gospel standard first published in 1937, and for compositions including “We'll Soon Be Done With Troubles and Trials,” “When God Dips His Love in My Heart,” and “When He Blessed My Soul.” His work circulated across African American churches, white Southern gospel singing conventions, commercial recordings, and later interdenominational hymnals. [1–5]
 

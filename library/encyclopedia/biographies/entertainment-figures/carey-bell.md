@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Carey Bell
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Carey Bell Harrington** (**November 14, 1936 – May 6, 2007**), professionally known as **Carey Bell**, was an American blues harmonica player, singer, bandleader, and recording artist whose career bridged Mississippi country-blues traditions and several generations of Chicago electric blues. Born in **Macon, Mississippi**, he learned to play harmonica as a child, gained practical musical experience with pianist **Lovie Lee**, and moved to **Chicago in 1956**. There he learned in proximity to **Little Walter Jacobs** and **Big Walter Horton**, the two musicians most frequently identified as his important models. Eventually he worked alongside **Earl Hooker, Muddy Waters, Willie Dixon**, and numerous other artists. The result was a long professional life spent both leading groups and supplying harmonica for the sessions and stages of others. [1–4]
 

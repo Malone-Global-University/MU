@@ -27,15 +27,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Deitrick Haddon
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Deitrick Vaughn Haddon** (born May 17, 1973) is an American gospel singer, songwriter, choir director, producer, pastor, actor, filmmaker, and television personality whose career links the Detroit church-choir tradition with contemporary rhythm and blues, hip-hop, dance music, and audiovisual storytelling. He came to prominence leading the **Voices of Unity**, a Detroit-based gospel choir with roots in the congregation where he grew up, before extending his recording career under his own name. Albums such as *Lost & Found* (2002), *Crossroads* (2004), *7 Days* (2006), *Revealed* (2008), *Church on the Moon* (2011), *R.E.D. (Restoring Everything Damaged)* (2013), and *Masterpiece* (2015) established him as a prominent, sometimes polarizing exponent of progressive gospel music. His later work returned repeatedly to choral performance through Voices of Unity and the Los Angeles-based Hill City musical community. [1–7]
 

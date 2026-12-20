@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Ronald Winans
+## Overview
 
 **Ronald Winans** (June 30, 1956 – June 17, 2005), professionally known as **Ron Winans**, was an American gospel singer, recording artist, choir organizer, and member of the original four-brother vocal group **the Winans**. Born into Detroit's influential Winans musical family, he helped establish a style of contemporary gospel that combined church-rooted harmony and sacred texts with the production methods and rhythmic language of modern soul and rhythm and blues. With brothers Michael, Carvin, and Marvin, he participated in a nationally recognized body of recordings, including *Introducing the Winans*, *Let My People Go*, *Decisions*, *Live at Carnegie Hall*, *Return*, *All Out*, and *Heart & Soul*. His Recording Academy profile records five Grammy Award wins and thirteen nominations, predominantly associated with performances by the quartet. [1–4]
 

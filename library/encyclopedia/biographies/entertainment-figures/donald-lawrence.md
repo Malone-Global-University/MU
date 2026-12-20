@@ -24,11 +24,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Donald Lawrence
+## Overview
+
 
 **Donald Lawrence** (born May 4, 1961) is an American gospel songwriter, composer, pianist, arranger, record producer, recording artist, and choir director. A leading architect of contemporary gospel music from the 1990s onward, he reshaped the regional Tri-City Singers into a widely recorded ensemble, developed the performance collective known as Donald Lawrence & Co., and worked with leading singers across gospel, rhythm and blues, and popular music. His recordings combine the communal power of church choirs with sophisticated vocal arrangement, theatrical pacing, and the production techniques of contemporary popular music. [1–5]
 

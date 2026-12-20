@@ -31,8 +31,6 @@ last_edited_date: null
 
 ## Overview
 
-## 1. Overview
-
 **Aaron Thibeaux “T-Bone” Walker** (**May 28, 1910 – March 16, 1975**) was an American blues guitarist, singer, songwriter, dancer, and bandleader who helped make the **amplified electric guitar a principal solo voice in modern urban blues**. Born in **Linden, Texas**, and raised largely in **Dallas**, he developed his musical identity in an environment where itinerant blues singers, church music, dance entertainment, street performance, jazz bands, and regional touring circuits overlapped. His professional career extended from acoustic recordings under the name **Oak Cliff T-Bone** in 1929 to electric recordings and international appearances in the 1960s and 1970s. He became a model for generations of performers, among them **B. B. King, Pee Wee Crayton, Albert Collins, Eric Clapton, and Stevie Ray Vaughan**. [1–5]
 
 Walker's importance does not depend on an unverifiable claim that he was *the first person ever to play an electric guitar*. The instrument and its amplification emerged through the work of numerous manufacturers, musicians, inventors, and bands. Walker's more demonstrable achievement was to give the electric guitar **a sustained, recognizable blues solo language**: lucid single-note phrases, bent and sustained tones, economical replies to vocal lines, and fluent improvisation over swinging jazz-derived accompaniments. Where horn sections once provided much of a dance band's melodic emphasis, his guitar could act as a responsive lead instrument, conversing with the singer and shaping the emotional character of a number. [1, 4–5, 8–9]

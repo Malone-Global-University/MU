@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Koko Taylor
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Koko Taylor** (**September 28, 1928 – June 3, 2009**), born **Cora Walton**, was an American blues singer, recording artist, bandleader, and internationally celebrated performer known as the **Queen of the Blues**. Raised in a sharecropping household near Memphis, Tennessee, she developed her singing in a world of church services, field labor, homemade instruments, and radio broadcasts. She later migrated to Chicago, where work in private homes supported her household while she learned the city's competitive blues-club culture. Her breakthrough followed a professional association with songwriter, bassist, arranger, and producer **Willie Dixon** and her recording of his song **“Wang Dang Doodle”** for the Chess organization's **Checker** label. Recorded in the mid-1960s and a national rhythm-and-blues hit in **1966**, her version made her a major figure in Chicago's electric blues at a moment when blues performers faced substantial changes in the commercial recording market. [1–5]
 

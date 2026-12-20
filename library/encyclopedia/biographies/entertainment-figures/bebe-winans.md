@@ -26,11 +26,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# BeBe Winans
+## Overview
 
 **Benjamin Winans** (born **September 17, 1962**), professionally known as **BeBe Winans**, is an American gospel and rhythm-and-blues vocalist, songwriter, record producer, author, and actor. He became nationally prominent in the 1980s alongside his younger sister **CeCe Winans**, first through their appearances on the religious television program *The PTL Club* and then through a sequence of successful recordings as **BeBe & CeCe Winans**. The siblings' work demonstrated that gospel-rooted singing could reach gospel, contemporary Christian, R&B, and mainstream popular-music audiences without abandoning explicitly religious themes. Their partnership yielded such recordings as “I.O.U. Me,” “Heaven,” “Lost Without You,” “Addictive Love,” and “I'll Take You There.” [1–4]
 

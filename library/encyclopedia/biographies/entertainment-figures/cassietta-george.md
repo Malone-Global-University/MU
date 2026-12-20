@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Cassietta George
+## Overview
 
 **Cassietta Baker George** (January 1929 – January 3, 1995), professionally known as **Cassietta George**, was an American gospel singer, songwriter, and recording artist. A prominent member of the Caravans during the golden age of African American gospel music, she combined expressive lead singing with a substantial contribution to the ensemble's repertoire. Her most celebrated work, “Walk Around Heaven All Day,” became a gospel standard and reached audiences far beyond the church music circuit in which she established her reputation.
 

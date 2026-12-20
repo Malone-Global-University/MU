@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Margaret Douroux
+## Overview
 
 **Margaret Pleasant Douroux** (born March 21, 1941) is an American gospel composer, pianist, choral director, educator, author, and cultural preservation advocate. Associated particularly with the African American Baptist churches of metropolitan Los Angeles, she developed a repertory that encompasses congregational prayer, biblical paraphrase, testimony, and music for large gospel choirs. Her best-known compositions include “Give Me a Clean Heart,” “If It Had Not Been for the Lord on My Side,” “He Decided to Die,” and “What Shall I Render.”
 

@@ -24,11 +24,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Edwin Hawkins
+## Overview
+
 
 **Edwin Reuben Hawkins** (August 19, 1943 – January 15, 2018) was an American gospel pianist, composer, arranger, vocalist, choir director, recording artist and music educator. He became internationally known as the organizer and musical director of the Edwin Hawkins Singers, whose recording of **“Oh Happy Day”**—made for a locally distributed church-choir album in 1968 and issued as a nationally successful single in 1969—brought an explicitly Christian gospel performance into the mainstream pop market. Combining an older hymn refrain with the pulse, instrumental color, and dynamic vocal arrangement of contemporary rhythm and blues, the recording reached number four on the *Billboard* Hot 100 and number two on the R&B chart. It also earned Hawkins a Grammy Award in 1970. [1–5]
 

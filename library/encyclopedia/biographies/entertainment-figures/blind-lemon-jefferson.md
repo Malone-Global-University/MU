@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Blind Lemon Jefferson
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Blind Lemon Jefferson** (born in the **1890s**, probably **1893 or 1894**; died **December 1929**) was an American blues singer, guitarist, songwriter, and occasional sacred-music recording artist whose commercially successful records transformed the visibility of rural African American blues during the 1920s. Born in **Freestone County, Texas**, near Wortham, he developed as a self-accompanied musician in a southern tradition of itinerant singers and instrumentalists known broadly as *songsters*. His work connected farm communities, street corners, railroad travel, urban entertainment districts, commercial talent scouts, and the expanding phonograph market. Paramount Records brought his music to a national Black audience from 1926 onward, demonstrating that a largely unaccompanied guitarist could sell records on a scale that companies had previously associated more strongly with vaudeville-style blues performances. [1–3, 5]
 

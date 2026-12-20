@@ -30,11 +30,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Rev. Timothy Wright
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Timothy Donald Wright** (**June 17, 1947 – April 2009**), commonly billed as **Rev. Timothy Wright**, was an American gospel singer, composer, pianist, organist, choir director, recording artist, and pastor. A native of Brooklyn, New York, he developed within the city's African American Pentecostal and Holiness music culture before becoming a major exponent of the mass-choir gospel sound of the 1980s and 1990s. His recordings emphasized church-tested songs, forceful lead vocals, responsive choirs, prominently articulated piano and organ accompaniment, and the mounting excitement of congregational worship. He was widely called **“the Godfather of Gospel,”** an affectionate promotional and community honorific rather than an exclusive claim to have founded the genre. [1–4]
 

@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jonathan McReynolds
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Jonathan McReynolds** is an American gospel singer, songwriter, multi-instrumentalist, recording artist, author, educator, and music entrepreneur whose approach to contemporary gospel emphasizes candid spiritual reflection, melodic economy, and the relationship between belief and ordinary decisions. Emerging from Chicago's church community and the city's network of arts education, he became nationally recognized with *Life Music* (2012), *Life Music: Stage Two* (2015), and *Make Room* (2018). Later projects, including *People* (2020), *My Truth* (2023), and *Closer (Live in Chicago)* (2026), sustained his reputation as an artist who could place questions about temptation, identity, gratitude, disappointment, intimacy, and religious responsibility inside accessible songs. His work is distinctive not because these subjects are absent from other gospel traditions, but because he frequently treats them through the close perspective of an individual conscience rather than through a mass-choir proclamation. [1–7]
 

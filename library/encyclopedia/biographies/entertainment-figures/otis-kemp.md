@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Otis Kemp
+## Overview
 
 **Otis Kemp** is an American gospel singer, songwriter, producer, recording artist, and youth-arts organizer associated with Carol City and the wider Miami metropolitan area in South Florida. Emerging nationally in the early 2020s, he developed a style that places explicitly Christian lyrics within arrangements influenced by contemporary gospel, R&B, Southern hip-hop, and the musical cultures of South Florida. Before becoming a gospel recording artist, Kemp worked in the Miami hip-hop industry, an experience that informs both his production methods and his later public discussions of faith, artistic purpose, and audience. [1–4]
 

@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Vanessa Bell Armstrong
+## Overview
 
 **Vanessa Bell Armstrong** (born **Vanessa Bell**, October 2, 1953) is an American gospel singer and recording artist from Detroit, Michigan. A powerful vocalist associated with both traditional church singing and contemporary R&B-influenced gospel, she rose to national prominence with *Peace Be Still* (1983), made an important transition into crossover recording during the late 1980s, and sustained a career extending into the twenty-first century. Her signature performances include “Peace Be Still,” “Nobody But Jesus,” “You Bring Out the Best in Me,” “Pressing On,” and “Something Inside So Strong.” She has received seven Grammy Award nominations, without a Grammy win, according to the Recording Academy's published awards history. [1–3]
 

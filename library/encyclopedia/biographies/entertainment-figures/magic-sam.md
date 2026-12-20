@@ -28,10 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Magic Sam
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-## 1. Overview
+## Overview
 
 **Samuel Gene Maghett** (**February 14, 1937 – December 1, 1969**), professionally known as **Magic Sam**, was an American blues guitarist, singer, songwriter, and bandleader whose work helped establish the Chicago **West Side blues** sound. Born near Grenada, Mississippi, he learned music in a region where Black fiddlers, country dances, church singing, and blues performers occupied overlapping cultural worlds. He migrated to Chicago as a boy and developed a striking musical identity amid the city's competitive small clubs and independent recording businesses. His early Cobra singles, especially **“All Your Love”** and **“Easy Baby,”** disclosed an unusually urgent style of electric guitar, while his Delmark albums ***West Side Soul*** and ***Black Magic*** revealed how completely he could join ecstatic guitar playing to impassioned singing. His death from a heart attack in Chicago at thirty-two curtailed a career just as broader audiences were discovering him. [1–5]
 

@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jimmy Reed
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Mathis James “Jimmy” Reed** (**September 6, 1925 – August 29, 1976**) was an American blues singer, guitarist, harmonica player, and songwriter who made a restrained, rhythmically compelling variety of electric blues one of the most commercially successful blues sounds of the 1950s and early 1960s. Born on the **Shady Dell plantation near Dunleith**, in the Mississippi Delta, Reed moved north in the era of the Great Migration and achieved his recording breakthrough through **Vee-Jay Records**, a Black-owned independent company founded in Gary, Indiana. He became particularly recognizable for his relaxed, slightly slurred vocal phrasing; simple but insistent guitar figures; treble-bright harmonica; and a loping beat supported by guitarist **Eddie Taylor** and changing studio personnel. Reed's records were popular among Black rhythm-and-blues audiences and reached listeners who otherwise had little exposure to the commercial blues. [1–7]
 

@@ -26,15 +26,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Dottie Peoples
+## Overview
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
 
 **Dorothy “Dottie” Peoples** (born **August 12, 1950**, according to her record-label biography) is an American gospel singer, songwriter, producer, broadcaster, and independent-record-label founder. Born in **Dayton, Ohio**, and professionally associated for much of her mature career with **Atlanta, Georgia**, Peoples became one of the best-known interpreters of contemporary *traditional* Black gospel music. She is most closely identified with the recording **“He’s an On Time God,”** usually abbreviated **“On Time God,”** a song whose insistent refrain, call-and-response form, and conviction-filled delivery made it an enduring presence in Black churches and gospel concerts. Her recordings also include **“Count on God,” “Testify,” “God Can and God Will,” “Show Up & Show Out,”** and **“I Got This.”** She is known as the **“Songbird of the South,”** a name associated with Atlanta radio personality Esmond J. Patterson. [1–5]
 

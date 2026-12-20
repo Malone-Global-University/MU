@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Big Walter Horton
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Walter Horton**, generally known as **Big Walter Horton** or **Walter “Shakey” Horton** (**April 6, probably 1918; also reported as 1917 or 1921 – December 8, 1981**), was an American blues harmonica player, occasional singer, recording artist, and bandleader whose work helped establish the harmonica as one of the most expressive lead instruments in postwar blues. Born in **Horn Lake, Mississippi**, and raised largely in **Memphis, Tennessee**, Horton developed his craft amid street performers, jug bands, rural blues musicians, and the small ensembles that later supplied the personnel of urban electric blues. He became associated with musicians including **Johnny Shines, Eddie Taylor, Floyd Jones, Jimmy DeBerry, Muddy Waters, Jimmy Rogers, Otis Rush, Willie Dixon, Carey Bell,** and **Charlie Musselwhite**. His best-known recorded features include the 1953 Sun instrumental **“Easy,”** his performance on Jimmy Rogers’s **“Walking by Myself,”** and the 1972 album ***Big Walter Horton with Carey Bell***. [1–4, 7–9]
 

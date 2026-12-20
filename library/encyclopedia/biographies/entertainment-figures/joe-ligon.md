@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Joe Ligon
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Willie Joe Ligon** (**October 11, 1936 – December 11, 2016**), professionally known as **Joe Ligon**, was an American gospel singer, concert performer, and one of the enduring voices of the African American gospel-quartet tradition. Born in **Troy, Alabama**, he came of age in Los Angeles and became the central lead vocalist and most recognizable public representative of the **Mighty Clouds of Joy**, an ensemble that grew from youthful performances in the 1950s into an internationally known gospel institution. His coarse-grained tenor-baritone sound, forceful attacks, sustained cries, dramatic pauses, and preacher-like delivery helped give the group's music its characteristic urgency. He spent roughly six decades demonstrating how an old-fashioned quartet soloist could respond to changing musical markets without relinquishing a sacred message. [1–5]
 

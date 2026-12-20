@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Charles Albert Tindley
+## Overview
 
 **Charles Albert Tindley** (July 7, 1851 or 1856 – July 26, 1933) was an American Methodist Episcopal minister, hymn writer, composer, and community leader whose work helped establish the foundations of African American gospel music. Born on Maryland's Eastern Shore before the abolition of slavery, Tindley acquired an education despite severe restrictions on his childhood opportunities and rose from manual labor and church custodial work to the leadership of a major congregation in Philadelphia. His preaching and music addressed the spiritual and material difficulties of African Americans living through emancipation, segregation, migration, and urban industrialization.
 

@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Otis Rush
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Otis Rush** (**April 29, 1934 or 1935 – September 29, 2018**) was an American blues singer, electric guitarist, songwriter and bandleader who helped develop the **West Side Chicago blues sound**. Born in rural **Neshoba County, Mississippi**, near Philadelphia, he moved to Chicago in the late 1940s and became one of the defining musicians of the younger generation that followed Muddy Waters and Howlin' Wolf into the city's amplified blues scene. His first commercial recording, Willie Dixon's **“I Can't Quit You Baby” (1956)**, was a national rhythm-and-blues hit. The series of Cobra Records performances that followed—including **“Double Trouble,” “All Your Love (I Miss Loving),” “My Love Will Never Die,” “Three Times a Fool,” “Groaning the Blues,”** and **“Keep on Loving Me Baby”**—gave the electric blues a new language of anguish, dramatic restraint and soaring guitar phrasing. [1–6]
 

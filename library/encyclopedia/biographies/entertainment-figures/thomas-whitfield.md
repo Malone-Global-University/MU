@@ -29,7 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Thomas Whitfield
+## Overview
 
 **Thomas Anthony Whitfield** (April 30, 1954 – June 1992), professionally known as **Thomas Whitfield** and widely called **“the Maestro,”** was an American gospel singer, pianist, organist, composer, arranger, choir director, and record producer. A defining figure in Detroit's modern gospel movement, he brought complex jazz harmony, concert-choral discipline, atmospheric keyboard writing, and an unusually intimate lyrical voice into African American sacred recording. He established the Thomas Whitfield Company in 1977 and, over the following fifteen years, developed recordings that influenced gospel vocalists, church musicians, choir directors, and producers far beyond Michigan. His date of death is usually given as June 20 or June 21, 1992; contemporary trade reporting favors June 21, while the hymnological reference *Hymnary* lists June 20. [1–4]
 

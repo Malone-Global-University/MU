@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Marvin Sapp
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Marvin Sapp** (Marvin Louis Sapp; born January 28, 1967) is an American gospel singer, songwriter, recording artist, minister, and bishop whose career links the ensemble-centered gospel of the late twentieth century with the nationally distributed praise-and-worship music of the twenty-first. Born and raised in Grand Rapids, Michigan, Sapp entered the professional recording industry as a member of the influential Detroit-area group **Commissioned** before establishing a solo career in 1996. He became widely recognized for the testimony-driven recording **“Never Would Have Made It,”** from the live album *Thirsty* (2007), and for later recordings including “The Best in Me,” “He Has His Hands on You,” “My Testimony,” and “Thank You for It All.” His manner of singing places an emphatic, sometimes rough-edged lead voice against carefully arranged background vocals and a congregation-responsive musical structure. [1–6]
 

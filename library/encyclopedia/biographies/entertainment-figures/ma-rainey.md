@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Ma Rainey
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Gertrude “Ma” Rainey** (usually dated **April 26, 1886 – December 22, 1939**), born **Gertrude Pridgett** and identified in some reference works as **Gertrude Malissa Nix Pridgett**, was an American blues singer, songwriter, touring theatrical performer, and recording artist. Celebrated in her lifetime as the **“Mother of the Blues,”** she helped carry music associated with Black southern oral and regional performance into professional touring productions and then into the national record market. Her influence preceded her recording debut: she had performed for approximately two decades before signing with Paramount Records in **1923**. Her surviving commercial recordings, issued through **1928**, remain a defining body of the classic female blues era. [1–6]
 

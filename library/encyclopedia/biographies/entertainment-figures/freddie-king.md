@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Freddie King
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Freddie King** (**September 3, 1934 – December 28, 1976**) was an American blues guitarist, singer, recording artist, and bandleader whose work joined Texas blues phrasing to Chicago electric-blues ensembles and helped establish a powerful vocabulary for later blues-rock guitar. Born in **Gilmer, Texas**, and professionally established in **Chicago**, he became nationally known through a remarkable run of recordings for Federal Records in the early 1960s. The instrumental **“Hide Away”**—recorded in **1960** and successful after its **1961** issue—reached number five on Billboard’s rhythm-and-blues chart and number twenty-nine on its pop chart. Its tightly organized succession of guitar figures gave bands a durable dance instrumental and younger musicians a demanding study in tone, phrasing, and ensemble coordination. [1–4]
 

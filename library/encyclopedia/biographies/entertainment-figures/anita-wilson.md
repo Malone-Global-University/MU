@@ -27,15 +27,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Anita Wilson
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Anita Wilson** (born June 19, 1976, according to the professional biography maintained by AllMusic) is an American gospel singer, songwriter, recording producer, worship leader, and independent music executive associated with a style she has called **“worship soul.”** Raised in East St. Louis, Illinois, and professionally established in Chicago, she developed as a church vocalist before becoming a featured singer with **Donald Lawrence & Company**. Her solo breakthrough came through *Worship Soul* (2012), which introduced a broader audience to “Speechless” and her performance of “Jesus Will.” Subsequent major releases include *Vintage Worship* (2014), *Sunday Song* (2017), the dance-oriented remix EP *Dance Soul* (2020), and *Soul Sister* (2021). Her later independently issued music includes “Out Here Trusting God (Live),” released in October 2025. [1–5, 10–15]
 

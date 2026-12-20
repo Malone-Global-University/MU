@@ -29,11 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Myron Butler
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Myron Butler** is an American gospel singer, songwriter, pianist, arranger, producer, choir director, worship leader, and author whose professional work connects the choir-centered gospel tradition of the late twentieth century with the congregational praise-and-worship recordings of the twenty-first. Born in Bradenton, Florida, and shaped professionally by the Dallas–Fort Worth gospel community, he became closely associated with **Kirk Franklin**, **God's Property**, and the ensemble **Myron Butler & Levi**. His significance lies in overlapping roles: he can direct voices, write and arrange material, produce commercially distributed albums, and organize songs that church musicians can use after the concert has ended. He is also an interpreter of the work of earlier gospel composers, notably **Thomas Whitfield** and **Andraé Crouch**. [1–3, 15]
 

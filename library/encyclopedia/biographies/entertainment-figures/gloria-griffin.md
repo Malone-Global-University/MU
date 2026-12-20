@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Gloria Griffin
+## Overview
 
 **Gloria Griffin** (birth year uncertain; died 1995, according to published gospel histories) was an American gospel singer and songwriter associated with the Caravans, the Roberta Martin Singers, and a later solo recording career. Her enduring contribution to African American sacred music is **“God Specializes,”** a 1958 composition that she sang as a featured soloist with the Roberta Martin Singers. The song became one of the defining works of the group's Savoy Records years and remained central to Griffin's own performances decades later. The Smithsonian Institution preserves sheet music explicitly naming her as its composer; Chicago Public Library likewise holds the song in the Martin and Morris Music Company papers. [1–3]
 

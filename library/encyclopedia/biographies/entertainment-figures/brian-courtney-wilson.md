@@ -27,15 +27,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Brian Courtney Wilson
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Brian Courtney Wilson** is an American gospel singer, songwriter, and recording artist whose work brings the devotional concerns of African American church music into sustained conversation with soul, contemporary rhythm and blues, and adult contemporary songwriting. Raised in the Chicago metropolitan area and professionally established in Houston, Texas, Wilson built a recording career after working in pharmaceutical sales and participating in church music. He became known nationally through **“All I Need,” “Just Love,” “So Proud,” “Worth Fighting For,” “A Great Work,” “Still,” “Sure As,”** and **“Always Peace.”** His principal solo album sequence comprises *Just Love* (2009), *So Proud* (2012), *Worth Fighting For* (2015), *A Great Work* (2018), *Still* (2020), and *Transitions* (2022). His own 2026 artist website identifies these as six principal albums. [1–4, 6–8, 12–13, 16, 19–21]
 

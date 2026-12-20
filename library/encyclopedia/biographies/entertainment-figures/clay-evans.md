@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Rev. Clay Evans
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Reverend Dr. Clay Evans** (**June 23, 1925 – November 27, 2019**) was an American Baptist minister, gospel singer, songwriter, recording artist, broadcaster, religious organizer, and civil rights advocate. Born in **Brownsville, Tennessee**, he moved to **Chicago in June 1945** and founded the congregation that became **Fellowship Missionary Baptist Church** on September 10, 1950. Known affectionately as **“the Ship,”** Fellowship grew into an important South Side institution whose worship, choirs, radio and television services, community programs, and civic involvement reached people far beyond its membership. Evans combined a forceful, musically inflected preaching style with a distinctly church-rooted form of gospel performance. [1–6]
 

@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Richard Smallwood
+## Overview
 
 **Richard Lee Smallwood** (November 30, 1948 – December 30, 2025) was an American gospel composer, pianist, singer, arranger, choir director, recording artist, and Baptist minister. Raised in Washington, D.C., and educated at Howard University, he became one of the most important architects of contemporary Black gospel music. He established the Richard Smallwood Singers in 1977 and later formed Vision, ensembles through which he brought disciplined choral writing, classical pianism, African American sacred traditions, and the expressive vocabulary of modern gospel into a distinctive body of recorded music. His compositions include “Total Praise,” “I Love the Lord,” and “The Center of My Joy.” [1–4]
 

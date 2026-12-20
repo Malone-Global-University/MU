@@ -28,7 +28,8 @@ reviewed_date: null
 last_edited_by: null
 last_edited_date: null
 ---
-# Lena Horne (1917–2010)
+
+## Overview
 
 Lena Mary Calhoun Horne was an American singer, dancer, actress, recording artist and civil rights activist whose career connected Harlem's nightclub culture, the big-band era, Hollywood musicals, Broadway and the struggle against racial discrimination. Born in Brooklyn on June 30, 1917, she began performing professionally as a teenager and became one of the most recognizable Black entertainers of the twentieth century. Her performances in *Cabin in the Sky* and *Stormy Weather* (both 1943) established her international screen identity, but her career as a concert and nightclub singer proved considerably longer than her period as a Hollywood contract player.
 

@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# John Lee Hooker
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **John Lee Hooker** (**August 22, 1912 or 1917 – June 21, 2001**) was an American blues singer, guitarist, songwriter, and recording artist whose unusually personal rhythmic language became one of the defining sounds of twentieth-century blues. Raised in Mississippi's Delta region, Hooker reached national prominence after recording **“Boogie Chillen'”** in Detroit in 1948. The record made an electric guitar, a forceful and intimate voice, and the sound of a foot striking the floor into the foundation of a major rhythm-and-blues hit. Among his subsequent signature recordings were **“Hobo Blues,” “Crawling King Snake,” “I'm in the Mood,” “Dimples,” “Boom Boom,”** and **“One Bourbon, One Scotch, One Beer.”** [1–6]
 

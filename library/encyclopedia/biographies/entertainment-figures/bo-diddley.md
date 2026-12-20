@@ -25,12 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# Bo Diddley
 
-**Malone Global University | MGU Encyclopedia | Entertainment Figures**
+## Overview
 
 Bo Diddley (December 30, 1928 – June 2, 2008), born Ellas Otha Bates and subsequently known as Ellas McDaniel, was an American singer, guitarist, songwriter, bandleader and recording artist. A foundational figure in the development of rock and roll, he combined African American rhythmic traditions, electric blues, amplified guitar effects and percussion to create a distinctive recorded sound. His 1955 debut single, “Bo Diddley” backed with “I'm a Man,” introduced a musical vocabulary that influenced later rock, blues, funk and popular music. His career encompassed instrument design, home recording, artist development, international touring and advocacy for recognition of the contributions of Black musicians.[1][2][3]
 

@@ -26,11 +26,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Daryl Coley
+## Overview
 
 **Daryl Lynn Coley** (October 30, 1955 – March 15, 2016), professionally known as **Daryl Coley**, was an American gospel singer, songwriter, keyboardist, musical director, recording artist, and Christian minister. Distinguished by his precise intonation, flexible phrasing, wide vocal range, and unusual command of jazz-derived harmony, Coley became one of the most admired male soloists in contemporary African American gospel. His career brought together the Bay Area gospel revival associated with Edwin and Walter Hawkins, the choir-centered traditions sustained by James Cleveland, the commercial expansion of gospel recording during the 1980s and 1990s, and the increasingly prominent role of the individual gospel virtuoso. [1–5]
 

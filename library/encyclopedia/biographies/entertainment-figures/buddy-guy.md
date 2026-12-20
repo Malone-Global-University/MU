@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Buddy Guy
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **George “Buddy” Guy** (**born July 30, 1936**) is an American electric blues guitarist, singer, songwriter, bandleader, recording artist, and nightclub proprietor whose career connects the formative era of postwar Chicago blues with international blues and rock audiences in the twenty-first century. Born in **Lettsworth, Louisiana**, in a sharecropping family, he developed his musical outlook through the sounds of Southern rural life, blues recordings, church culture, and live performers around Baton Rouge. He moved to **Chicago in September 1957**, entered its competitive blues scene, recorded for the Cobra/Artistic and Chess operations, and became a strikingly individual guitarist and stage performer. His songs and performances, among them **“First Time I Met the Blues,” “Stone Crazy,” “My Time After Awhile,” “Damn Right, I've Got the Blues,”** and recordings made with harmonica player **Junior Wells**, helped define a modern language of dramatic electric-guitar blues. [1–6]
 

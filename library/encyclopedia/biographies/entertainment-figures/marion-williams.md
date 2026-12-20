@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Marion Williams
+## Overview
 
 **Marion Williams** (August 29, 1927 – July 2, 1994) was an American gospel singer, pianist, group leader, and recording artist. A major figure in the development of twentieth-century African American gospel music, Williams became nationally prominent as a member of the Ward Singers and subsequently helped establish the Stars of Faith. Her exceptionally expressive singing combined rapid melodic improvisation, dramatic contrasts of vocal register, blues-inflected phrasing, and the participatory performance practices of the Pentecostal church.
 

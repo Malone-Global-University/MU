@@ -24,10 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# Josephine Baker (1906–1975)
+
+## Overview
 
 **Josephine Baker** (born Freda Josephine McDonald; June 3, 1906 – April 12, 1975), also known in France as **Joséphine Baker**, was an American-born French dancer, singer, actress, recording artist, wartime intelligence auxiliary, and civil rights advocate. She became an international celebrity after moving to Paris in 1925, where her combination of physical comedy, jazz dancing, theatrical spectacle, and musical performance made her one of the most recognizable entertainers of the interwar period. During the Second World War she assisted French intelligence and served in the Free French war effort. After the war she used her celebrity to oppose racial segregation and established an international adoptive family at her estate in southwestern France.
 

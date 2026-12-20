@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Travis Greene
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Travis Greene** (commonly identified in secondary biographies as **Travis Montorius Greene**, born January 17, 1984) is an American gospel singer, songwriter, musician, worship leader, recording artist, author, and pastor. He became nationally prominent in the middle of the 2010s with “Intentional” and “Made a Way,” songs from the album *The Hill* (2015) that helped establish him within contemporary African American gospel and the broader praise-and-worship marketplace. Greene later released *Crossover: Live from Music City* (2017), *Broken Record* (2019), *Oil + Water* (2021), and *Made in the South* (2025), while developing a parallel catalog with **Forward City**, the church he and his wife, Jackie Greene, founded in Columbia, South Carolina. [1–7, 18–19]
 

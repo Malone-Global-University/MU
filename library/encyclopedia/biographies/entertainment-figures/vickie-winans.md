@@ -29,7 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Vickie Winans
+## Overview
 
 **Vickie Winans** (born **Viviane Bowman**, October 18, 1953) is an American gospel singer, recording artist, music producer, concert entertainer, and comedian whose career brought traditional Pentecostal singing into sustained conversation with contemporary gospel, rhythm and blues, and popular stage performance. Raised in the Detroit metropolitan area, Winans first developed her voice in family and church settings before emerging nationally with *Be Encouraged*, a solo recording identified especially with her interpretation of Dottie Rambo's “We Shall Behold Him.” She subsequently established a distinct professional identity through records including *Total Victory* (1989), *The Lady* (1991), *Live in Detroit* (1997), *Live in Detroit II* (1999), *Bringing It All Together* (2003), *Woman to Woman: Songs of Life* (2006), and *How I Got Over* (2009). [1–6]
 

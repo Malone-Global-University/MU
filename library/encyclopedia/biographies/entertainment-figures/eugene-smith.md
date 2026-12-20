@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Eugene Smith
+## Overview
 
 **Eugene Smith** (April 22, 1921 – May 9, 2009) was an American gospel singer, songwriter, narrator, and music-business organizer whose career was closely identified with the **Roberta Martin Singers** of Chicago. A powerful baritone with an unusually expressive command of speech as well as song, Smith helped turn gospel performance into a dramatic encounter between the singer, the ensemble, and the congregation. He joined the circle organized by pianist and composer Roberta Martin and Theodore Frye while still a child, remained one of its defining personalities for decades, and eventually handled management and booking responsibilities. [1–5]
 

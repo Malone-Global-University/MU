@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Mattie Moss Clark
+## Overview
 
 **Mattie Juliet Moss Clark** (March 26, 1925 – September 22, 1994) was an American gospel composer, arranger, pianist, singer, choir director, religious music administrator, and educator. A major architect of the modern African American gospel mass-choir sound, she became nationally prominent through her direction of the Southwest Michigan State Choir of the Church of God in Christ (COGIC), through numerous recordings, and through her work preparing musicians for church service. Her long career unfolded principally in Detroit, where she helped turn a regional network of Pentecostal congregations into a source of influential gospel recordings and musical instruction. [1–4]
 

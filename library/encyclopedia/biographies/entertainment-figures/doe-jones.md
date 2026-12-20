@@ -24,15 +24,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# DOE (Dominique Jones)
+## Overview
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
 
 **Dominique Jones**, professionally known as **DOE**, is an American gospel singer, songwriter, musician, and recording artist who emerged from the family gospel ensemble **forever JONES** before developing a distinctive solo career. Raised in a household where church ministry, singing, and instrumental performance were closely linked, she became known for an expressive voice, guitar-centered arrangements, and writing that connects personal introspection with Christian worship. Her solo discography includes the self-titled *DOE* EP (2020), the albums *Clarity* (2022) and *Heart of a Human* (2024), and the live worship album *Shiloh* (2026). The dates reflect commercial releases; the 2025 Grammy received by *Heart of a Human* does not make it a 2025 release. [1–5]
 

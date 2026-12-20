@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Kelontae Gavin
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Kelontae Gavin** is an American gospel singer, songwriter, musician, recording artist, and worship leader associated with the Lowcountry of South Carolina. He first attracted widespread attention in **2014**, when a video of him singing the gospel standard **“I Won't Complain”** for a worker in the cafeteria at **Summerville High School** circulated on social media. Rather than beginning his career through a televised talent competition or a conventional record-company audition, Gavin reached an audience through an informal act of singing in an everyday school setting. He subsequently entered the professional gospel industry through a relationship with music executive and pastor **Marquis Boone** and released his first major recordings while still a teenager. [1–4]
 

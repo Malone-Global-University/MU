@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Archie Brownlee
+## Overview
 
 **Archie Brownlee** (1925 – February 8, 1960) was an American gospel singer and one of the defining lead voices of the postwar male gospel quartet tradition. A founding member and principal early lead singer of the **Five Blind Boys of Mississippi**, he helped move quartet performance from the comparatively restrained harmonies of the jubilee tradition toward a forceful style of preaching, shouting, moaning, falsetto, and dramatic interaction with listeners. His recordings and performances became formative examples of what historians call *hard gospel*: music in which a lead singer's urgently expressive delivery was supported and answered by a coordinated vocal ensemble. [1–4]
 

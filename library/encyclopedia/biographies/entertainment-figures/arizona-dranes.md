@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Arizona Dranes
+## Overview
 
 **Arizona Juanita Dranes** (c. 1889 – July 27, 1963), also known as **Blind Arizona Dranes**, was an American gospel singer, pianist, missionary, and evangelist associated with the Church of God in Christ (COGIC). Her recordings for Okeh Records between 1926 and 1928 constitute an exceptionally important early document of African American Pentecostal music. By integrating syncopated piano accompaniment, forceful religious singing, and responsive ensemble performance, she helped establish a musical vocabulary subsequently developed by generations of gospel performers.
 

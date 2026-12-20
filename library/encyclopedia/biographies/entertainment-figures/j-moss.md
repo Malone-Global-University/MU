@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# J Moss
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **James Lorell Moss** (**born September 22, 1971**), professionally known as **J Moss** or **J. Moss**, is an American gospel singer, songwriter, recording artist, pianist, arranger, record producer, and Christian pastor. A native of **Detroit, Michigan**, he belongs to one of the most influential musical families in modern African American sacred music. His father, **Bill Moss Sr.**, led the Celestials; his mother, **Essie Moss**, participated in the family's musical and religious life; his aunt **Mattie Moss Clark** reshaped the sound of Black church choirs; and the singers of the **Clark Sisters** are his cousins. These relationships gave him an exceptional apprenticeship, but they did not predetermine the form of his professional achievement. Moss developed an unusually recognizable combination of high, agile lead vocals, funk-derived bass movement, hip-hop-influenced percussion, layered studio harmony, and explicit Christian testimony. [1–5]
 

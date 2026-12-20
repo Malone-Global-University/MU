@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Memphis Slim
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **John Len Chatman** (**September 3, 1915 – February 24, 1988**), professionally known as **Memphis Slim**, was an American blues pianist, singer, songwriter, bandleader and recording artist whose career linked the piano traditions of Memphis, the commercial rhythm-and-blues industry of Chicago and the international blues revival centered partly in France. A commanding keyboard performer with a resonant voice, he became known for rolling boogie-woogie figures, sharply accented blues phrases, commanding rhythmic bass patterns and compositions adapted by other celebrated musicians. His recorded repertoire included **“Beer Drinking Woman,” “Grinder Man Blues,” “Lend Me Your Love,” “Angel Child,” “Messin’ Around,” “Blue and Lonesome,” “Mother Earth,” “The Comeback,” “Steppin’ Out,”** and his historically important adaptation **“Nobody Loves Me,”** widely circulated later as **“Every Day I Have the Blues.”** [1–4, 7–10]
 

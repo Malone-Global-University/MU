@@ -27,7 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Robert Anderson
+## Overview
 
 **Robert Anderson** (March 21, 1919 – June 15, 1995) was an American gospel singer, composer, choir director, and music publisher whose expressive baritone helped define Chicago gospel music during its formative and commercially influential decades. A young member of pianist and composer Roberta Martin's pioneering ensemble, Anderson became an important solo attraction, developed a repertory of sacred songs, and organized a female backing group that evolved into the Caravans. His career connected church music, gospel concert promotion, independent record labels, music publishing, and the wider history of African American popular singing. [1–5]
 

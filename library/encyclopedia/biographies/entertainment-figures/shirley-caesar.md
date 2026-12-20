@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Shirley Caesar
+## Overview
 
 **Shirley Ann Caesar** (born October 13, 1938), also known as **Shirley Caesar-Williams** and professionally as **Shirley Caesar**, is an American gospel singer, songwriter, evangelist, pastor, and recording artist. Associated with the golden age of African American gospel through her membership in the Caravans, Caesar subsequently established a solo career distinguished by the integration of singing, spoken testimony, dramatic storytelling, and preaching. Her performances helped carry the expressive practices of Black Christian worship into commercial recordings, concert halls, film, television, and digital media.
 

@@ -24,11 +24,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Dorothy Norwood
+## Overview
+
 
 **Dorothy Norwood** (born May 29, 1935) is an American gospel singer, songwriter, evangelist, producer, and recording artist. Widely known as **the World's Greatest Gospel Storyteller**, Norwood became a prominent exponent of African American sacred music through her ability to combine singing, dramatic narration, religious testimony, and congregational participation. Her association with the Caravans placed her within one of the most influential gospel ensembles of the twentieth century, while her subsequent independent career helped sustain traditional gospel across several generations of commercial recording.
 

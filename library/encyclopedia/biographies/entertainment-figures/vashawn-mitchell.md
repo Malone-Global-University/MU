@@ -29,11 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# VaShawn Mitchell
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **VaShawn Mitchell** is an American gospel singer, songwriter, producer, arranger, and worship leader associated with the movement from church-based choir music to the nationally distributed praise-and-worship recordings of the early twenty-first century. Born in Chicago and raised in the city's southern metropolitan area, he learned his craft through local congregations, worked with influential choir director Lonnie Hunter, and served in the music ministry of Bishop Larry D. Trotter's Sweet Holy Spirit Church. He developed a career as both a writer for church ensembles and the named lead artist of recordings involving extensive vocal and instrumental collaboration. His best-known performance is **“Nobody Greater,”** recorded for *Triumphant* (2010); other widely associated songs include **“Turning Around for Me,” “Joy,”** and **“See the Goodness.”** [1–5]
 

@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Smokie Norful
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Smokie Norful** (**born October 31, 1975**), also identified in published records as **Willie Ray Norful Jr.** or **Willie Rae Norful Jr.**, is an American gospel singer, pianist, songwriter, recording artist, pastor, educator, and author. He emerged as a widely recognized solo performer with ***I Need You Now*** (2002), an album whose title song brought the expressive language of Black church testimony to radio listeners beyond the usual gospel audience. His subsequent ***Nothing Without You*** (2004) won a Grammy Award in 2005, and his song **“No Greater Love,”** credited in the Recording Academy's award ledger to Norful and collaborator **Aaron Lindsey**, earned another Grammy in 2015. As of December 1, 2026, the Recording Academy credits Norful with **two wins and six nominations**. [1–4]
 

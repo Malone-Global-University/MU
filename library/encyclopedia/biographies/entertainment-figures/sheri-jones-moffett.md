@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Sheri Jones-Moffett
+## Overview
 
 **Sheri LeTrice Jones-Moffett** (born November 30, 1974) is an American gospel singer, songwriter and recording artist associated with Donald Lawrence and the Tri-City Singers, the duo Ted & Sheri, and a solo career distinguished by the albums *Renewed* (2009) and *Power & Authority: Live in Memphis* (2014). Raised within the gospel culture of Memphis, Tennessee, she became widely recognized as the lead vocalist on “Encourage Yourself,” a recording that helped define the motivational and choir-centered sound of twenty-first-century contemporary gospel. Her career connects congregational singing, professional ensemble work, urban gospel production, and independent recording. [1–5]
 

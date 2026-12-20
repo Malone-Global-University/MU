@@ -29,7 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# William Herbert Brewster
+## Overview
 
 **William Herbert Brewster Sr.** (July 2, 1897 – October 15, 1987) was an American Baptist minister, gospel composer, vocalist, playwright, poet, educator, broadcaster, and civil rights advocate. Known professionally as **W. Herbert Brewster** and **Reverend W. Herbert Brewster**, he was one of the principal composers of African American gospel music during the middle decades of the twentieth century. His compositions became widely known through the performances of Mahalia Jackson, the Ward Singers, the Soul Stirrers, Queen C. Anderson, and other major interpreters of sacred music.
 

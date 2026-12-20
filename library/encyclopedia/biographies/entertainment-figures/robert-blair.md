@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Robert Blair
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Robert Earl Blair** (**August 6, 1930 – March 19, 2001**), professionally known as **Robert Blair**, was an American gospel singer, occasional songwriter, recording artist and longtime lead vocalist of the **Violinaires**, later widely billed as the **Fantastic Violinaires**. Associated above all with Detroit's Black sacred-music circuit, he entered a group that had existed since 1952 and helped make its soaring treble harmonies, exciting stagecraft and extended, sermon-like lead singing distinctive features of postwar gospel quartet performance. He joined in the early 1960s, was prominent in the group's Checker recordings by the middle of that decade and remained its central public figure until his death in 2001. He was **not the ensemble's founder**; his importance lies in the transformation, continuity and visibility of its later sound. [1–4]
 

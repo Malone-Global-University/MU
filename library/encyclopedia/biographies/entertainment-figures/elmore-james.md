@@ -24,15 +24,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Elmore James
+## Overview
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
 
 **Elmore James** (**January 27, 1918 – May 24, 1963**), born **Elmore Brooks**, was an American blues guitarist, singer, songwriter, and bandleader whose electrically amplified slide playing became one of the most recognizable sounds of postwar American music. Raised among sharecropping families in Mississippi, he learned rural blues before the electric guitar became a standard feature of urban blues bands. His career carried him through the Mississippi Delta, wartime naval service, regional radio, the independent record industry, and Chicago's blues clubs. The 1951 Trumpet Records recording of **“Dust My Broom”** announced his sound to a national audience: a piercing, octave-spanning slide figure followed by a turbulent vocal and a driving rhythm section. Although the performance transformed an older song rather than introducing a wholly new composition, its instrumental sound became a landmark of modern blues. [1–5]
 

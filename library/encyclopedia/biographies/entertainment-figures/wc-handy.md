@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# W. C. Handy
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **William Christopher Handy** (**November 16, 1873 – March 28, 1958**) was an American cornetist, bandleader, composer, arranger, music publisher, author, and advocate for African American musical traditions. Born in **Florence, Alabama**, he performed and directed traveling ensembles before building a business around printed popular music in **Memphis, Tennessee**, and later **New York City**. His most enduring compositions include **“The Memphis Blues” (published 1912), “St. Louis Blues” (1914), “Yellow Dog Rag” (1914, later known as “Yellow Dog Blues”),** and **“Beale Street Blues” (1916)**. Through published arrangements, stage performances, sheet-music distribution, and successive recordings by other musicians, these songs helped make the blues recognizable within a national commercial entertainment market. [1–4, 7]
 

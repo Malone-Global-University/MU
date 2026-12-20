@@ -31,7 +31,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Pastor Mike Jr.
+## Overview
 
 **Michael DeWayne McClure Jr.** (born August 15, 1983), professionally known as **Pastor Mike Jr.** and often abbreviated **PMJ**, is an American gospel singer, songwriter, recording artist, preacher, and founder of Rock City Church in the Birmingham, Alabama, metropolitan area. His career connects a congregation established in 2009 with a nationally recognized gospel-recording enterprise that developed after the release of his first widely distributed music in 2019. His songs—including “Big,” “I Got It,” “Amazing,” “Impossible,” “Windows,” and “Amen”—typically present concise declarations of faith through arrangements informed by gospel choir music, hip-hop, rhythm and blues, and contemporary popular production. [1–3, 6, 18]
 

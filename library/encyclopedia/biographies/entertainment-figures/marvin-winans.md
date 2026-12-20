@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Marvin Winans
+## Overview
 
 **Marvin Lawrence Winans** (born **March 5, 1958**) is an American gospel singer, songwriter, producer, and pastor. Raised in Detroit, Michigan, in a family whose musical and religious life became central to modern American gospel, he achieved national prominence as a member of **the Winans**, a quartet with his brothers Ronald, Carvin, and Michael. During the 1980s and 1990s the group helped expand the sonic and commercial possibilities of gospel through a combination of church-rooted vocal techniques, carefully structured songwriting, contemporary rhythm-and-blues arrangements, and an expressly Christian repertoire. Marvin was among its most identifiable lead voices and principal creative contributors. His compositions, lead performances, and the group's recordings—including “Tomorrow,” written by Carvin and Deborah Winans—became fixtures in gospel concerts, church programs, and recordings by later artists. [1–5]
 

@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Julius Cheeks
+## Overview
 
 **Julius "June" Cheeks** (August 7, 1929 – January 27, 1981), often billed as **the Reverend Julius Cheeks**, was an American gospel singer, minister, and recording artist. He was best known as the commanding lead voice of the **Sensational Nightingales** during much of the 1950s, when his rasping baritone, dramatic changes of register, preacher-like exhortations, and intensely physical delivery helped define the postwar *hard gospel* style. His performances became reference points for other gospel singers and for rhythm-and-blues and soul vocalists, including musicians who followed his example in transforming a song into an extended public encounter between soloist, group, and audience. [1–4]
 

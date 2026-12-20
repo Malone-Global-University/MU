@@ -30,7 +30,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Roebuck “Pops” Staples
+## Overview
 
 **Roebuck “Pops” Staples** (December 28, 1914 – December 19, 2000) was an American gospel and blues guitarist, vocalist, songwriter, bandleader, and recording artist who founded and directed the **Staple Singers**, one of the most influential family ensembles in twentieth-century American music. Raised in the Mississippi Delta and professionally established in Chicago, Staples developed a distinctive electric-guitar style whose spacious phrasing, blues inflections, and shimmering tremolo supported tightly blended gospel harmonies. With his children Cleotha, Pervis, Mavis, and later Yvonne, he carried religious music from church programs to civil rights gatherings, folk concerts, and the national soul and pop charts. [1–5]
 

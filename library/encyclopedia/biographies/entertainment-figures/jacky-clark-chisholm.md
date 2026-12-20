@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jacky Clark-Chisholm
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Jacky Clark-Chisholm** (born **December 29, 1948**) is an American gospel singer, songwriter, evangelist, educator, health-care professional, and member of **the Clark Sisters**, a vocal ensemble widely recognized for changing the sound and commercial reach of African American gospel music. Born and raised in Detroit, Michigan, Clark-Chisholm is the eldest of the five sisters associated with the group's original recording formation. Under the instruction of their mother, the influential musician and Church of God in Christ (COGIC) choir director **Mattie Moss Clark**, the sisters developed an identifiable sound distinguished by close harmonies, rhythmic precision, forceful individual voices, and contemporary instrumental arrangements. Jacky remained a prominent member as the group moved from independent church-oriented records into national prominence, Grammy recognition, and renewed touring in the twenty-first century. [1–4]
 

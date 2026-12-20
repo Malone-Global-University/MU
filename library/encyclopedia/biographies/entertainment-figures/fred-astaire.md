@@ -25,11 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# Fred Astaire
 
+## Overview
 
 Fred Astaire (May 10, 1899 – June 22, 1987) was an American dancer, actor, singer, choreographic artist and recording performer whose career extended from childhood vaudeville through Broadway, the classical Hollywood musical and the television age. Born Frederick Austerlitz in Omaha, Nebraska, he first achieved international theatrical prominence alongside his older sister Adele Astaire. Following her retirement from professional entertainment in 1932, he established an independent stage career and then became one of the most influential performers in motion picture history.
 

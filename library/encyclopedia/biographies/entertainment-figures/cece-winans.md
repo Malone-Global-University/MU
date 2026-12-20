@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# CeCe Winans
+## Overview
 
 **Priscilla Marie “CeCe” Winans** (born **October 8, 1964**) is an American gospel singer, recording artist, songwriter, author, and church leader. Born into Detroit's widely influential Winans musical family, she first achieved national recognition with her older brother **Benjamin “BeBe” Winans**, with whom she recorded a series of commercially successful gospel and rhythm-and-blues albums during the 1980s and 1990s. She began a separate solo recording career with *Alone in His Presence* (1995) and later developed a distinctive repertoire that ranges from gospel balladry and soul-influenced studio albums to live congregational worship. Among her best-known recordings are “For Always,” “Lost Without You,” “Count on Me” (a duet with Whitney Houston), “Alabaster Box,” “Never Have to Be Alone,” “Believe for It,” “Goodness of God,” and “That's My King.” [1–6]
 

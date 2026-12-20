@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Isaac Carree
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Isaac Carree** (born in 1973, according to secondary biographical sources) is an American gospel singer, songwriter, producer, recording entrepreneur, author, and media host who moved from the church and ensemble traditions of North Carolina into a national career in contemporary gospel. He first gained exposure as a singer associated with **John P. Kee and the New Life Community Choir**, then helped establish the male vocal group **Men of Standard**. His three principal solo albums are ***Uncommon Me*** (2011), ***Reset*** (2013), and ***No Risk No Reward*** (2020). Songs closely associated with his solo career include **“In the Middle,” “Clean This House,” “But God,”** and **“Her.”** His later work encompasses the 2023 single “Just Livin,” the 2025 single “Better,” and the interview program *The Isaac Carree Show*, with documented episodes in 2026. [1–5, 11, 16–18, 22–24]
 

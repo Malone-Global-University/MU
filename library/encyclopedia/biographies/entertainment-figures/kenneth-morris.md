@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Kenneth Morris
+## Overview
 
 **Kenneth Morris** (August 28, 1917 – February 1, 1989) was an African American gospel composer, pianist, organist, arranger, music educator, and publisher. A principal figure in the development of Chicago gospel music, Morris helped establish the electric Hammond organ as a characteristic instrument of African American sacred performance and created arrangements that enabled church musicians throughout the United States to participate in the emerging gospel tradition.
 

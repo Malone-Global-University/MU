@@ -29,11 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Titus Showers
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Titus Showers** (born June 13, 1980, according to AllMusic) is an American gospel singer, songwriter, and recording artist from **Hammond, Louisiana**. He first gained recognition as the lead vocalist of **the Showers**, a sibling ensemble whose contemporary gospel recordings developed a national audience during the 2010s. His transition to an individually billed career brought the seven-track EP ***Who?*** (2019), the self-titled ten-track album ***Titus Showers*** (2022), and radio singles including **“In His Name,” “It's Gonna Be Alright,” “We Need You,”** and **“Name On It.”** He later recorded **“Feed Me”** with Fred Hammond in 2024 and issued the 2025 singles **“There Is None,”** featuring TaRanda Greene, and **“The Way It Is.”** [1, 3–4, 8–10, 13–19]
 

@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Willie Banks
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Willie Banks** (**May 11, 1929 – February 1, 1993**, according to the principal record-label biography) was an American gospel singer, songwriter, ensemble organizer, recording artist, and leader of **Willie Banks and the Messengers**. Born in **Raymond, Mississippi**, near Jackson, he became known for a deeply expressive lead style that joined melody, blues-derived inflection, spoken testimony, emphatic shouts, and the rhythmic support of a small gospel group. His career connected several important settings in African American sacred music: Southern church singing; the Detroit gospel-quartet circuit; the **Violinaires** and **Jackson Southernaires**; regional recording networks such as Peacock/Song Bird and HSE; and the nationally distributed Malaco gospel catalog. His signature repertoire included **“God's Goodness,” “Mother Why,” “For the Wrong I've Done,” “Show Me the Way,” “God Is Still in Charge,” “Things I Can't Change,”** and **“Look at the Blessings.”** [1–6]
 

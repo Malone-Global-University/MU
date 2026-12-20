@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Little Walter
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Marion Walter Jacobs** (commonly dated **May 1, 1930 – February 15, 1968**), better known as **Little Walter**, was an American harmonica player, singer, guitarist, songwriter, and bandleader whose recordings transformed the role of the harmonica in postwar blues. Born in **Marksville, Louisiana**, and trained in the overlapping worlds of rural blues, street performance, and urban dance music, he became a pivotal contributor to **Muddy Waters's** Chicago ensemble and then a recording star in his own right. His instrumental **“Juke” (1952)** reached the top of the American rhythm-and-blues chart; his vocal performance of Willie Dixon's **“My Babe” (1955)** was another number-one hit. His recorded catalog includes **“Sad Hours,” “Mean Old World,” “Off the Wall,” “Blues with a Feeling,” “You're So Fine,” “Last Night,” “Roller Coaster,” “Key to the Highway,”** and **“Hate to See You Go.”** [1–6]
 

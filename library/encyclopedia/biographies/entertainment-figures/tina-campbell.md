@@ -29,7 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Tina Campbell
+## Overview
 
 **Trecina Evette "Tina" Campbell** (née Atkins; born May 1, 1974) is an American gospel singer, songwriter, author, television personality, and recording artist. She achieved international recognition alongside her older sister **Erica Campbell** as one half of **Mary Mary**, the contemporary gospel duo formed in the Los Angeles area in 1998. Their mixture of traditional gospel themes with rhythm and blues, hip-hop-derived production, and popular-song structures helped bring contemporary Christian music into mainstream radio, television, and commercial recording markets. Mary Mary's 2000 debut *Thankful* and the single “Shackles (Praise You)” established the sisters' profile, while subsequent recordings demonstrated that their approach was not restricted to a single crossover hit. [1–5]
 

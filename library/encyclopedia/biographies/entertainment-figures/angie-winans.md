@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Angie Winans
+## Overview
 
 **Angelique “Angie” Winans** (born March 4, 1968, according to a published biographical reference) is an American gospel singer, songwriter, keyboardist, vocal arranger, producer, and author. Raised in Detroit as the ninth of the ten children of David “Pop” Winans and Delores “Mom” Winans, she first became widely known through her work as a background singer for her older siblings **BeBe and CeCe Winans**. She subsequently formed the recording duo **Angie & Debbie Winans** with her younger sister Debbie. The duo released *Angie & Debbie* in 1993 and *Bold* in 1997, while Angie established additional credits as a songwriter and arranger for other performers. Her first solo album, *Melodies of My Heart*, appeared in 2001. [1–5]
 

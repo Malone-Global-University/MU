@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Lena Byrd Miles
+## Overview
 
 **Lena Byrd Miles** is an American gospel singer, songwriter, worship leader, and recording artist associated with the San Francisco Bay Area's gospel tradition. Raised in Oakland after being born in nearby San Leandro, California, Miles began singing in her grandfather's church as a young child. Her work with performers connected to the Edwin Hawkins tradition helped prepare her for a solo career. She subsequently signed with producer Warryn Campbell's My Block Inc. label, releasing the album *Brand New* in 2022. Her recordings combine contemporary gospel production with melodic, improvisational, and congregational techniques rooted in African American church music. [1–5]
 

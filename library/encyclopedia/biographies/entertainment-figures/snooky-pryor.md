@@ -27,12 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Snooky Pryor
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
-
+## Overview
 **James Edward “Snooky” Pryor** (**September 15, 1919 or 1921 – October 18, 2006**) was an American blues harmonica player, singer, songwriter, and recording artist who helped establish the sound of amplified harmonica in post–Second World War Chicago. Born near **Lambert, Mississippi**, he learned blues traditions before migrating through the Mid-South and eventually becoming part of the city's vigorous postwar music community. His records for small independent labels, especially **“Telephone Blues”** and **“Snooky and Moody's Boogie”** from late 1948, preserve an early electric-blues ensemble sound built from a powerful singer, a harmonica, a guitarist, and an economical but insistent rhythm. Although commercial success was limited in the period when his innovations appeared, his recordings anticipated aspects of the harmonica-centered Chicago blues that later reached a far larger audience through Little Walter and other musicians. [1–6]
 
 Pryor's historical importance is best expressed with precision. He was **among the earliest influential performers to use a microphone and public-address equipment to project, enlarge, and reshape blues harmonica** in Chicago. He described adopting amplification after hearing the dramatic potential of sound systems during military service. Yet amplification was not invented by a single player in an identifiable first moment; musicians, audio technicians, broadcasters, and venue operators had experimented with microphones and amplified instruments before and alongside him. Pryor's demonstrable achievement lies in his documented late-1940s records and performances: he made an amplified harmonica a vigorous lead voice in a small-group blues setting and helped establish a model of tone and presentation that others could develop. [2–4, 7]

@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Bobby “Blue” Bland
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Bobby “Blue” Bland** (**January 27, 1930 – June 23, 2013**) was an American blues, rhythm-and-blues, and soul singer whose recordings joined the emotional directness of the blues to gospel-derived vocal intensity, jazz-informed orchestration, and the sophisticated popular ballad. Born **Robert Calvin Brooks** in the rural Memphis region of Tennessee, he became one of the outstanding Black American vocalists of the second half of the twentieth century. His signature voice could sound almost conversational and courtly in one phrase and erupt into a rough, preacher-like cry in the next. Unlike many of his contemporaries, he achieved his reputation principally as a **singer**, not as a singer-guitarist or instrumental bandleader. [1–5]
 

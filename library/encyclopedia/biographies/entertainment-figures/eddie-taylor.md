@@ -24,15 +24,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Eddie Taylor
+## Overview
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
 
 **Eddie Taylor** (**January 29, 1923 – December 25, 1985**) was an American blues guitarist, singer, songwriter and bandleader whose work helped establish the musical character of postwar Chicago electric blues. Born in **Benoit, Mississippi**, Taylor learned the idiom of Delta house parties, juke joints and itinerant performers before moving north by way of Memphis. He settled in Chicago in the late 1940s, where his guitar became one of the most dependable and flexible instruments in the city's blues recording economy. He is particularly remembered for his long association with **Jimmy Reed**, a friend from Mississippi whose deceptively relaxed Vee-Jay recordings depended in important measure on Taylor's commanding rhythmic foundation. Taylor also recorded under his own name, notably **“Bad Boy,” “Big Town Playboy,” “Ride 'Em on Down,”** and **“I'm Gonna Love You,”** and made full-length albums during the blues revival, including ***I Feel So Bad* (1972), *Ready for Eddie* (recorded 1974; generally issued 1975)** and ***My Heart Is Bleeding* (1980)**. [1–8]
 

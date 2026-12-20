@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Lightnin' Hopkins
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Sam “Lightnin’” Hopkins** (**March 15, probably 1911 or 1912 – January 30, 1982**) was an American blues singer, guitarist, songwriter, and occasional pianist whose recordings and performances made him one of the most recognizable exponents of Texas blues. Born in **Centerville, Leon County, Texas**, and associated for much of his working life with **Houston**, Hopkins turned the sounds of rural East Texas, the possibilities of amplified postwar music, and the conversational immediacy of neighborhood performance into an exceptionally personal musical language. He could perform as a solitary singer-guitarist, lead an informal ensemble, or sustain an audience through a sequence of songs, stories, topical observations, and instrumental passages. His career extended from prewar regional employment through a major recording breakthrough in 1946 and an international revival from 1959 into the 1970s. [1–6]
 

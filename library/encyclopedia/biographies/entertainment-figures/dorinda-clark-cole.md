@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Dorinda Clark-Cole
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Dorinda Grace Clark-Cole** (born **October 19, 1957**, according to widely used biographical references) is an American gospel singer, songwriter, evangelist, broadcaster, religious administrator, and music educator. Raised in Detroit, Michigan, she became known internationally as a member of **the Clark Sisters**, the family vocal group trained and initially directed by their mother, **Mattie Moss Clark**. She subsequently established an independent recording career and developed educational, ministerial, and business activities. Her nickname, **the “Rose of Gospel,”** has accompanied her solo performances since at least the early 2000s. [1–4]
 

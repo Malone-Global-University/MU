@@ -21,14 +21,14 @@ tags:
 written_by: "ChatGPT Sol-6.0"
 written_date: "2026-12-08"
 
-reviewed_by: "Unrecorded"
-reviewed_date: "2026-11-30"
+reviewed_by: null
+reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Erica Campbell
+## Overview
 
 **Erica Monique Campbell** (née **Atkins**; born April 29, most commonly reported as 1972) is an American gospel singer, songwriter, broadcaster, author, and actress. She achieved international recognition as one half of **Mary Mary**, the contemporary gospel duo she formed with her younger sister **Tina Campbell**, before establishing a successful solo recording career. Mary Mary's “Shackles (Praise You)” became an unusually broad crossover hit in 2000, demonstrating that explicitly religious music could circulate through R&B, pop, dance, and gospel markets without abandoning its Christian message. Albums such as *Thankful* (2000), *Incredible* (2002), and *The Sound* (2008) made the sisters prominent representatives of gospel music in the early twenty-first century. [1–5]
 

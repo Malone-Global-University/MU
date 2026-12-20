@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jekalyn Carr
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Jekalyn Carr** (born April 22, 1997, according to published biographical listings) is an American gospel singer, songwriter, recording artist, speaker, author, actress, and entrepreneur. Emerging from a church-centered musical background in the Memphis–West Memphis region, she attracted national attention while still a teenager through **“Greater Is Coming,”** a recording built around the expectation that present adversity need not determine a person's future. Her subsequent career developed through independently associated gospel releases, national radio exposure, live recordings, books and public speaking, commercial partnerships, and collaborations with musicians from multiple generations. Important albums include *Greater Is Coming* (2013), *It's Gonna Happen* (2014), *The Life Project* (2016), *One Nation Under God* (2018), *Changing Your Story (Live)* (2020), *JEKALYN* (2023), and *JEKALYN X THE LEGENDS* (2025). [1–5, 8–11]
 

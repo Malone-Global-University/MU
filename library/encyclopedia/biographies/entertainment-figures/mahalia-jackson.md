@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Mahalia Jackson
+## Overview
 
 **Mahala Jackson** (October 26, 1911 – January 27, 1972), professionally known as **Mahalia Jackson**, was an American gospel singer, recording artist, entrepreneur, and civil rights activist. Widely known as the Queen of Gospel, Jackson was one of the principal figures responsible for establishing African American gospel music as an internationally recognized form of concert and recorded music. Her resonant voice, expansive melodic phrasing, rhythmic flexibility, and ability to transform familiar religious compositions into dramatic personal interpretations made her one of the most influential vocalists of the twentieth century.
 

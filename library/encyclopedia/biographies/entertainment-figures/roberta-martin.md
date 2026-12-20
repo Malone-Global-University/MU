@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Roberta Martin
+## Overview
 
 **Roberta Evelyn Winston** (February 12, 1907 – January 18, 1969), professionally known as **Roberta Martin**, was an American gospel pianist, singer, composer, arranger, choir director, and music publisher. A foundational figure in twentieth-century African American sacred music, Martin established an influential model of small-group gospel performance through the Roberta Martin Singers, an ensemble distinguished by its alternating soloists, mixed male and female voices, expressive harmonies, and keyboard accompaniment.
 

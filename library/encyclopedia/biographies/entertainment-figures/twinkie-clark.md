@@ -27,11 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Twinkie Clark
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Elbernita “Twinkie” Clark**, also credited as **Twinkie Clark-Terrell**, is an American gospel singer, songwriter, composer, arranger, organist, pianist, record producer, and religious performer. Born on **November 15, 1954**, according to widely used biographical listings, she grew up in Detroit, Michigan, as a daughter of the influential Church of God in Christ musician **Mattie Moss Clark**. She became the principal composer and a defining musical director of **the Clark Sisters**, the family ensemble whose recordings helped transform the sound, circulation, and commercial possibilities of African American gospel music from the 1970s onward. She also developed a substantial solo recording career. [1–4]
 

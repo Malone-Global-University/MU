@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# J.J. Hairston
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **James “J.J.” Hairston** is an American gospel songwriter, singer, choir director, record-label executive, and pastor, principally known for directing **Youthful Praise** and building the ensemble into a widely recorded contemporary gospel choir. The group's best-known repertoire includes “Awesome God,” “Incredible God, Incredible Praise,” “After This,” “You Deserve It,” “No Reason to Fear,” and “Miracle Worker.” His career illustrates how an African American church choir can develop into a sustained recording institution while preserving links to congregational worship, intergenerational mentorship, and the religious community in which it began. Hairston's contribution is especially significant as an organizer and songwriter: the public recognition attached to the act's name must be understood in conjunction with the singers, soloists, accompanists, producers, church leaders, and recording partners who shaped particular performances. [1–6]
 

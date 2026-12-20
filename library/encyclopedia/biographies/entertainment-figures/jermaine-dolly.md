@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jermaine Dolly
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Jermaine Dolly** is an American gospel singer, songwriter, keyboardist, recording producer and comedian whose work joins African American church music to rhythm and blues, soul, popular song, and humor. Raised in Philadelphia, Pennsylvania, he became known nationally after working as a background singer for **Tye Tribbett** and developing an independent solo career. His breakout recording, **“You,”** circulated in 2015; his first full-length solo album, ***The Dolly Express***, arrived in 2017. Subsequent singles included **“Serve,” “Pull Us Through”** with Maranda Curtis, and **“I'll Go.”** His career also includes a featured performance on Titus Showers' recording **“It's Gonna Be Alright.”** [1–7]
 

@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Willie Mae Ford Smith
+## Overview
 
 **Willie Mae Ford** (June 23, 1904 – February 2, 1994), professionally known as **Willie Mae Ford Smith** and affectionately called **Mother Smith**, was an American gospel singer, Christian evangelist, ordained minister, and musical educator. A formative figure in twentieth-century African American gospel music, she helped establish the expressive conventions of the gospel solo, combining melodic interpretation, rhythmic freedom, biblical exposition, and direct engagement with worshippers. Her work with Thomas A. Dorsey and the National Convention of Gospel Choirs and Choruses helped transmit these practices to successive generations of performers.
 

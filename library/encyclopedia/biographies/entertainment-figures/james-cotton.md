@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# James Cotton
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **James Henry Cotton** (**July 1, 1935 – March 16, 2017**), commonly billed as **James “Superharp” Cotton**, was an American blues harmonica player, singer, bandleader and recording artist whose seven-decade performing career linked the Mississippi Delta's rural musical culture to postwar Chicago electric blues and the international blues-concert circuit. Born on the **Bonnie Blue plantation near Tunica, Mississippi**, Cotton learned harmonica as a child, studied closely with **Sonny Boy Williamson II** (Rice Miller), and worked with **Howlin' Wolf** in the Memphis area before becoming a central member of **Muddy Waters's** touring band in the mid-1950s. He established an independent band in **1966**, developed a fiercely energetic stage presentation, and recorded widely for labels including **Sun, Verve, Vanguard, Buddah, Capitol, Alligator and other companies**. His mature reputation rested on an explosive yet flexible harmonica style, powerful command of ensemble dynamics, and a capacity to make blues performance reach listeners far beyond the music's original regional markets. [1–5]
 

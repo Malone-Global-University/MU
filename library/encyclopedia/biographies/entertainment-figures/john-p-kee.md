@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# John P. Kee
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **John P. Kee** (John Prince Kee; born June 4, 1962, according to published secondary biographies) is an American gospel singer, songwriter, choir director, record producer, and pastor whose music brought a forceful marriage of traditional Black church singing and contemporary R&B rhythms to national prominence. Often styled the **“Prince of Gospel Music,”** he became especially identified with **John P. Kee & the New Life Community Choir**, a Charlotte, North Carolina, ensemble that developed out of youth outreach and community ministry in the 1980s. His music is distinguished by a resonant, gritty lead voice, emphatic choir responses, rhythmic invention, and compositions that make conversion, perseverance, prayer, and communal solidarity their central concerns. [1–5]
 

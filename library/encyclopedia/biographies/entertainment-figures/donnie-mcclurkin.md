@@ -26,15 +26,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Donnie McClurkin
+## Overview
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
 
 **Donnie McClurkin** (born **November 9, 1959**) is an American gospel singer, songwriter, choir director, broadcaster, and Christian minister. A leading voice in the movement that brought contemporary African American gospel music to wide national and international audiences, he is especially associated with the songs **“Stand,” “Speak to My Heart,” “We Fall Down,” “Great Is Your Mercy,” “I Call You Faithful,”** and **“I Need You.”** His recordings combine the emotional vocabulary of the Black church, carefully designed choral responses, congregational worship, and the musical production of modern gospel and soul. Although widely recognized as a lead vocalist, he has worked across the overlapping professions of songwriter, ensemble leader, producer, pastor, and presenter. [1–6]
 

@@ -29,11 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# William McDowell
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **William David McDowell** (born in 1976) is an American gospel singer, songwriter, pianist, worship leader, producer, author, and pastor whose recordings helped define a prominent strand of twenty-first-century African American praise-and-worship music. Born in Cincinnati, Ohio, and professionally based in the Orlando, Florida, area, he became widely known through the congregational songs **“I Give Myself Away,” “I Won't Go Back,”** and **“Withholding Nothing.”** His career combines the duties of a traveling recording artist with local pastoral leadership, particularly at **Deeper Fellowship Church**, an Orlando congregation established in 2014. His principal album sequence includes *As We Worship (Live)* (2009), *Arise: The Live Worship Experience* (2011), *Withholding Nothing* (2013), *Sounds of Revival* (2016), *Sounds of Revival II: Deeper* (2017), *The Cry: A Live Worship Experience* (2019), and *Dreams, Revelations & Moments* (2026). [1–4, 11–15, 23]
 

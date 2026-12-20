@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# O'Landa Draper
+## Overview
 
 **O'Landa Draper** (September 29, 1963 – July 21, 1998) was an American gospel choir director, composer, arranger, vocalist, producer, and educator who founded and led **O'Landa Draper & the Associates**, a Memphis-based ensemble prominent in the gospel recording industry during the 1990s. Formed as a small vocal group in the mid-1980s, the Associates grew into a large and unusually disciplined choir, known for precision, strong ensemble singing, energetic stage direction, and arrangements that brought traditional church music into conversation with contemporary gospel, jazz, and popular rhythms. Draper died at the age of thirty-four while his career was still developing. [1–4]
 

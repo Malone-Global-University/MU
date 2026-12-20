@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Geoffrey Golden
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Geoffrey Golden** (born in 1994 according to AllMusic) is an American gospel singer, songwriter, worship leader, author, and theologian raised in **Cleveland, Ohio**. His national breakthrough came in **2014**, when he won the seventh season of BET's televised gospel competition *Sunday Best*. He subsequently released *Kingdom...LIVE!* (2015), *See Revival* (2020), and *Night Vision* (2024), alongside shorter projects including *Before the King // Great King* (2022), *Emmanuel* (2025), and *Night Vision: Prayers for Black America* (2026). Rather than following a straightforward path from televised contest to pop-gospel celebrity, Golden has combined recorded music with local church leadership, theological education, publishing, and discussion of social and civic concerns. [1–4, 8–10, 14, 19–20]
 

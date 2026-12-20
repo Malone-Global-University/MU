@@ -23,11 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# David “Pop” Winans Sr.
+## Overview
 
 **David Glenn Winans Sr.** (born **David Glenn**; April 20, 1934 – April 8, 2009), widely known as **David “Pop” Winans**, was an American gospel singer, church minister, music manager, and recording artist whose leadership helped establish one of the most influential families in modern gospel music. Raised within Detroit’s Pentecostal church world, he first sang in the traditional gospel-quartet idiom and later organized a household in which musical instruction, religious observance, work, and frequent rehearsal were central practices. He was the husband of gospel vocalist and pianist **Delores “Mom” Winans** and the father of ten children, several of whom became internationally known performers. [1–4]
 

@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Bessie Griffin
+## Overview
 
 **Arlette B. Broil** (July 6, 1922 – April 10, 1989), professionally known as **Bessie Griffin**, was an American gospel singer whose commanding contralto and intensely expressive performance style made her an important figure in the development of twentieth-century Black sacred music. Raised in New Orleans, she emerged from the city's Baptist church tradition, performed and recorded with the Southern Harps, and gained national attention after an appearance sponsored by Mahalia Jackson in Chicago in 1951. Griffin subsequently sang with Albertina Walker's Caravans before pursuing a largely independent career. Her recordings, especially her rendition of “Too Close,” document a singer capable of combining expansive vocal power, supple phrasing, and extended religious exhortation. [1–4]
 

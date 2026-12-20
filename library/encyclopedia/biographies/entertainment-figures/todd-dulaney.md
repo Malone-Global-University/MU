@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Todd Dulaney
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Todd Anthony Dulaney** (born December 20, 1983) is an American gospel singer, songwriter, worship leader, recording artist, and music entrepreneur whose career developed after an earlier period as a professional baseball player. Born in **Maywood, Illinois**, he entered the **New York Mets** minor-league system after being selected in the 2002 Major League Baseball draft. He subsequently became a background vocalist for gospel musician **Smokie Norful** and built a solo recording career distinguished by congregationally oriented songs, live worship albums, and extensive use of biblical texts. His widely circulated recordings include “The Anthem,” “Victory Belongs to Jesus,” “Your Great Name,” “You're Doing It All Again,” “Revelation 4,” “Satisfied,” and “It's Working,” a collaboration with **Hezekiah Walker**. [1–4, 6, 10]
 

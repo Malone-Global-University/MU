@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Big Mama Thornton
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Willie Mae “Big Mama” Thornton** (**December 11, 1926 – July 25, 1984**) was an American blues and rhythm-and-blues singer, songwriter, harmonica player, drummer, and stage performer whose music helped connect the powerful female blues tradition of the early twentieth century with postwar rhythm and blues, the emergence of rock and roll, and the international blues revival. A compelling live artist who moved between full-throated shouts, restrained blues phrases, improvised speech, and instrumental accompaniment, she achieved her greatest contemporary commercial success with the original recording of **“Hound Dog,”** made in **1952** and released in **1953**. She also wrote **“Ball and Chain,”** a demanding blues composition whose later performance by **Janis Joplin** introduced a new generation to her musical ideas. [1–5]
 

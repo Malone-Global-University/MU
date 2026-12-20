@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Matt “Guitar” Murphy
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Matthew Tyler “Matt ‘Guitar’” Murphy** (**December 28 or 29, 1929 – June 15, 2018**) was an American blues guitarist, occasional singer, recording artist, and bandleader who became one of the most accomplished accompanists and soloists in postwar electric blues. Associated early with the musical communities of **Memphis, Tennessee**, he worked with **Howlin’ Wolf**, **Little Junior Parker**, **Tuff Green**, and, for an especially important period, **Memphis Slim**. Later studio and touring activity connected him with **Willie Dixon, Chuck Berry, Muddy Waters, Sonny Boy Williamson II, James Cotton**, and a changing network of Chicago blues musicians. The widest popular audience encountered him as guitarist and actor in **the Blues Brothers**, both on stage and in the 1980 film *The Blues Brothers*. Yet by the time he joined that project in 1978, he had already spent approximately three decades mastering blues performance in clubs, studios, and concert halls. [1–6]
 

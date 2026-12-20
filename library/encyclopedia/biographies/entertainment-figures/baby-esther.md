@@ -26,10 +26,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# Baby Esther — Esther Lee Jones
+
+## Overview
 
 **Esther Lee Jones**, professionally known as **Baby Esther**, **Little Esther** and **Li'l Esther** (born circa 1918–1919; date of death unknown), was an African American singer, dancer, acrobat and vaudeville entertainer who achieved international recognition as a child during the late 1920s and early 1930s. Associated with the musical and theatrical culture of the Jazz Age, Jones combined rhythmic vocal improvisation, comic expression and dance in a form of variety entertainment designed for live audiences.
 

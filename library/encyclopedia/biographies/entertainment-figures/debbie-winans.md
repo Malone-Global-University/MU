@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Debbie Winans
+## Overview
 
 **Debra Renee Winans-Lowe** (born September 3, 1972), professionally known as **Debbie Winans** and **Debbie Winans Lowe**, is an American gospel vocalist, songwriter, and Christian ministry leader. The youngest of David and Delores Winans's ten children, she first established herself as a professional background vocalist in the musical organization surrounding BeBe and CeCe Winans. She subsequently recorded with her older sister Angelique “Angie” Winans as **Angie & Debbie**, a gospel and contemporary R&B duo whose self-titled debut appeared in 1993 and whose second album, *Bold*, appeared in 1997. Their music moved between Christian devotion, crossover pop production, and the increasingly contested public responsibilities of faith-based entertainers. [1–4]
 

@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Kim Burrell
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Kimberly Jean Burrell** (born **August 26, 1972**) is an American gospel singer, songwriter, pianist, recording artist, vocal mentor, and pastor from **Houston, Texas**. Widely recognized for a highly improvisational style she has described as **“jazz gospel,”** she helped enlarge the vocabulary of contemporary African American sacred singing by joining the direct emotional address of the Black church to jazz-like melodic alterations, unusual rhythmic placement, elaborate runs, and flexible harmonies. Her mature technique can move from a nearly conversational line to a ringing high-register proclamation, and from an intricate, softly voiced phrase to the sustained intensity of a traditional gospel climax. [1–6]
 

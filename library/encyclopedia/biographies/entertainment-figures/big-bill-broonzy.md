@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Big Bill Broonzy
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Big Bill Broonzy** (died **August 1958**; birth year disputed among **1893, 1898, and 1903**) was an American blues singer, guitarist, songwriter, recording artist, bandleader, and widely traveled interpreter of African American musical traditions. His professional life extended from the working communities of the Mississippi–Arkansas Delta to Chicago's commercial recording industry and the concert stages of Europe. He was among the most prolific blues recording artists of his generation, developing an adaptable style that could accommodate solo country-blues performances, guitar-and-piano partnerships, small dance-band ensembles, jazz-influenced arrangements, and the intimate presentation associated with the postwar folk revival. [1–5]
 

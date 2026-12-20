@@ -29,7 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Lisa Page Brooks
+## Overview
 
 **Lisa Page Brooks** (born Lisa Charise Harris, according to published biographical accounts) is an American gospel vocalist, songwriter, recording artist, and worship leader associated with the Detroit gospel group Witness and an extensive solo recording career. Initially known professionally as **Lisa Page**, she became prominent in the late 1980s and early 1990s through Witness, an all-female ensemble organized by Michael A. Brooks in the same creative environment that produced the contemporary gospel group Commissioned. Her forceful alto voice, command of rhythmic phrasing, and ability to move between closely harmonized ensemble singing and expressive solo leadership made her one of Witness's defining performers. [1–4]
 

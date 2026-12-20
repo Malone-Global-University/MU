@@ -27,11 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Mississippi John Hurt
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **John Smith “Mississippi John” Hurt** (born in the **1890s**, probably **1892 or 1893**; died **November 2, 1966**) was an American guitarist, singer, and songster whose relaxed vocal delivery and exceptionally controlled acoustic fingerpicking made him one of the most influential interpreters of early twentieth-century African American vernacular music. He spent most of his life around **Avalon, Carroll County, Mississippi**, where he farmed, performed at community gatherings, and maintained a repertoire of blues, ballads, dance songs, religious music, comic pieces, and popular material. His **1928 OKeh recordings** reached relatively few contemporary purchasers. When record collectors located him in **1963**, however, the music he had been playing all along became an organizing example of the national folk-and-blues revival. [1–6]
 

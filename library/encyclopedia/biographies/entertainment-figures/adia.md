@@ -25,11 +25,11 @@ tags:
 written_by: "ChatGPT Sol-6.0"
 written_date: "2026-12-08"
 
-reviewed_by: "Unrecorded"
-reviewed_date: "2026-11-30"
+reviewed_by: null
+reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
 ## Overview

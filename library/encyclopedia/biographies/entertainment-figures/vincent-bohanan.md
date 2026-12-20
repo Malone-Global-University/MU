@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Vincent Bohanan
+## Overview
 
 **Vincent Bohanan** is an American gospel choir director, composer, organist, producer, and pastor, best known as the founder of **Vincent Bohanan & the Sound of Victory Fellowship Choir**, generally called **Vincent Bohanan & SOV**. Born in Queens and raised in Brooklyn, New York, he developed his musical outlook in the Institutional Church of God in Christ, a congregation associated with an influential recorded choir tradition. In January 2014, Bohanan established SOV as a metropolitan-area fellowship choir intended to create opportunities for young gospel singers. Its vigorous ensemble singing, intricate harmonies, extended vamps, and participatory concert performances helped make it an identifiable force in twenty-first-century African American gospel music. [1–5]
 

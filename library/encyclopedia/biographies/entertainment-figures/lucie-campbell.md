@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Lucie Campbell
+## Overview
 
 **Lucie Eddie Campbell** (April 30, 1885 – January 3, 1963), also known after her marriage as **Lucie E. Campbell-Williams**, was an American gospel composer, pianist, singer, educator, religious music director, and advocate for civil rights. For nearly half a century she exercised considerable influence over the musical life of the National Baptist Convention, U.S.A., Inc., introducing new compositions, cultivating performers, and helping to establish a nationally shared repertoire for African American congregations. April 30 is the date given by several music reference works; another respected biography gives April 3 of the same year. [1–5]
 

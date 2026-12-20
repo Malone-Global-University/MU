@@ -23,14 +23,14 @@ tags:
 written_by: "ChatGPT Sol-6.0"
 written_date: "2026-12-08"
 
-reviewed_by: "Unrecorded"
-reviewed_date: "2026-11-30"
+reviewed_by: null
+reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# James Fortune
+## Overview
 
 **James Fortune** (born November 29, 1978, according to published biographical profiles) is an American contemporary gospel musician, songwriter, recording artist, producer, and entrepreneur. Born in Richmond, Texas, and raised in the Houston metropolitan area, he became known nationally through **James Fortune & FIYA**, a vocal ensemble developed from a youth-oriented church ministry in the late 1990s. His recordings combine the participatory practices of African American church worship with contemporary R&B, hip-hop-influenced rhythms, studio production, spoken exhortation, and songs about perseverance. His best-known recordings include “You Survived,” “I Trust You,” “I Believe,” “Hold On,” “Let Your Power Fall,” and “In the Room.” [1–4]
 

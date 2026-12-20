@@ -30,11 +30,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Nisan Stewart
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Nisan C. Stewart** is an American drummer, songwriter, record producer, musical director, gospel performer, and Christian minister. His career connects the musical traditions of Black churches in Southern California with contemporary gospel, rhythm and blues, hip-hop, and popular music. He founded the gospel ensemble the Soul Seekers and has served as lead pastor of Greater Emmanuel Temple Church in Lynwood, California. His production and songwriting work includes collaborations with Missy Elliott, Timbaland, Fantasia, and Mary Mary. [1–5]
 

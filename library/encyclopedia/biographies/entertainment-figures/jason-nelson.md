@@ -22,14 +22,14 @@ tags:
 written_by: "ChatGPT Sol-6.0"
 written_date: "2026-12-08"
 
-reviewed_by: "Unrecorded"
-reviewed_date: "2026-11-30"
+reviewed_by: null
+reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jason Nelson
+## Overview
 
 **Jason Nelson** is an American gospel singer, songwriter, musician, worship leader, and bishop associated with the contemporary African American praise-and-worship tradition. Raised in Baltimore, Maryland, in a church-centered family, he developed as both an instrumentalist and a vocalist before establishing a recording career with *I Shall Live* (2005). He became known nationally through *Shifting the Atmosphere* (2012), *Jesus Revealed* (2015), and songs including “Nothing Without You,” “I Am,” and “Forever.” His style brings the testimony and improvisational expressiveness of Black church music into the extended, congregation-oriented language of modern worship. [1–5]
 

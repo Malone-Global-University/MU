@@ -27,11 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Son House
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Edward James “Son” House Jr.** (**March 21, 1902 – October 19, 1988**, according to the prevailing documentary chronology) was an American blues singer, guitarist, former Baptist preacher, and one of the most influential performers associated with Mississippi Delta blues. His records combine commanding, sometimes almost shouted singing with intensely rhythmic guitar playing and expressive slide techniques. House's historical importance rests not simply on a set of much-reissued songs but on an unusually well-documented passage through three recording circumstances: a small number of commercial **Paramount Records** sides made in **1930**; field recordings made in **1941–1942** for a **Library of Congress–Fisk University** project; and the recordings and performances of his **1964–1970s** return to public music. Those bodies of evidence make it possible to hear one musician's work at different stages rather than reconstructing it solely from legends surrounding his name. [1–7]
 

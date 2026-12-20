@@ -23,14 +23,14 @@ tags:
 written_by: "ChatGPT Sol-6.0"
 written_date: "2026-12-08"
 
-reviewed_by: "Unrecorded"
-reviewed_date: "2026-11-30"
+reviewed_by: null
+reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Kenny Lewis
+## Overview
 
 **Kenny Lewis** is an American gospel singer, songwriter, arranger, choir director, record producer, and recording entrepreneur from Chicago, Illinois. He founded **Kenny Lewis & One Voice** in January 1999 and developed the group into a recording ensemble known for combining traditional Chicago gospel choir techniques with contemporary praise music, urban rhythms, and individual vocal features. His recorded work spans the independently established late-1990s gospel scene, national distribution through several labels, and a later phase of self-directed production through PureSound Muzik Group. Major recordings include *The Bridge*, *The Mission*, *The Way of Escape*, *Refocus*, *Undefeated*, and *The Healing Project*. [1–4]
 

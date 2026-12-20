@@ -23,11 +23,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Delores “Mom” Winans
+## Overview
+
 
 **Delores Ransom Winans** (born **Delores Ransom**; September 22, 1936), professionally known as **Delores “Mom” Winans**, is an American gospel singer, pianist, recording artist, and influential figure in the transmission of African American sacred music across generations. A participant in Detroit's gospel-choir culture before her marriage, she helped establish a family household in which group singing, instrumental study, worship, and collective work became ordinary practices. With her husband, David “Pop” Winans Sr. (1934–2009), she raised ten children whose separate careers helped transform the sound and commercial reach of contemporary gospel. Her significance, however, extends beyond the familiar description of her as their mother: she performed as a vocalist in her own right, recorded with her husband, and made solo albums devoted to gospel song and hymnody. [1–5]
 

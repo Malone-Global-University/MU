@@ -29,7 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Sandra Crouch
+## Overview
 
 **Sandra Elaine Crouch** (July 1, 1942 – March 17, 2024) was an American gospel singer, songwriter, percussionist, choir leader, recording artist, and pastor. A major participant in the development of contemporary gospel music, she was known for her distinctive rhythmic musicianship, the choral recordings *We Sing Praises* (1983), *We're Waiting* (1985), and *With All of My Heart* (1992), and her leadership of New Christ Memorial Church in California. She won the 1984 Grammy Award for Best Soul Gospel Performance, Female, and received six Grammy nominations in total. Her religious and professional work crossed the boundaries separating gospel recordings, congregational worship, mainstream popular-music sessions, and church administration. [1–4]
 

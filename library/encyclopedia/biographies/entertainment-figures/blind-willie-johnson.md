@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Blind Willie Johnson
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Blind Willie Johnson** (**1897–September 18, 1945**) was an American gospel singer, guitarist, religious performer, and traveling evangelist whose surviving recordings constitute one of the foundational documents of African American sacred music. His most distinctive performances joined a commanding, rough-edged vocal style to extraordinary control of acoustic slide guitar. Although frequently described as a *bluesman*, he principally recorded religious songs: biblical narratives, calls to repentance, testimony, devotional hymns, and reflections on suffering and redemption. Between December 1927 and April 1930, Columbia Records issued **thirty recordings** under his name, enough to establish his historical importance even though he never made a commercially issued LP during his lifetime. [1–5]
 

@@ -29,11 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Ryan Ellis
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Ryan Ellis** is an American singer, songwriter, worship leader, recording artist, and United States Navy veteran associated with contemporary Christian music, praise and worship, and gospel-influenced rhythm and blues. Raised in the San Diego area of California, Ellis developed experience in performance before becoming a prominent church musician and songwriter. His broader commercial breakthrough came with **“Heart of the Father,”** a soulful worship recording that appeared on the self-titled album ***Ryan Ellis*** in **2022**. The album, released through Provident Label Group and Sony Music, introduced listeners beyond church-music networks to an artist whose repertoire emphasized divine love, honesty about hardship, and the vocabulary of everyday life. He followed it with the EP ***NITE-N-DAY*** in 2023, the single **“Better Days”** in 2024, and the ten-track album ***Real Love*** on **January 17, 2025**. In 2026 he began a new phase of independent or independently partnered releases culminating in the eight-track project ***NO HALO*** on **August 14, 2026**. [1–5, 11–14, 19]
 

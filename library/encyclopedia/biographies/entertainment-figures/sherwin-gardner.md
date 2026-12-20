@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Sherwin Gardner
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Sherwin Gardner** is a Trinidad and Tobago–born gospel singer, songwriter, producer, recording artist, and worship leader whose career has brought Caribbean popular-music rhythms into the international market for Christian and gospel recordings. Raised in Arima within a family active in church ministry, he began performing as a child and recorded his first album while still a teenager. Across subsequent decades, he worked in reggae, soca, dancehall, contemporary praise and worship, and other Caribbean and African-diasporic styles without abandoning his stated identity as a gospel musician. His frequently cited recordings include **“I Worship You,” “Leaning,” “He Died for Me,” “Because of You,”** and **“Find Me Here (Blessings Find Me).”** [1–6]
 

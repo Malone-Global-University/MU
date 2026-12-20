@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Maranda Curtis
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Maranda Curtis** (born **August 4, 1979**, in Miami, Florida, according to her music publisher's biographical profile) is an American gospel singer, songwriter and worship leader. Her career bridges the traditions of African American church music, the large-congregation praise-and-worship movement and commercially distributed live gospel recording. Curtis first worked prominently as a church singer and music leader in the networks of **John P. Kee**, **E. Dewey Smith's House of Hope Atlanta** and **T. D. Jakes's Potter's House** before establishing a nationally recognized solo recording catalog. Her principal releases include *The Maranda Experience, Volume 1* (2017), *Open Heaven: The Maranda Experience* (2018), *The Maranda Experience, Volume 2* (2020), *Die to Live* (2022) and *Worship Restored (Live)* (2025). [1–4, 7–12]
 

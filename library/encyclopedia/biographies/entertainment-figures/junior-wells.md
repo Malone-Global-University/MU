@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Junior Wells
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Junior Wells** (**December 9, 1934 – January 15, 1998**), born **Amos Blackmore** and also identified in various references as **Amos Wells Blakemore**, was an American blues singer, harmonica player, songwriter, bandleader, and recording artist. Raised in and around Memphis and eastern Arkansas before moving to Chicago, Wells belonged to a generation that transformed Southern blues materials into the electrically amplified, danceable, urban music of the 1950s and 1960s. His career intersected with **Muddy Waters**, **Little Walter**, the Myers brothers, **Fred Below**, **Buddy Guy**, and numerous other musicians whose collective performances established Chicago blues as both a local culture and an international musical language. He became especially associated with **“Messin' with the Kid,” “Little by Little,” “Hoodoo Man Blues,” “Snatch It Back and Hold It,”** and the 1965 Delmark album ***Hoodoo Man Blues***. [1–6]
 

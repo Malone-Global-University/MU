@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Casey J
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Casey J**, the professional name of **Casey Janice Hobbs**, is an American gospel singer, songwriter, worship leader, recording artist, and former elementary-school teacher associated with Atlanta, Georgia. Her breakthrough came in the middle of the 2010s through a recording of **“Fill Me Up,”** a congregational worship composition by Will Reagan, followed by her own song **“I'm Yours.”** Both became No. 1 recordings on *Billboard*'s Gospel Airplay chart. Her principal projects are ***The Truth*** (2015), ***The Gathering*** (2019), and the five-track studio EP ***The Stories We Sing Vol. 1*** (2026). Her first album helped secure the **2016 Stellar Gospel Music Award for New Artist of the Year**. [1–4, 6, 8, 12, 18–19]
 

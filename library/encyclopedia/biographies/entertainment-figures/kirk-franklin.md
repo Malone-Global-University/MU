@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Kirk Franklin
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Kirk Franklin** (born **January 26, 1970**) is an American gospel songwriter, choir director, recording artist, producer, pianist, television personality, and music entrepreneur from **Fort Worth, Texas**. He became a central figure in the transformation of contemporary African American gospel music during the 1990s, first through **Kirk Franklin & the Family**, then through collaborations with **God's Property** and **Nu Nation**, and subsequently through albums released under his own name. His music combined the massed harmonies of the Black church with the rhythmic vocabulary, studio techniques, visual presentation, and distribution strategies of popular R&B and hip-hop. These innovations helped expand the public reach of explicitly Christian recordings without making Franklin's career a simple narrative of religious music becoming secular. [1–4]
 

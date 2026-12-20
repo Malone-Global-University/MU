@@ -23,11 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Andraé Crouch
+## Overview
 
 **Andraé Edward Crouch** (July 1, 1942 – January 8, 2015), professionally known as **Andraé Crouch**, was an American gospel singer, songwriter, pianist, arranger, recording artist, producer, and Christian minister. A central architect of contemporary gospel music, he brought the language of African American Pentecostal worship into arrangements shaped by soul, pop, rock, jazz, and rhythm and blues. The resulting music circulated through Black churches, evangelical congregations, concert halls, commercial radio, and the international recording industry. His best-known compositions include “The Blood Will Never Lose Its Power,” “My Tribute (To God Be the Glory),” “Through It All,” “Jesus Is the Answer,” “Bless His Holy Name,” and “Soon and Very Soon.” [1–4]
 

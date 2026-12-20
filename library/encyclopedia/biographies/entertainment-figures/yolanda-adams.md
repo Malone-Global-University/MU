@@ -29,11 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Yolanda Adams
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Yolanda Yvette Adams** (born **August 27, 1961**) is an American gospel singer, recording artist, songwriter, radio broadcaster, actress, author, and cultural advocate from **Houston, Texas**. Over a career extending from regional church choirs in the 1980s through national recording, broadcasting, and television in the 2020s, she has been a leading interpreter of contemporary Black gospel. Her best-known recordings include **“The Battle Is the Lord's,” “Open My Heart,” “Never Give Up,” “Be Blessed,”** and **“Victory.”** Her music connects the theology and performance conventions of African American church song with jazz phrasing, R&B balladry, and the production practices of the commercial recording industry. [1–5]
 

@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: "Unrecorded"
 reviewed_date: "2026-11-30"
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Byron Cage
+## Overview
 
 **Byron Louis Cage** (born December 15, 1962) is an American gospel singer, worship leader, choir director, and church music administrator whose career helped establish contemporary praise-and-worship repertory as a prominent component of African American gospel recording and congregational practice. Born in Grand Rapids, Michigan, and shaped by church music in Grand Rapids and Detroit, he became widely known as the **“Prince of Praise.”** His work includes directing music for major congregations, leading the vocal ensemble Purpose, and releasing a succession of live recordings in which the distinctive relationship between soloist, choir, congregation, and instrumental ensemble is a central musical feature. His interpretation of Kurt Carr's “The Presence of the Lord Is Here” became one of his defining recordings. [1–4]
 

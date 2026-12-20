@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Hezekiah Walker
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Hezekiah Xzavier Walker Jr.** (born **December 24, 1962**) is an American gospel singer, choir director, songwriter, recording producer, and Pentecostal bishop whose work helped reshape the public sound and institutional reach of African American gospel music from the late 1980s onward. Born and raised in Brooklyn, New York, he established the **Love Fellowship Crusade Choir** in 1985 and developed its emphatic massed vocals, tightly organized harmonies, memorable congregational refrains, and contemporary rhythmic arrangements into a widely recognized gospel identity. His best-known recordings include **“I Need You to Survive,” “Power Belongs to God,” “Souled Out,” “Every Praise,”** and **“Better.”** His distinction lies partly in making choral music newly prominent for listeners accustomed to contemporary R&B while retaining the participating congregation as an essential musical audience. [1–5]
 

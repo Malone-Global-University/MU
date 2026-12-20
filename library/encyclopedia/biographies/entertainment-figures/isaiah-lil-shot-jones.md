@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Isaiah “Lil’ Shot” Jones
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Isaiah “Lil’ Shot” Jones** was an American gospel singer, songwriter, and high-tenor or falsetto specialist closely associated with the formation and development of the **Violinaires**, the Detroit quartet later widely billed as the **Fantastic Violinaires**. Jones helped establish the group in **1952** alongside **Wilson DeShields** and **Leo Coney**, with **Willie Banks**, **Providence Thomas**, and other singers participating as its early personnel developed. His unusually penetrating upper voice became a recognizable part of the ensemble's first commercial record, **“Another Soldier Gone”** (Drummond, 1953), and helped distinguish the group's high-harmony approach from more bass-centered quartet arrangements. He remained part of the Violinaires' story across multiple configurations, performed alongside later lead singer **Robert Blair** during the celebrated Checker period, and was documented performing again with the group during the 1980s. [1–6]
 

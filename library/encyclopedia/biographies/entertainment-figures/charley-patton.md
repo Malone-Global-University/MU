@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Charley Patton
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Charley Patton** (also billed **Charlie Patton**; probably born **April 1891**; died **April 28, 1934**) was an American blues singer, guitarist, songwriter, and professional entertainer associated principally with the **Mississippi Delta**. His recording career was brief—beginning in June 1929 and ending in early 1934—but the surviving performances document an extraordinary repertoire and a distinctive musical personality. He sang in a penetrating, rough-edged voice; played driving, syncopated guitar; accompanied dancing with powerful recurring figures; and gave songs a dramatic shape through sudden changes of emphasis, speechlike interjections, and dense local references. His records include **“Pony Blues,” “Banty Rooster Blues,” “Down the Dirt Road Blues,” “Screamin' and Hollerin' the Blues,” “Pea Vine Blues,” “High Water Everywhere,” “Green River Blues,” “Dry Well Blues,” “Stone Pony Blues,”** and **“34 Blues.”** [1–6]
 

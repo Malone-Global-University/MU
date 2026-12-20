@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Walter Hawkins
+## Overview
 
 **Walter Lee Hawkins** (May 18, 1949 – July 11, 2010), professionally known as **Walter Hawkins** and later widely addressed as **Bishop Walter Hawkins**, was an American gospel singer, songwriter, composer, pianist, choir director, recording artist, and minister. One of the architects of contemporary Black gospel, he founded Oakland's Love Center Church and led its Love Center Choir through the influential *Love Alive* recording series. He helped establish a performance and production vocabulary that joined the vocal intensity of traditional gospel to soul, jazz, popular-song forms, and sophisticated ensemble arrangements. [1–5]
 

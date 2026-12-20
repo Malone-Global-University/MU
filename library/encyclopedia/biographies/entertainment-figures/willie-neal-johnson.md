@@ -28,11 +28,8 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Willie Neal Johnson
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Willie Neal Johnson** (**August 25, 1935 – January 10, 2001**), widely known as **“the Country Boy,”** was an American gospel singer, musical director, performing artist, and leader of the Gospel Keynotes. Born in Tyler, Texas, and raised partly in the nearby rural community of Galilee, he developed one of the distinctive lead voices of the postwar African American gospel-quartet tradition. His low-tenor singing combined a grainy, blues-associated delivery with the declamatory urgency of a preacher. His concert performances joined carefully rehearsed harmony, comic and dramatic gestures, sustained testimony, and elaborate exchanges with high-tenor colleagues. Over nearly four decades of professional recording, his work helped establish the Gospel Keynotes as a nationally recognized fixture of the gospel performance circuit. [1–4]
 

@@ -25,11 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Carvin Winans
+## Overview
 
 **Carvin Lawrence Winans** (born **March 5, 1958**) is an American gospel and rhythm-and-blues singer, songwriter, record producer, and member of the celebrated Winans musical family. Born in Detroit, Michigan, he achieved national prominence as one of four brothers in **the Winans**, the vocal quartet consisting of Ronald, Carvin, Marvin, and Michael Winans. His part in the ensemble's development from church-based singing to contemporary gospel recording made him an important participant in the transformation of African American sacred music during the 1980s and 1990s. Although often discussed alongside his fraternal twin Marvin, Carvin established an identifiable career as a composer whose songs found audiences both within and beyond gospel music. [1–4]
 

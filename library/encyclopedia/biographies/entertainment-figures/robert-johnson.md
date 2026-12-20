@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Robert Johnson
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Robert Leroy Johnson** (conventionally **May 8, 1911 – August 16, 1938**) was an American blues guitarist, singer, songwriter, and itinerant performer whose small recorded catalog became disproportionately influential in the development of electric blues, folk-blues revivalism, and blues-based rock music. Born near **Hazlehurst, Mississippi**, and raised partly in the Mississippi Delta and Memphis, he developed his art on a performance circuit that included plantation communities, street corners, informal dances, small clubs, and places where audiences expected musicians to play whatever might earn a night's wages. His surviving commercial recordings were made during two trips to Texas: in **San Antonio in November 1936** and **Dallas in June 1937**. Twenty-nine distinct songs survive from those sessions, including **“Terraplane Blues,” “Cross Road Blues,” “Sweet Home Chicago,” “I Believe I'll Dust My Broom,” “Come On in My Kitchen,” “Hellhound on My Trail,” “Me and the Devil Blues,” “Traveling Riverside Blues,”** and **“Love in Vain Blues.”** [1–6]
 

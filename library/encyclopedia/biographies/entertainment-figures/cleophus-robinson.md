@@ -23,11 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Cleophus Robinson
+## Overview
 
 **Cleophus Robinson** (March 18, 1932 – July 2, 1998), professionally known as **Reverend Cleophus Robinson**, was an American gospel vocalist, songwriter, Baptist minister, recording artist, and religious broadcaster. A prominent representative of traditional African American gospel during the second half of the twentieth century, Robinson combined the expressive intensity of the Southern gospel soloist with the organizational responsibilities of an urban pastor. His recording career extended from the era of shellac 78-rpm singles to the compact disc, while his television ministry made him a familiar presence beyond the congregations and concert halls in which he performed.
 

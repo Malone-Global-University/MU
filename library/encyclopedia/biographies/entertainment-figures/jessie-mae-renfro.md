@@ -23,11 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jessie Mae Renfro
+## Overview
 
 **Jessie Mae Renfro Sapp** (October 3, 1921 – January 1996), professionally known as **Sister Jessie Mae Renfro** and subsequently as **Evangelist Jessie Mae Renfro Sapp** or **Madame Sapp**, was an American gospel vocalist, recording artist, singing evangelist, choir director, and music educator. Born in Waxahachie, Texas, she became a prominent representative of the African American Pentecostal gospel tradition during the middle decades of the twentieth century. Her recordings combined religious testimony with forceful vocal projection, blues-inflected phrasing, and the emotional intensity associated with sanctified church music.
 

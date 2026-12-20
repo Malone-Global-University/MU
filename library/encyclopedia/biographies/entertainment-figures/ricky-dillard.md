@@ -30,7 +30,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Ricky Dillard
+## Overview
 
 **Ricky Rydell Dillard** (born February 25, 1965) is an American gospel choir director, conductor, singer, recording artist, and producer whose work has helped preserve and renew the large African American gospel choir. He is best known as the founder and director of the **New Generation Chorale**, established in the Chicago area in 1988 and subsequently known as **Ricky Dillard & New G**. Dillard's recordings combine the massed sound of the Black church with intricate choral arrangements, demanding lead vocals, rhythmic drive, dramatic performance, and selected techniques from R&B, funk, dance, and contemporary popular music. His public identity as the **Choirmaster** reflects a career devoted not merely to performing gospel songs but to training, organizing, and maintaining a choir as a musical institution. [1–4]
 

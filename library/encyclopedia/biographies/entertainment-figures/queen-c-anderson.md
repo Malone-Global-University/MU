@@ -27,7 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Queen C. Anderson
+## Overview
 
 **T. C. Anderson** (c. 1913–1959), professionally and publicly known as **Queen C. Anderson** or **Queen Candace Anderson**, was an American gospel alto singer associated with the East Trigg Avenue Baptist Church in Memphis, Tennessee. She was the principal interpreter of compositions by the minister, playwright, and songwriter William Herbert Brewster and a featured voice of the Brewster Singers and the congregation's radio broadcasts. Although she never built the nationally touring commercial career achieved by Mahalia Jackson or Clara Ward, her performances helped carry songs subsequently made famous by those artists into the repertory of modern African American gospel. [1–5]
 

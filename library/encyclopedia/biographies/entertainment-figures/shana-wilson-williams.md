@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Shana Wilson-Williams
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Shana Wilson-Williams**, also professionally credited as **Shana Wilson**, is an American gospel singer, songwriter, worship leader, and independent recording artist whose career developed within the church-music institutions of Detroit, Michigan. She is especially associated with **“Press in Your Presence,” “Give Me You,” “Never Be the Same,”** and **“It's in the Room.”** Her three principal live worship albums are *The Nations Are Waiting* (2008), *I Love You (Live)* (2012), and *Everlasting* (2018). A subsequent single, **“Time to Live Again,”** appeared in 2026. Her work places congregational participation, repetition, testimony, and emotionally expressive singing at the center of the recorded performance. [1–5, 7–9, 19]
 

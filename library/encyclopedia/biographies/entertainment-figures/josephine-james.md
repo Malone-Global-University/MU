@@ -23,11 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Josephine James
+## Overview
 
 **Josephine James**, professionally known as **Sister Josephine James** (birth and death dates not securely established), was an American gospel singer and recording artist associated with the golden age of African American gospel music. A member of the musical Robinson family of Mississippi, she became widely known through her collaborations with her younger brother, Reverend Cleophus Robinson, particularly their successful 1956 Peacock recording of “Pray for Me.” She subsequently developed an independent recording repertory encompassing traditional hymns, gospel compositions, devotional songs, and performances emphasizing the responsibilities of Christian life.
 

@@ -27,11 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Paul Butterfield
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Paul Vaughn Butterfield** (**December 17, 1942 – May 4, 1987**) was an American blues harmonica player, singer, bandleader and recording artist who helped carry Chicago's electric blues into the rapidly changing American concert and recording culture of the 1960s. Born and raised in **Chicago, Illinois**, he learned his craft partly by listening to and playing alongside African American musicians on the city's South Side. Beginning in the early 1960s, he assembled a forceful, racially integrated group that became known as the **Paul Butterfield Blues Band**. The band's first two Elektra albums—***The Paul Butterfield Blues Band* (1965)** and ***East-West* (1966)**—are landmarks of electric blues and the emerging blues-rock idiom. Butterfield's career subsequently passed through expanded horn arrangements, performances at major rock festivals, collaborations with senior blues artists, and a roots-oriented ensemble called **Paul Butterfield's Better Days**. [1–5]
 

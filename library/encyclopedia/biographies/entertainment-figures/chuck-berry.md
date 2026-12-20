@@ -27,12 +27,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# Chuck Berry
 
-**Malone Global University | MGU Encyclopedia | Entertainment Figures**
+## Overview
 
 Chuck Berry (October 18, 1926 – March 18, 2017), born Charles Edward Anderson Berry, was an American singer, songwriter, guitarist and entertainer whose recordings helped establish rock and roll as an international musical tradition. Combining rhythm and blues, country music, electric blues guitar and narrative songwriting, he achieved national recognition with “Maybellene” in 1955 and developed an influential catalog at Chess Records. His compositions, including “Roll Over Beethoven,” “Rock and Roll Music” and “Johnny B. Goode,” became widely performed standards. His career also encompassed property ownership, touring, copyright disputes, criminal convictions and later institutional recognition.[1][2][3]
 

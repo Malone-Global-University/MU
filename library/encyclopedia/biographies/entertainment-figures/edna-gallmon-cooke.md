@@ -24,11 +24,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Edna Gallmon Cooke
+## Overview
+
 
 **Edna Gallmon** (November 30, 1917 – September 4, 1967), professionally known as **Madame Edna Gallmon Cooke**, was an American gospel singer, songwriter, and recording artist associated with the golden age of African American gospel music. Born in Columbia, South Carolina, and closely identified with the religious musical community of Washington, D.C., Cooke developed an individual performance style combining sung melody, spoken exhortation, dramatic storytelling, and the expressive vocal practices of Black Protestant worship. Her best-known recordings include “Stop Gambler,” “Heavy Load,” “Walk Through the Valley,” and “My Journey Home.” Some sources give 1918 as her birth year. [1–4]
 

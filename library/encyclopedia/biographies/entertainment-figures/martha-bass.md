@@ -27,7 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Martha Bass
+## Overview
 
 **Martha Carter Bass Peaston** (March 7, 1921 – September 21, 1998), professionally known as **Martha Bass**, was an American gospel singer whose powerful contralto and expressive delivery placed her among the prominent traditional gospel performers associated with St. Louis, Missouri. A pupil of the influential gospel evangelist Willie Mae Ford Smith, Bass performed with the celebrated Ward Singers before establishing a recording career under her own name on Checker Records, an imprint of Chess Records. Her signature repertory included “I'm So Grateful,” and her albums included *Rescue Me*, *Martha Sings Mahalia*, and *It's Another Day's Journey*.
 

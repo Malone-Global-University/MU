@@ -29,11 +29,8 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Willie Dixon
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Willie James Dixon** (**July 1, 1915 – January 29, 1992**) was an American songwriter, upright bassist, singer, producer, arranger, bandleader, and advocate for musicians' rights whose work became indispensable to Chicago electric blues and to the later development of rock and roll. Born in **Vicksburg, Mississippi**, Dixon developed an early command of rhyme, verbal characterization, gospel harmony, and popular song. He moved to **Chicago** during the Depression, worked as a boxer and performer, and eventually became one of the most important creative workers associated with **Chess Records**. He wrote or helped bring to the studio a remarkable catalog of blues compositions, including **“Hoochie Coochie Man,” “I Just Want to Make Love to You,” “I'm Ready,” “My Babe,” “Spoonful,” “The Red Rooster”** (often called **“Little Red Rooster”**), **“Back Door Man,” “I Can't Quit You Baby,” “Wang Dang Doodle,”** and **“You Can't Judge a Book by the Cover.”** [1–5]
 

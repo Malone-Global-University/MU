@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Dante Bowe
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Dante Bowe** is an American gospel and contemporary Christian singer, songwriter, worship leader, and recording executive whose work connects Black gospel vocal traditions, modern congregational worship, rhythm and blues, and international popular music. Raised in **Rockingham, North Carolina**, he became a widely recognized voice through his contributions to **Bethel Music** and **Maverick City Music**, as well as through solo projects including *Son of a Father* (2017), *Circles* (2021), *Dante Bowe* (2023), and *Welcome Home (Live)* (2025). Songs closely associated with his career include “Champion,” “Joyful,” “Voice of God,” “Wait on You,” and “Old Church Basement.” His work as a co-writer extends to material recorded by other major worship performers, including “Gratitude,” associated with Brandon Lake. [1–5, 7, 11, 14, 16, 19]
 

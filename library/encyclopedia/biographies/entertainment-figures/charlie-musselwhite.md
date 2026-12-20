@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Charlie Musselwhite
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Charles Douglas “Charlie” Musselwhite** (born **January 31, 1944**) is an American blues harmonica player, guitarist, singer, songwriter and bandleader whose career has connected the rural musical traditions of Mississippi, the Memphis blues community, Chicago electric blues and the West Coast's changing concert culture. Born in **Kosciusko, Mississippi**, he grew up in **Memphis, Tennessee**, and moved to **Chicago in 1962**, initially seeking better-paying employment. There, relationships with older musicians such as **Big Walter Horton, Big Joe Williams, Muddy Waters, Howlin' Wolf** and **John Lee Hooker** helped shape his approach to playing and to professional life. His first major album, ***Stand Back! Here Comes Charley Musselwhite's Southside Band***, appeared on Vanguard in **1967** and helped establish him as a prominent figure of the era's electric-blues revival. [1–4]
 

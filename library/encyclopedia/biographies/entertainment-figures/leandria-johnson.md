@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Le’Andria Johnson
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Le’Andria Johnson** (born January 23, 1983, according to published biographical listings) is an American gospel singer, songwriter, recording artist, and minister whose national breakthrough came with her victory in the third season of BET’s gospel-singing competition *Sunday Best* in **June 2010**. Raised in a church-centered family in Florida, Johnson built a public career around a forceful, highly expressive voice and the ability to make personal testimony sound both intimate and communal. Her best-known recordings include **“Jesus,” “Better Days,” “Bigger Than Me,”** and her featured performance on Donald Lawrence and the Tri-City Singers’ **“Deliver Me (This Is My Exodus).”** Her significant solo projects include *The Awakening of Le’Andria Johnson* (2011), *The Evolution of Le’Andria Johnson* (2012), *The Experience* (2012), and *Bigger Than Me* (2017). [1, 4, 7–10, 13–17]
 

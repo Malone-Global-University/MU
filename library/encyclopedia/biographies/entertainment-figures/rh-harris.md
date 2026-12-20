@@ -28,7 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# R. H. Harris
+## Overview
 
 **Rebert H. Harris** (March 23, 1916 – September 3, 2000), professionally known as **R. H. Harris**, was an American gospel singer, arranger, and vocal-group leader best remembered as the principal tenor of the **Soul Stirrers** before the arrival of Sam Cooke. During Harris's tenure, the ensemble became one of the most influential African American gospel quartets of the twentieth century. His singing combined a supple high tenor, sudden excursions into falsetto, sustained syllables, rhythmic displacement, and emotionally intense improvisation. With fellow singers, he developed a fluid exchange of lead voices over coordinated harmony, a model that influenced subsequent gospel quartets and helped shape the vocal language of rhythm and blues and soul. [1–5]
 

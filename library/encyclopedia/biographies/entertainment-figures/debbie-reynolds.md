@@ -25,10 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# Debbie Reynolds (1932–2016)
+
+## Overview
 
 **Debbie Reynolds** was an American actress, singer, dancer, comedian, entrepreneur, philanthropist and collector of motion-picture artifacts. Born Mary Frances Reynolds in El Paso, Texas, she entered Hollywood through a teenage beauty contest, became a leading performer in the Metro-Goldwyn-Mayer musical system, and sustained an entertainment career across film, records, theater, television and live nightclub performance. Her portrayal of Kathy Selden in *Singin' in the Rain* (1952) is among the best-known performances of the Hollywood musical era. Her subsequent work included the popular recording “Tammy,” an Academy Award-nominated portrayal of Margaret Brown, and a late-career return to leading film roles in *Mother* (1996).
 

@@ -26,10 +26,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# Bert Kalmar (1884–1947)
+
+## Overview
 
 
 Bert Kalmar (February 1884 – September 18, 1947) was an American vaudeville comedian, dancer, magician, music publisher, lyricist, composer, librettist and screenwriter. Best remembered for his long partnership with Harry Ruby, Kalmar participated in the transformation of American popular entertainment from the traveling variety stage and Tin Pan Alley sheet-music business to Broadway musical comedy and Hollywood sound films. His songs became associated with performers as different as Helen Kane, the Marx Brothers, Duke Ellington, Marilyn Monroe, Connie Francis and Louis Armstrong.

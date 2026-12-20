@@ -24,14 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Albert King
-
-
-## 1. Overview
+## Overview
 
 **Albert King** (**April 25, 1923 – December 21, 1992**) was an American blues guitarist, singer, recording artist, and bandleader whose intense, sustained notes and wide string bends made his playing one of the most influential voices in electric blues. Raised principally in Arkansas and associated throughout his career with the musical traditions of Mississippi, King worked for years in agricultural and industrial jobs before becoming an established professional performer. His music drew on rural blues, gospel, urban rhythm and blues, and the arrangements of Southern soul. His most consequential commercial partnership was with **Stax Records** in Memphis, where the guitarist's slow-burning phrases found a striking setting in the rhythmic discipline of **Booker T. & the MG's** and the precision of the **Memphis Horns**. The 1967 album ***Born Under a Bad Sign*** gathered singles that became central to the postwar blues repertory. [1–5]
 

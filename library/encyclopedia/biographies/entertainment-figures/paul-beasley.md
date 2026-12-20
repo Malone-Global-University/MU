@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Paul Beasley
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Paul Beasley Jr.** (**December 11, 1944 – March 13, 2023**) was an American gospel singer, recording artist, and one of the most recognizable high-tenor and falsetto voices of the African American gospel-quartet tradition. Born in **Singer, Louisiana**, near the city of DeRidder, he began his professional career in the 1960s with **Willie Neal Johnson and the Gospel Keynotes**, spent a substantial period with the **Mighty Clouds of Joy**, pursued an independent recording career, rejoined Johnson for later Keynotes projects, and ultimately became a member of the **Blind Boys of Alabama** in 2013. The unusual continuity of those affiliations placed him in contact with successive generations of performers, production practices, audiences, and recording institutions. [1–5]
 

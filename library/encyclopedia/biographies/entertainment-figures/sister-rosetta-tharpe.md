@@ -29,7 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Sister Rosetta Tharpe
+## Overview
 
 **Rosetta Tharpe** (March 20, 1915 – October 9, 1973), professionally known as **Sister Rosetta Tharpe**, was an American gospel singer, guitarist, songwriter, and recording artist. Born in Cotton Plant, Arkansas, and raised within the Church of God in Christ, she achieved national prominence during the late 1930s through recordings and theatrical engagements that brought African American religious music into the commercial entertainment industry. Her combination of expressive singing, blues-inflected guitar playing, syncopated rhythm, and amplified instrumental solos made her an important precursor of rock and roll.
 

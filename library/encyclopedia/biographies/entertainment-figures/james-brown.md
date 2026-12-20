@@ -28,12 +28,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# James Brown
 
-**Malone Global University | MGU Encyclopedia | Entertainment Figures**
+## Overview
 
 James Brown (May 3, 1933 – December 25, 2006) was an American singer, songwriter, dancer, bandleader, record producer and entrepreneur whose recordings helped transform rhythm and blues into soul and establish funk as a major musical tradition. Raised primarily in Augusta, Georgia, Brown achieved national recognition with the Famous Flames and developed a distinctive performance vocabulary combining gospel-derived vocal expression, precision choreography and interlocking instrumental rhythms. His principal recordings include “Please, Please, Please,” “Papa's Got a Brand New Bag,” “Cold Sweat,” “Say It Loud – I'm Black and I'm Proud,” “Get Up (I Feel Like Being a) Sex Machine” and “Living in America.” His broadcasting and production ventures, political activities and influence on hip-hop sampling form important dimensions of his legacy, alongside documented personal and legal controversies.[1][2][3][4]
 

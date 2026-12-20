@@ -23,11 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Delois Barrett Campbell
+## Overview
 
 **Delois Barrett Campbell** (March 12, 1926 – August 2, 2011) was an American gospel singer whose soprano voice became a defining sound of two influential Chicago ensembles: the **Roberta Martin Singers** and the **Barrett Sisters**. Raised in the South Side's dense network of Black churches, she entered professional gospel performance while young and spent more than six decades interpreting sacred music before church congregations, concert audiences, radio listeners, and television viewers. Her artistic identity united the disciplines of arranged ensemble singing with the freedom of a soloist who could reshape a familiar hymn through phrasing, melodic variation, and emotional intensity.
 

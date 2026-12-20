@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Reverend Gary Davis
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Reverend Gary Davis** (**April 30, 1896 – May 5, 1972**), also recorded as **Blind Gary Davis** or **Blind Gary**, was an American gospel singer, Baptist minister, street performer, guitarist, banjo player, harmonica player, and influential teacher. Born in **Laurens County, South Carolina**, he developed an unusually elaborate method of acoustic fingerstyle guitar that brought together Piedmont blues, ragtime, hymn accompaniment, dance music, marches, and counterpoint. He became prominent among musicians in **Durham, North Carolina**, during the 1920s and 1930s, made his first commercial recordings for the American Record Corporation in **July 1935**, and later spent decades singing, preaching, and teaching in New York City. By the early 1960s he was an important figure in the American folk revival, although his religious vocation and practical musicianship predated that movement by many years. [1–5]
 

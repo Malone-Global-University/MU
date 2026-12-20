@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# LaShun Pace
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Tarrian LaShun Pace** (**September 1961 – March 21, 2022**), known professionally as **LaShun Pace** and on certain early records as **Shun Pace-Rhodes**, was an American gospel singer, songwriter, evangelist, recording artist, and performer in sacred theater and film. Raised in Atlanta's Church of God in Christ (COGIC) community, she became widely known both for her membership in the **Anointed Pace Sisters** and for a substantial solo career on the Savoy gospel label and its successors. She was especially associated with **“I Know I've Been Changed,” “Act Like You Know,” “Just Because God Said It,”** and a formidable live vocal approach that moved between resonant low notes, astonishing upper-register attacks, expressive growls, and elaborate melodic improvisation. Her career connected the revival meeting, family ensemble, urban church, record studio, concert platform, and eventually short-form digital media. [1–6]
 

@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Brother Joe May
+## Overview
 
 **Joseph May** (November 9, 1912 – July 14, 1972), professionally known as **Brother Joe May**, was an American gospel singer and songwriter who became one of the leading male soloists of the golden age of African American gospel music. Known as the “Thunderbolt of the Middle West,” May was distinguished by his powerful tenor voice, dramatic contrasts of volume, expressive improvisation, and ability to incorporate the rhetorical conventions of Black Christian preaching into musical performance.
 

@@ -23,11 +23,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Clara Ward
+## Overview
+
 
 **Clara Mae Ward** (April 21, 1924 – January 16, 1973), professionally known as **Clara Ward**, was an American gospel singer, pianist, composer, arranger, and vocal group leader. A major figure in the development of twentieth-century African American gospel music, Ward achieved national prominence with the ensemble founded by her mother, Gertrude Ward, and known at different stages as the Ward Singers, the Famous Ward Singers, and the Clara Ward Singers. Her combination of expressive solo singing, carefully organized ensemble responses, and dramatic presentation helped establish gospel as a significant form of commercial American music.
 

@@ -23,15 +23,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Earl Hooker
+## Overview
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
 
 **Earl Zebedee Hooker** (**January 15, 1929 or 1930 – April 21, 1970**) was an American blues guitarist, occasional singer, bandleader, recording artist, and exceptionally versatile instrumental musician. Born in the Mississippi Delta and raised principally in Chicago, he became one of the most admired guitarists among the professional musicians who developed postwar electric blues. His playing joined the lyrical clarity of older bottleneck traditions to a highly sophisticated command of modern electric-guitar phrasing. A listener might hear a smoothly sustained slide passage, a sharply articulated fretted run, a hornlike phrase shaped through electronics, or a quick rhythmic figure that transformed a band's accompaniment. These contrasting techniques belonged to one remarkably fluent musical personality. [1–5]
 

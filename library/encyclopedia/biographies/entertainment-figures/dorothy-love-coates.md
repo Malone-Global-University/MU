@@ -25,11 +25,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Dorothy Love Coates
+## Overview
+
 
 **Dorothy McGriff** (January 30, 1928 – April 9, 2002), professionally known as **Dorothy Love Coates**, was an American gospel singer, songwriter, pianist, group leader, and civil rights activist. She became nationally prominent in the 1950s as a featured vocalist and songwriter of the Original Gospel Harmonettes, an African American women's gospel ensemble based in Birmingham, Alabama. Her distinctive combination of forceful contralto singing, sermon-like declamation, rhythmic improvisation, and tightly organized ensemble accompaniment made her one of the influential performers of the golden age of recorded Black gospel music.
 

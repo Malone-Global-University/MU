@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Naomi Raine
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Naomi Raine** is an American singer, songwriter, guitarist, worship leader, and recording entrepreneur whose career spans African American gospel music, contemporary Christian worship, pop-influenced sacred music, and personal singer-songwriter material. Raised in New York in a musical church household, she developed a recognizable public role as a member of **Maverick City Music**, the collaborative worship collective whose recordings became widely used in congregational settings in the early 2020s. Her voice appears in the broader repertory associated with **“Jireh,” “Promises,” “The Story I'll Tell,”** and **“In the Room.”** Those recordings helped introduce her to audiences beyond the churches and independent music networks in which she initially worked. [1–4]
 

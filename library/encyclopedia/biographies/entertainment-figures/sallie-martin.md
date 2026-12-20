@@ -27,7 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Sallie Martin
+## Overview
 
 **Sallie Martin** (November 20, 1895 or 1896 – June 18, 1988) was an American gospel singer, choir organizer, music publisher, and entrepreneur. Frequently called the **Mother of Gospel Music**, she played a central role in establishing modern African American gospel as a national religious and musical movement. Her partnership with composer Thomas A. Dorsey during the 1930s helped introduce a new sacred repertoire to churches, while her work with the National Convention of Gospel Choirs and Choruses provided a durable framework for disseminating gospel music beyond Chicago.
 

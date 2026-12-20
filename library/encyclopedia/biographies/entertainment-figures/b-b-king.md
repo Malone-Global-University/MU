@@ -25,15 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# B. B. King
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Riley B. King** (**September 16, 1925 – May 14, 2015**), professionally known as **B. B. King**, was an American blues singer, electric guitarist, songwriter, bandleader, broadcaster, and touring performer. Over a career that linked the segregated agricultural South to a global concert industry, he developed one of the most identifiable musical voices of the twentieth century. His guitar solos combined a clear, singing tone with carefully placed bent notes, controlled vibrato, and phrases that answered his expressive, gospel-informed vocals. His best-known recordings include **“Three O’Clock Blues,” “Every Day I Have the Blues,” “Sweet Little Angel,” “Please Love Me,” “How Blue Can You Get,” “Paying the Cost to Be the Boss,” “Why I Sing the Blues,”** and **“The Thrill Is Gone.”** He became widely known as the **“King of the Blues,”** but his importance rests less on that title than on the recorded performances, professional relationships, and sustained audiences that explain it. [1–5]
 

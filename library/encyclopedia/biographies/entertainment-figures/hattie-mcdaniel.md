@@ -25,12 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# Hattie McDaniel (1895–1952)
 
-**MGU Encyclopedia — Biographies — Entertainment Figures**
+## Overview
 
 Hattie McDaniel was an American actress, blues singer, comedian, songwriter, radio performer and television actress who became the first African American to receive an Academy Award. Her supporting performance as Mammy in *Gone with the Wind* (1939) earned her the award on February 29, 1940. By then she had spent decades earning a living in traveling entertainment, popular music and Hollywood motion pictures. Her later career included the lead role in the network radio comedy *Beulah*, wartime entertainment for American service personnel and participation in a successful challenge to racial restrictions on residential property in Los Angeles.
 

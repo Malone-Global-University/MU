@@ -29,11 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Tye Tribbett
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Tye Tribbett** (born **January 26, 1976**, in Camden, New Jersey) is an American gospel singer, songwriter, keyboardist, choir director, producer, broadcaster, and pastor. Emerging from an Apostolic Pentecostal musical environment, he founded the ensemble **Greater Anointing**, commonly called **G.A.**, in 1996 and subsequently developed an influential career as a leader of high-energy contemporary gospel performance. His recordings combine the rhythmic and participatory practices of African American church music with elements of rock, funk, contemporary R&B, hip-hop, and modern worship. His most recognizable works include **“Victory,” “I Want It All Back,” “Stand Out,” “If He Did It Before… Same God,” “He Turned It,” “We Gon’ Be Alright,”** and **“Only One Night Tho.”** [1–5]
 

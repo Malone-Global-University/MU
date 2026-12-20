@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Chandler Moore
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Chandler David Moore** is an American gospel and contemporary Christian music singer, songwriter, pianist, guitarist and worship leader whose work has connected African American church music with a broader, multiracial and international contemporary-worship audience. Raised in **Charleston, South Carolina**, he developed his musical identity in the congregation led by his father, learned to lead and accompany worship, and later became one of the most recognizable voices associated with **Maverick City Music**. His recorded repertoire includes **“Man of Your Word,” “Jireh,” “Wait on You,” “Kingdom,” “Fear Is Not My Future,” “Lead Me On,”** and **“God I'm Just Grateful.”** The records are not all solo singles: some feature him as vocalist, some credit him as songwriter, and others were released under the names of ensembles or collaborators. Distinguishing these forms of participation is essential to understanding his career. [1–5, 7–10]
 

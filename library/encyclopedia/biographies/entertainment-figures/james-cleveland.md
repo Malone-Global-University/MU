@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# James Cleveland
+## Overview
 
 **James Edward Cleveland** (December 5, 1931 – February 9, 1991), professionally known as **the Reverend James Cleveland**, was an American gospel singer, pianist, composer, arranger, choir director, minister, and recording artist. Widely known as the King of Gospel, Cleveland was a major figure in the transformation of African American gospel music during the second half of the twentieth century. His distinctive baritone voice, expressive piano accompaniment, and arrangements for large choirs combined established sacred musical traditions with the harmonic and rhythmic vocabulary of jazz, blues, and rhythm and blues. His recordings helped establish the live church-service album as a commercially important form of gospel music.
 

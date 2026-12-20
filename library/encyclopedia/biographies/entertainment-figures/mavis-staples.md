@@ -29,7 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Mavis Staples
+## Overview
 
 **Mavis Staples** (born **July 10, 1939**) is an American gospel, soul, rhythm-and-blues, and roots-music singer whose career began in a Chicago family ensemble and developed into one of the most enduring bodies of work in American popular music. As the youngest child of Roebuck “Pops” Staples and a principal vocalist of the **Staple Singers**, she helped bring church-rooted harmony into the civil rights movement and then into the center of popular music through recordings including “Respect Yourself,” “I'll Take You There,” and “If You're Ready (Come Go with Me).” Her distinctive contralto, recognizable for its grainy warmth, rhythmic assurance, and conversational authority, became a central element of the family's sound. [1–4]
 

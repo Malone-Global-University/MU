@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Fred Hammond
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Fred Hammond** (born **December 27, 1960**) is an American gospel singer, bass guitarist, songwriter, arranger, record producer, and music entrepreneur from **Detroit, Michigan**. He is known for helping establish the contemporary gospel group **Commissioned**, for leading the ensemble **Radical for Christ**, and for developing a repertoire of congregational praise music that incorporates the rhythmic and harmonic language of R&B, soul, funk, and modern Black church music. His widely recorded songs include **“No Weapon,” “We're Blessed,” “Let the Praise Begin,” “You Are the Living Word,” “Jesus Be a Fence Around Me,”** and **“Celebrate (He Lives).”** He has worked as a featured vocalist and songwriter, but his career is equally significant for the organizing, instrumental, and production roles through which he has shaped the sound of gospel recordings. [2–4, 6–9]
 

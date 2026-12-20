@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Kierra Sheard
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Kierra Valencia Sheard-Kelly** (born **June 20, 1987**), professionally known as **Kierra Sheard** and earlier as **Kierra “Kiki” Sheard**, is an American gospel singer, songwriter, actress, author, fashion entrepreneur, and religious speaker. Born in Detroit, Michigan, she is the daughter of singer **Karen Clark Sheard** and Bishop **John Drew Sheard**, and the granddaughter of gospel director **Mattie Moss Clark**. She entered commercial recording as a child through her mother's 1997 album *Finally Karen* and established an independent identity with her debut album *I Owe You* (2004). Her career joins the vocal ornamentation and church-based ensemble practices of the Clark family to contemporary rhythm and blues, electronic production, popular song structure, and mass-media entrepreneurship. [1–5]
 

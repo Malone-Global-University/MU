@@ -23,13 +23,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Albert Collins
+## Overview
 
-## 1. Overview
 
 **Albert Collins** (**October 1, 1932 – November 24, 1993**) was an American electric blues guitarist, singer, bandleader and recording artist whose distinctive sound became one of the most identifiable styles in postwar Texas blues. Born in **Leona, Texas**, and professionally established in **Houston**, Collins combined forceful fingerstyle attack, sustained high-register notes, unusual minor-key guitar tuning, a movable capo and an unusually responsive rhythm section into a musical vocabulary celebrated by the nicknames **“Master of the Telecaster,” “Iceman,”** and **“The Razor Blade.”** His most familiar early performances include **“The Freeze,” “Frosty,” “Sno-Cone,”** and **“Thaw Out.”** Later albums, especially ***Ice Pickin'*** (1978), ***Don't Lose Your Cool*** (1983), ***Showdown!*** (1985, with Robert Cray and Johnny Copeland), ***Cold Snap*** (1986) and ***Iceman*** (1991), established his international standing as both a virtuoso and an exceptional live entertainer. [1–5]
 

@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# William Murphy III
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **William Henry Murphy III** (born in 1973, according to published biographical sources) is an American gospel singer, songwriter, worship leader, recording artist, pastor, and bishop. Raised in Detroit within a multigenerational pastoral family, he developed a career in which the functions of preacher, composer, congregational music director, and commercial recording artist are closely connected. He is especially associated with the worship song **“Praise Is What I Do,”** recorded by the Shekinah Glory Ministry at the beginning of the twenty-first century, and with later solo recordings including *All Day*, *The Sound*, *We Are One*, *God Chaser*, *Demonstrate*, *Settle Here*, *Worship & Justice*, and *Payback (Live)*. The albums document a changing gospel-music landscape in which live church services, praise choruses, contemporary production, and mass-market distribution became increasingly intertwined. [1–7]
 

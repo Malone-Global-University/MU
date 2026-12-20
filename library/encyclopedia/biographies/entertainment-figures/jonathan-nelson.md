@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jonathan Nelson
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Jonathan Nelson** is an American gospel singer, songwriter, recording artist, producer, choirmaster, and church worship leader identified especially with the contemporary African American praise-and-worship tradition. Raised in Baltimore, Maryland, he first became prominent nationally as a **songwriter** rather than as the headliner on his own commercially distributed album. His composition **“Healed,”** recorded by Donald Lawrence and his ensemble, earned the **2006 Stellar Gospel Music Award for Song of the Year**. Nelson subsequently introduced a wider audience to his own voice and the ensemble **Purpose** through the album *Right Now Praise* (2008) and the song **“My Name Is Victory.”** His later recordings include *Better Days* (2010), *Finish Strong* (2013), *Fearless* (2016), *Declarations* (2018), and *The Reunion* (2020). [1–6, 8–10, 13–15, 18, 20]
 

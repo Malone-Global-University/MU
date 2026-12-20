@@ -25,11 +25,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Alex Bradford
+## Overview
 
 **Alex Bradford** (January 23, 1927 – February 15, 1978), frequently billed as **Professor Alex Bradford**, was an American gospel singer, pianist, songwriter, arranger, ensemble leader, and theatrical performer. A central figure in the generation that expanded African American gospel music after the Second World War, he became nationally known for his recording of “Too Close to Heaven,” his exuberant vocal performances, and his leadership of the Bradford Specials and later the Bradford Singers. His career also helped demonstrate that gospel musicians could bring church-derived artistry into concert halls, commercial records, and professional musical theater without abandoning the distinctive conventions of their religious music. [1–5]
 

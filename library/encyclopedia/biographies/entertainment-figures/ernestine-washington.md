@@ -23,11 +23,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Ernestine Washington
+## Overview
+
 
 **Ernestine Beatrice Thomas Washington** (July 16, 1914 – July 1, 1983), professionally known as **Sister Ernestine Washington** and also as **Madame Ernestine B. Washington**, was an American gospel vocalist, recording artist, and religious music leader associated with the Church of God in Christ (COGIC). Known within the denomination as the **Songbird of the East**, Washington developed a career that united the musical practices of African American Pentecostal worship with the expanding commercial gospel recording industry of the 1940s and 1950s. Her recorded performances are particularly significant for the variety of settings in which she sang, ranging from solo religious songs to collaborations with vocal quartets, traditional jazz musicians, and church congregations. [1–3]
 

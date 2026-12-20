@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Luther Allison
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Luther Allison** (**August 17, 1939 – August 12, 1997**) was an American blues guitarist, singer, songwriter, and bandleader whose career extended from an Arkansas sharecropping household through the clubs of Chicago's West Side to major festivals in Europe and, ultimately, a celebrated American return. A commanding singer and remarkably kinetic electric guitarist, Allison combined the vocabulary of Chicago blues with gospel-derived vocal urgency, rhythm-and-blues arrangements, soul inflections, and the expansive guitar performances that large concert audiences came to expect. His best-known albums include ***Love Me Mama* (1969), *Bad News Is Coming* (1972), *Luther's Blues* (1974), *Soul Fixin' Man* (1994), *Blue Streak* (1995),** and ***Reckless* (1997)**. His final American comeback, from 1994 to his death in August 1997, established him as one of the most celebrated blues performers of his generation. [1–6]
 

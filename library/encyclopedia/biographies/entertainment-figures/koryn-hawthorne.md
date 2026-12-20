@@ -24,15 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Koryn Hawthorne
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Koryn Hawthorne** (born in 1997, according to published biographical sources) is an American singer, songwriter, recording artist, and occasional screen performer whose career illustrates the meeting of African American gospel traditions, national televised talent competitions, contemporary rhythm and blues, and the commercial Christian music industry. A Louisiana native, she came to national attention at seventeen as a finalist on the eighth season of NBC's *The Voice* in **2015**, finishing in fourth place. She subsequently developed a professional gospel catalog with RCA Inspiration. The career-defining single **“Won't He Do It”**, introduced in connection with the television drama *Greenleaf* in 2017, propelled her 2018 full-length debut, ***Unstoppable***, to national visibility. Further albums, ***I AM*** (2020) and ***On God*** (2024), showed a recording artist navigating contemporary gospel and secular popular-music production vocabulary without abandoning religious themes. [1–7, 12–17]
 

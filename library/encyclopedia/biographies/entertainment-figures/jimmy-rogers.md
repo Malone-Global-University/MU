@@ -23,15 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Jimmy Rogers
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Jimmy Rogers** (**June 3, 1924 – December 19, 1997**), born **James A. Lane** and also described in some biographical accounts as **James Arthur Lane**, was an American blues singer, guitarist, harmonica player, songwriter, bandleader and recording artist. He belonged to the generation of Southern-born Black musicians who developed the postwar **Chicago electric blues** sound, especially the small-group approach associated with **Muddy Waters**, **Little Walter**, and Chess Records. Rogers was a member of Waters's formative Chicago ensemble and also built a distinct recording career under his own name. His best-known records include **“That's All Right,” “Going Away Baby,” “Ludella,” “Sloppy Drunk,” “Chicago Bound,” “You're the One,”** and **“Walking by Myself.”** His characteristic singing was restrained and conversational; his guitar work was supple, rhythmically precise and closely responsive to other musicians. [1–5]
 

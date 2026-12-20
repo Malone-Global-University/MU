@@ -21,14 +21,15 @@ tags:
 written_by: "ChatGPT Sol-6.0"
 written_date: "2026-12-08"
 
-reviewed_by: "Unrecorded"
-reviewed_date: "2026-11-30"
+reviewed_by: null
+reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Charles Jenkins
+## Overview
+
 
 **Charles C. Jenkins II** (born December 14, 1975, according to commonly cited secondary biographical records) is an American gospel singer, songwriter, producer, record-label executive, author, and Baptist minister. Raised in St. Petersburg, Florida, he became closely associated with the historically influential Fellowship Missionary Baptist Church of Chicago, serving as its second senior pastor after founder **Clay Evans**. His national recording breakthrough came with the congregational anthem **“Awesome”**, released by **Charles Jenkins & Fellowship Chicago** on the 2012 album *The Best of Both Worlds*. The project placed a church choir with a long local history at the center of a commercially successful contemporary gospel recording. [1–5]
 

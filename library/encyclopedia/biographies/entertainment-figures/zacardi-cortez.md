@@ -29,7 +29,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Zacardi Cortez
+## Overview
 
 **Zacardi Cortez** (born September 17, 1985, according to published artist biographies) is an American gospel singer, songwriter, and recording artist from Houston, Texas. Raised in a family gospel ensemble and mentored by the influential singer and pastor **John P. Kee**, he became nationally recognized as a featured vocalist on recordings by **James Fortune & FIYA** before establishing a solo career. His performances are distinguished by a strongly projected tenor voice, a grainy and sometimes raspy timbre, sudden changes in intensity, sustained improvisatory passages, and an expressive style rooted in African American church singing. His best-known recordings include “One More Time,” “1 on 1,” “God Held Me (Together),” “You Don't Know,” “You've Been Good to Me,” “Lord Do It for Me,” and “Work It Out for Me.” [1–5]
 

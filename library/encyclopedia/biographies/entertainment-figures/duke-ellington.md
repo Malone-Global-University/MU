@@ -23,10 +23,12 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
-# Duke Ellington
+
+## Overview
+
 
 **Edward Kennedy Ellington (April 29, 1899 – May 24, 1974)** was an American composer, pianist, arranger and orchestra leader whose career transformed jazz into a medium for ambitious composition without abandoning its foundations in dance, improvisation, blues and popular entertainment. Known professionally as Duke Ellington, he led an orchestra for approximately half a century, developing a repertoire that ranged from three-minute records and nightclub accompaniments to theatrical revues, motion-picture scores, extended suites and sacred concerts.
 

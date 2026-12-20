@@ -32,7 +32,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Warryn Campbell
+## Overview
 
 **Warryn Stafford Campbell II** (born August 21, 1975, according to widely circulated secondary biographical sources), professionally known as **Warryn Campbell** and sometimes **Baby Dubb**, is an American record producer, songwriter, multi-instrumentalist, music-business executive, and Christian pastor. Raised in the Los Angeles area in a musical church family, Campbell developed a professional career spanning gospel, rhythm and blues, hip-hop, popular music, film, and television. He is especially associated with **Mary Mary**, the vocal duo of sisters Erica and Tina Atkins, whose recordings combined explicitly Christian lyrics with contemporary urban production. He founded **My Block Inc.**, an enterprise involved in recorded music, artist development, and distribution partnerships. His work made him an important participant in the movement of Black gospel recordings through both religious and mainstream music markets. [1–5]
 

@@ -28,11 +28,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Bishop Paul S. Morton
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Paul Sylvester Morton Sr.** (born **July 30, 1950**, in Windsor, Ontario, Canada), generally known as **Bishop Paul S. Morton**, is a Canadian-born American gospel vocalist, preacher, songwriter and recording leader, author, and the founding presiding bishop of the **Full Gospel Baptist Church Fellowship International**. His career developed principally in **New Orleans, Louisiana**, where he became senior pastor of **Greater St. Stephen Missionary Baptist Church** in 1975, and later in metropolitan **Atlanta, Georgia**. In music, he is associated with the expansive, congregation-oriented performance of Black gospel praise and worship, often supported by church choirs and the Full Gospel Baptist Fellowship Mass Choir. His familiar recordings include **“We Offer Christ,” “Let It Rain,” “Seasons Change,” “Cry Your Last Tear,”** and **“Best Days Yet.”** [1–5]
 

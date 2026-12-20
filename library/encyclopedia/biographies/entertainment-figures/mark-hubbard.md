@@ -30,7 +30,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Mark Hubbard
+## Overview
 
 **Mark S. Hubbard** is an American gospel choir director, conductor, singer, songwriter, producer, educator, and music-industry organizer based in Chicago, Illinois. He is the founder and artistic director of **Mark Hubbard & The Voices**, an ensemble established in 1985 under the name **United Voices for Christ**. His career connects the church-choir tradition of late twentieth-century Chicago with commercial gospel recording, national concerts, television, professional musician advocacy, and contemporary training programs. The ensemble's repertory emphasizes collective singing, disciplined vocal arrangement, biblical testimony, and the sustained presence of the choir in an industry where solo vocalists and smaller ensembles have often received greater attention. [1–4]
 

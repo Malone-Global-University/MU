@@ -23,11 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Bertha Robinson
+## Overview
 
 **Bertha Lou Thomas Robinson**, professionally known as **Bertha Robinson** and **Sister Bertha Robinson** (reported June 26, 1937 – August 17, 2006), was an American gospel singer and recording artist associated with the Robinson family's religious and musical activities in St. Louis, Missouri. A native of Mobile, Alabama, she married gospel singer and minister Reverend Cleophus Robinson in 1956. Her recording career included a duet with her sister-in-law Josephine James and several independently credited singles issued by Peacock Records during the 1960s. [1–4]
 

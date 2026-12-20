@@ -23,11 +23,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Claude Jeter
+## Overview
 
 **Claude Jeter** (October 26, 1914 – January 6, 2009), frequently billed as **the Reverend Claude Jeter**, was an American gospel singer, quartet organizer, and minister whose exceptionally flexible high tenor helped define the sound of postwar Black gospel music. He founded the group that became the **Swan Silvertones** in the coalfields of southern West Virginia in 1938 and led it through successive stages of national prominence. His performances combined carefully controlled falsetto, restrained melodic ornamentation, dramatic changes of register, and a conversational ability to turn familiar sacred texts into immediate expressions of faith. Among gospel musicians, the Swan Silvertones became known for the precision of their harmonies and the emotional force of their performances. [1–4]
 

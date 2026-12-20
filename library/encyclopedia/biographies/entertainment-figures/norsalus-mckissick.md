@@ -27,7 +27,7 @@ last_edited_by: null
 last_edited_date: null
 ---
 
-# Norsalus McKissick
+## Overview
 
 **Norsalus McKissick** (1923–1997) was an American gospel tenor and recording artist whose career was closely associated with the **Roberta Martin Singers**, one of the defining ensembles of Chicago's twentieth-century gospel movement. Recruited as a child into the church-based group organized by Roberta Martin and Theodore Frye in the 1930s, he became a prominent voice in an organization that brought carefully developed ensemble harmony into conversation with the emotional directness of African American congregational singing. He was a featured soloist on the group's 1947 recording of **“Precious Memories”** and its celebrated Apollo-era **“The Old Ship of Zion,”** and he remained identifiable in the personnel of important recordings through the 1950s and into the 1960s. [1–3]
 

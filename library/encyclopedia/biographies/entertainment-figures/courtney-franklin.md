@@ -24,11 +24,11 @@ written_date: "2026-12-08"
 reviewed_by: null
 reviewed_date: null
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
 ---
 
-# Courtney C. Franklin
+## Overview
 
 **Courtney C. Franklin** (died November 25, 2026) was an American gospel singer, songwriter, recording artist, educator, and Christian pastor based in Memphis, Tennessee. Known in gospel music circles as **“The Ad Lib King,”** he developed a career characterized by forceful lead singing, ornamented melodic improvisation, collaborative ensemble work, and a sustained connection between recording and congregational ministry. His recorded repertoire included *Time*, *Heal Us*, “We Made It,” and “Send Us Peace,” while his professional associations extended to Kevin Davidson and the Voices, Ted & Sheri, and James Fortune & FIYA. The title attached to his performances emphasized his facility for extemporaneous vocal responses within gospel songs, rather than a formal musical office or award. [1–5]
 
