@@ -1,7 +1,32 @@
 ---
-title: Lisa Page Brooks
-description: Biography of the Detroit gospel singer, songwriter, and worship leader whose career with Witness and as a solo artist helped shape contemporary African American gospel music.
-type: biography
+title: "Lisa Page Brooks"
+slug: "lisa-page-brooks"
+subtitle: "Biography of the Detroit gospel singer, songwriter, and worship leader whose career with Witness and as a solo artist helped shape contemporary African American gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "ce13a9de-c3e5-40c5-9a31-85a5f287af78"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Lisa Page Brooks

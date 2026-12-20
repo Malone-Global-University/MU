@@ -1,9 +1,31 @@
 ---
 title: "Frank Williams"
-slug: frank-williams
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, guitarist, songwriter, producer, and Malaco Records executive whose work with the Jackson Southernaires and creation of the Mississippi Mass Choir helped bridge quartet gospel and the modern mass-choir tradition."
+slug: "frank-williams"
+subtitle: "American gospel singer, guitarist, songwriter, producer, and Malaco Records executive whose work with the Jackson Southernaires and creation of the Mississippi Mass Choir helped bridge quartet gospel and the modern mass-choir tradition."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3738e178-ac1c-4e73-bf41-4dfded6602a8"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Frank Williams

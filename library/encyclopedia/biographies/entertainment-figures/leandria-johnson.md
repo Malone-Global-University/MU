@@ -1,9 +1,32 @@
 ---
 title: "Le’Andria Johnson"
-slug: leandria-johnson
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter and recording artist, winner of the third season of BET's Sunday Best in 2010 and the 2012 Grammy Award for 'Jesus', whose music joins church-rooted testimony, soul singing and contemporary gospel."
+slug: "leandria-johnson"
+subtitle: "American gospel singer, songwriter and recording artist, winner of the third season of BET's Sunday Best in 2010 and the 2012 Grammy Award for 'Jesus', whose music joins church-rooted testimony, soul singing and contemporary gospel."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "c4e0ae15-d08f-4316-922f-4dd9b4effc5a"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - soul-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Le’Andria Johnson

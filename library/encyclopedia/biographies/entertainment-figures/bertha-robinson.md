@@ -1,7 +1,30 @@
 ---
 title: "Bertha Robinson"
-description: "Biography of Sister Bertha Robinson, American gospel vocalist, Peacock Records recording artist, and member of the Robinson family of gospel musicians in St. Louis."
-type: biography
+slug: "bertha-robinson"
+subtitle: "Biography of Sister Bertha Robinson, American gospel vocalist, Peacock Records recording artist, and member of the Robinson family of gospel musicians in St. Louis."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3fd3a520-c66d-4f25-b406-69a9466acfd1"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Bertha Robinson

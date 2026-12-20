@@ -1,7 +1,30 @@
 ---
-title: Norsalus McKissick
-description: American gospel tenor, founding Roberta Martin Singer, featured recording soloist, and member of the Gospelaires (1923–1997).
-type: biography
+title: "Norsalus McKissick"
+slug: "norsalus-mckissick"
+subtitle: "American gospel tenor, founding Roberta Martin Singer, featured recording soloist, and member of the Gospelaires (1923–1997)."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "a0ff78ac-c0d3-470b-af68-d8266f3e75a3"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Norsalus McKissick

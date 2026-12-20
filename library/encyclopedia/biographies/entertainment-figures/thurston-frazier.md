@@ -1,7 +1,32 @@
 ---
 title: "Thurston Frazier"
-description: "American gospel singer, composer, arranger, choir director, music publisher, and co-founder of the Voices of Hope who helped establish Los Angeles as a center of African American gospel choral music."
-type: biography
+slug: "thurston-frazier"
+subtitle: "American gospel singer, composer, arranger, choir director, music publisher, and co-founder of the Voices of Hope who helped establish Los Angeles as a center of African American gospel choral music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "2ee5fe9c-6ee5-4ae7-a18a-f38545d8df15"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Thurston Frazier

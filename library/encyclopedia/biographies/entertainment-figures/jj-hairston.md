@@ -1,9 +1,32 @@
 ---
 title: "J.J. Hairston"
-slug: jj-hairston
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel songwriter, choir director, recording artist, pastor, and founder of JamesTown Music; leader of Youthful Praise and known for You Deserve It, Incredible God, and Miracle Worker."
+slug: "jj-hairston"
+subtitle: "American gospel songwriter, choir director, recording artist, pastor, and founder of JamesTown Music; leader of Youthful Praise and known for You Deserve It, Incredible God, and Miracle Worker."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "5f9d79a0-5be2-49c3-9a53-c84a08737f37"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # J.J. Hairston

@@ -1,7 +1,30 @@
 ---
 title: "Cleophus Robinson"
-description: "Biography of Reverend Cleophus Robinson, American gospel singer, Baptist minister, recording artist, broadcaster, and pioneer of televised gospel music."
-type: biography
+slug: "cleophus-robinson"
+subtitle: "Biography of Reverend Cleophus Robinson, American gospel singer, Baptist minister, recording artist, broadcaster, and pioneer of televised gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "b0a7637f-5742-4709-a863-dd6a6baed08d"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Cleophus Robinson

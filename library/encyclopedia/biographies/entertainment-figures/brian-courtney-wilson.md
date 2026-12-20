@@ -1,9 +1,34 @@
 ---
 title: "Brian Courtney Wilson"
-slug: brian-courtney-wilson
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer and songwriter whose recordings Just Love, So Proud, Worth Fighting For, A Great Work, Still, and Transitions combine African American sacred music with soul and contemporary R&B."
+slug: "brian-courtney-wilson"
+subtitle: "American gospel singer and songwriter whose recordings Just Love, So Proud, Worth Fighting For, A Great Work, Still, and Transitions combine African American sacred music with soul and contemporary R&B."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "89921332-19b3-4c29-a919-29cd15ec30d9"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+  - rhythm-and-blues
+  - soul-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Brian Courtney Wilson

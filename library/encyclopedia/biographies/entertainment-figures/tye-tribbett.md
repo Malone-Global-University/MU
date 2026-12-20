@@ -1,9 +1,32 @@
 ---
 title: "Tye Tribbett"
-slug: tye-tribbett
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, choir director, producer, broadcaster, and pastor whose work with Greater Anointing and as a solo artist expanded contemporary gospel performance."
+slug: "tye-tribbett"
+subtitle: "American gospel singer, songwriter, choir director, producer, broadcaster, and pastor whose work with Greater Anointing and as a solo artist expanded contemporary gospel performance."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "9b720869-7364-4d82-b1eb-d85d28fadece"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Tye Tribbett

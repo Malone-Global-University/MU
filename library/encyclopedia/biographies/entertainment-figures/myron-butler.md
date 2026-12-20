@@ -1,9 +1,32 @@
 ---
 title: "Myron Butler"
-slug: myron-butler
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, producer, arranger and choir director; collaborator with Kirk Franklin and God's Property, founder of Myron Butler & Levi, and interpreter of the gospel legacies of Andraé Crouch and Thomas Whitfield."
+slug: "myron-butler"
+subtitle: "American gospel singer, songwriter, producer, arranger and choir director; collaborator with Kirk Franklin and God's Property, founder of Myron Butler & Levi, and interpreter of the gospel legacies of Andraé Crouch and Thomas Whitfield."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "dc9aab38-ec15-42f6-860e-8e1fb7195db1"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Myron Butler

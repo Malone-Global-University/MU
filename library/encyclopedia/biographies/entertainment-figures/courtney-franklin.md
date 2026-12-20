@@ -1,7 +1,31 @@
 ---
-title: Courtney C. Franklin
-description: Biography of Courtney C. Franklin, Memphis gospel vocalist, songwriter, recording artist, educator, and founder of The Power Spot Church.
-type: biography
+title: "Courtney C. Franklin"
+slug: "courtney-franklin"
+subtitle: "Biography of Courtney C. Franklin, Memphis gospel vocalist, songwriter, recording artist, educator, and founder of The Power Spot Church."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "821ede64-a08c-40b7-8672-7e336f532d13"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Courtney C. Franklin

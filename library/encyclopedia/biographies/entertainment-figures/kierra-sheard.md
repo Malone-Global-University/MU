@@ -1,9 +1,31 @@
 ---
 title: "Kierra Sheard"
-slug: kierra-sheard
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, actress, author, and entrepreneur whose recordings connect the Clark family tradition with twenty-first-century contemporary gospel music."
+slug: "kierra-sheard"
+subtitle: "American gospel singer, songwriter, actress, author, and entrepreneur whose recordings connect the Clark family tradition with twenty-first-century contemporary gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "5ec70602-6ff2-4527-9cb8-1e6aa9158ac9"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Kierra Sheard

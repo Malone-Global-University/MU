@@ -1,9 +1,31 @@
 ---
 title: "Memphis Slim"
-slug: memphis-slim
-category: biographies
-subcategory: entertainment-figures
-description: "John Len 'Memphis Slim' Chatman (1915–1988), Memphis-born blues pianist, singer and songwriter whose Chicago recordings, powerful boogie-woogie style and decades in Paris helped internationalize modern piano blues."
+slug: "memphis-slim"
+subtitle: "John Len 'Memphis Slim' Chatman (1915–1988), Memphis-born blues pianist, singer and songwriter whose Chicago recordings, powerful boogie-woogie style and decades in Paris helped internationalize modern piano blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "ce57943a-063f-4390-a1ce-12febbdbf30f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Memphis Slim

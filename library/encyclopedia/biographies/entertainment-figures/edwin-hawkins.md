@@ -1,7 +1,31 @@
 ---
-title: Edwin Hawkins
-description: American gospel pianist, composer, arranger, choir director and educator whose 1968 recording of Oh Happy Day became an international crossover hit and helped establish contemporary gospel music.
-type: biography
+title: "Edwin Hawkins"
+slug: "edwin-hawkins"
+subtitle: "American gospel pianist, composer, arranger, choir director and educator whose 1968 recording of Oh Happy Day became an international crossover hit and helped establish contemporary gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "58c6c9ad-0181-4aa8-b8ee-1e7c2b69f4f5"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Edwin Hawkins

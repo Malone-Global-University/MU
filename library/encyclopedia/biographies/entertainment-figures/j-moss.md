@@ -1,9 +1,31 @@
 ---
 title: "J Moss"
-slug: j-moss
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel vocalist, songwriter, composer, producer, arranger, and pastor whose recordings and PAJAM production work helped define urban contemporary gospel from the 1990s onward."
+slug: "j-moss"
+subtitle: "American gospel vocalist, songwriter, composer, producer, arranger, and pastor whose recordings and PAJAM production work helped define urban contemporary gospel from the 1990s onward."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "4af5c457-c6c3-4fc9-b4c5-fc9fc08a9228"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # J Moss

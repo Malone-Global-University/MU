@@ -1,9 +1,31 @@
 ---
 title: "W. C. Handy"
-slug: wc-handy
-category: biographies
-subcategory: entertainment-figures
-description: "American composer, cornetist, bandleader, music publisher, and writer whose Memphis Blues and St. Louis Blues helped transform African American blues traditions into nationally circulated published and recorded music."
+slug: "wc-handy"
+subtitle: "American composer, cornetist, bandleader, music publisher, and writer whose Memphis Blues and St. Louis Blues helped transform African American blues traditions into nationally circulated published and recorded music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "b4442f48-7992-43e5-8f02-95006067d43f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # W. C. Handy

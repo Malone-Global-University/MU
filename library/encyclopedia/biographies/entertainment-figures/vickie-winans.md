@@ -1,7 +1,32 @@
 ---
-title: Vickie Winans
-description: American gospel singer, songwriter, producer, stage performer, and comedian known for We Shall Behold Him, Live in Detroit, and Shake Yourself Loose.
-type: biography
+title: "Vickie Winans"
+slug: "vickie-winans"
+subtitle: "American gospel singer, songwriter, producer, stage performer, and comedian known for We Shall Behold Him, Live in Detroit, and Shake Yourself Loose."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "6e2a0c4c-b540-4eae-aee4-8d5fba85ddd2"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+  - comedy
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Vickie Winans

@@ -1,3 +1,34 @@
+---
+title: "André Previn"
+slug: "andre-previn"
+subtitle: "German-born American pianist, composer, arranger, and conductor whose career bridged Hollywood film music, jazz, and international classical performance."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "ebae216d-77e1-496d-8638-4039e1abb374"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+  - film
+  - classical-music
+  - conducting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # André Previn
 
 **André Previn** (April 6, 1929 or 1930 – February 28, 2019) was a German-born American pianist, composer, arranger, orchestrator and conductor whose career encompassed the Hollywood studio system, modern jazz, international symphony orchestras, chamber music, musical theater and opera. A Jewish refugee from Nazi Germany, Previn became a professional musician in California while still in his teens. He received his first Academy Award nomination for the musical biography *Three Little Words* (1950) and ultimately won four Academy Awards for film scoring. His subsequent appointments with major orchestras, particularly the London Symphony Orchestra, established a second public identity as a classical conductor. Throughout these transitions he continued to play the piano, record jazz and compose original music.

@@ -1,7 +1,30 @@
 ---
-title: Claude Jeter
-description: American gospel tenor, founder and longtime leader of the Swan Silvertones, minister, and influential pioneer of modern gospel quartet singing.
-type: biography
+title: "Claude Jeter"
+slug: "claude-jeter"
+subtitle: "American gospel tenor, founder and longtime leader of the Swan Silvertones, minister, and influential pioneer of modern gospel quartet singing."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "5afb1c00-2f99-436d-833f-b56c14300e99"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Claude Jeter

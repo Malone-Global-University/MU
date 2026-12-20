@@ -1,7 +1,30 @@
 ---
 title: "Josephine James"
-description: "Biography of Sister Josephine James, American gospel vocalist, recording artist, church musician, and duet partner of Reverend Cleophus Robinson."
-type: biography
+slug: "josephine-james"
+subtitle: "Biography of Sister Josephine James, American gospel vocalist, recording artist, church musician, and duet partner of Reverend Cleophus Robinson."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "8303ef99-e313-488e-9c03-91b1319d9ae9"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Josephine James

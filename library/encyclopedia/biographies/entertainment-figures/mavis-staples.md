@@ -1,7 +1,32 @@
 ---
-title: Mavis Staples
-description: American gospel and soul singer, civil rights-era performer, and longtime lead vocalist of the Staple Singers.
-type: biography
+title: "Mavis Staples"
+slug: "mavis-staples"
+subtitle: "American gospel and soul singer, civil rights-era performer, and longtime lead vocalist of the Staple Singers."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "c2a3822a-dc62-4634-8fb5-6124353493b1"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - soul-music
+  - civil-rights
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Mavis Staples

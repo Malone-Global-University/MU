@@ -1,9 +1,31 @@
 ---
 title: "Blind Willie Johnson"
-slug: blind-willie-johnson
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel-blues singer, slide guitarist, and itinerant evangelist whose thirty Columbia recordings of 1927–1930, especially Dark Was the Night, Cold Was the Ground, transformed Black sacred music and influenced gospel, blues, folk, and rock."
+slug: "blind-willie-johnson"
+subtitle: "American gospel-blues singer, slide guitarist, and itinerant evangelist whose thirty Columbia recordings of 1927–1930, especially Dark Was the Night, Cold Was the Ground, transformed Black sacred music and influenced gospel, blues, folk, and rock."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "2dbe58da-98e9-4997-93fa-4584229063e7"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Blind Willie Johnson

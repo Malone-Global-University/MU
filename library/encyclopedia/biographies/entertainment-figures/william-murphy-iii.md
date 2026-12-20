@@ -1,9 +1,31 @@
 ---
 title: "William Murphy III"
-slug: william-murphy-iii
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, worship leader, recording artist, bishop, and co-founder of the dReam Center Church of Atlanta; known for Praise Is What I Do, God Chaser, Demonstrate, and Worship & Justice."
+slug: "william-murphy-iii"
+subtitle: "American gospel singer, songwriter, worship leader, recording artist, bishop, and co-founder of the dReam Center Church of Atlanta; known for Praise Is What I Do, God Chaser, Demonstrate, and Worship & Justice."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "9fd6a372-50b5-4eea-a01a-c6ce04125e51"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # William Murphy III

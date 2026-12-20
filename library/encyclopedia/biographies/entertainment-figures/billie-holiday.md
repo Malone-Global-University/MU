@@ -1,3 +1,31 @@
+---
+title: "Billie Holiday"
+slug: "billie-holiday"
+subtitle: "American jazz singer and recording artist whose rhythmic freedom, melodic reinterpretation, and expressive phrasing transformed vocal music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "f7b994a2-565a-49f7-aa64-62a5cc638c4b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Billie Holiday
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

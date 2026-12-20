@@ -1,9 +1,30 @@
 ---
 title: "Blind Lemon Jefferson"
-slug: blind-lemon-jefferson
-category: biographies
-subcategory: entertainment-figures
-description: "Pioneering Texas blues singer and guitarist whose nationally successful Paramount recordings, expressive high-register singing, and intricate solo guitar arrangements helped define the recorded country-blues tradition of the 1920s."
+slug: "blind-lemon-jefferson"
+subtitle: "Pioneering Texas blues singer and guitarist whose nationally successful Paramount recordings, expressive high-register singing, and intricate solo guitar arrangements helped define the recorded country-blues tradition of the 1920s."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "c3b53f87-45e1-4db4-995f-c4fb1d36087d"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Blind Lemon Jefferson

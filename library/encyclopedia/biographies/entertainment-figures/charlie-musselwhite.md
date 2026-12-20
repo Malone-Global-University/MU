@@ -1,9 +1,30 @@
 ---
 title: "Charlie Musselwhite"
-slug: charlie-musselwhite
-category: biographies
-subcategory: entertainment-figures
-description: "Charles Douglas 'Charlie' Musselwhite (born 1944), Mississippi-born American blues harmonica player, guitarist, singer and bandleader whose career links Memphis, Chicago and West Coast blues traditions."
+slug: "charlie-musselwhite"
+subtitle: "Charles Douglas 'Charlie' Musselwhite (born 1944), Mississippi-born American blues harmonica player, guitarist, singer and bandleader whose career links Memphis, Chicago and West Coast blues traditions."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3307676d-c105-40a2-9210-4676f3f04f8b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Charlie Musselwhite

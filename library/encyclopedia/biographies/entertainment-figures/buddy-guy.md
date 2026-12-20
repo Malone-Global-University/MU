@@ -1,9 +1,30 @@
 ---
 title: "Buddy Guy"
-slug: buddy-guy
-category: biographies
-subcategory: entertainment-figures
-description: "George 'Buddy' Guy (born 1936), Louisiana-born Chicago blues guitarist, singer, bandleader, recording artist, and club proprietor whose electric guitar performance transformed blues and influenced generations of musicians."
+slug: "buddy-guy"
+subtitle: "George 'Buddy' Guy (born 1936), Louisiana-born Chicago blues guitarist, singer, bandleader, recording artist, and club proprietor whose electric guitar performance transformed blues and influenced generations of musicians."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "044b4bbe-069e-4e18-97de-e45a6fd13454"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Buddy Guy

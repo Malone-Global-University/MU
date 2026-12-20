@@ -1,3 +1,33 @@
+---
+title: "Fred Astaire"
+slug: "fred-astaire"
+subtitle: "American dancer, actor, singer, and choreographic performer whose work helped define dance in Broadway and classical Hollywood musicals."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "279571d6-6533-40fd-bd0b-4a970221eeb9"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - musical-theater
+  - film
+  - dance
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Fred Astaire
 
 

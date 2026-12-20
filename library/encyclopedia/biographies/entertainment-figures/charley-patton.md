@@ -1,9 +1,31 @@
 ---
 title: "Charley Patton"
-slug: charley-patton
-category: biographies
-subcategory: entertainment-figures
-description: "American Delta blues singer, guitarist, songwriter, and touring entertainer whose 1929–1934 records, especially Pony Blues and High Water Everywhere, helped define Mississippi blues and influence successive generations of musicians."
+slug: "charley-patton"
+subtitle: "American Delta blues singer, guitarist, songwriter, and touring entertainer whose 1929–1934 records, especially Pony Blues and High Water Everywhere, helped define Mississippi blues and influence successive generations of musicians."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "90072620-689d-4eee-9174-88177f1c912e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Charley Patton

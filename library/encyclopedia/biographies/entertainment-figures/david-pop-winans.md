@@ -1,7 +1,30 @@
 ---
-title: David “Pop” Winans Sr.
-description: American gospel singer, church minister, music manager, recording artist, and patriarch of the Winans gospel music family.
-type: biography
+title: "David “Pop” Winans Sr."
+slug: "david-pop-winans"
+subtitle: "American gospel singer, church minister, music manager, recording artist, and patriarch of the Winans gospel music family."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "9968acd7-de72-4a02-9047-5d1b9b168d28"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # David “Pop” Winans Sr.

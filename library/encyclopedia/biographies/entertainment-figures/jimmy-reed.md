@@ -1,9 +1,32 @@
 ---
 title: "Jimmy Reed"
-slug: jimmy-reed
-category: biographies
-subcategory: entertainment-figures
-description: "Mathis James 'Jimmy' Reed (1925–1976), Mississippi-born blues singer, guitarist, harmonica player, and songwriter whose Vee-Jay recordings brought an influential electric blues shuffle to national rhythm-and-blues and pop audiences."
+slug: "jimmy-reed"
+subtitle: "Mathis James 'Jimmy' Reed (1925–1976), Mississippi-born blues singer, guitarist, harmonica player, and songwriter whose Vee-Jay recordings brought an influential electric blues shuffle to national rhythm-and-blues and pop audiences."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "6f02364c-affb-4bf7-a12f-7c78c69ea448"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - rhythm-and-blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Jimmy Reed

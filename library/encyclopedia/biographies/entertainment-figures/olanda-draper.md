@@ -1,12 +1,31 @@
 ---
 title: "O'Landa Draper"
 slug: "olanda-draper"
-category: "Biographies"
-subcategory: "Entertainment Figures"
-subject_area: "Gospel Music"
-biography_type: "Gospel choir director, composer, arranger, singer, producer, and educator"
-status: "encyclopedia draft — source reviewed"
-last_reviewed: "2026-11-30"
+subtitle: "American gospel choir director, composer, and arranger whose Memphis-based Associates became renowned for disciplined, energetic choral performances."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "c9de590e-b118-4fee-aef3-90ac884f996f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: "Unrecorded"
+reviewed_date: "2026-11-30"
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # O'Landa Draper

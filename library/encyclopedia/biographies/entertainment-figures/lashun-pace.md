@@ -1,9 +1,31 @@
 ---
 title: "LaShun Pace"
-slug: lashun-pace
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel vocalist, songwriter, evangelist, recording artist, and member of the Anointed Pace Sisters whose extraordinary vocal range and recordings including I Know I've Been Changed and Act Like You Know made her a defining interpreter of contemporary Black gospel."
+slug: "lashun-pace"
+subtitle: "American gospel vocalist, songwriter, evangelist, recording artist, and member of the Anointed Pace Sisters whose extraordinary vocal range and recordings including I Know I've Been Changed and Act Like You Know made her a defining interpreter of contemporary Black gospel."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "b4c4908e-6889-405b-8669-790de5aba013"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # LaShun Pace

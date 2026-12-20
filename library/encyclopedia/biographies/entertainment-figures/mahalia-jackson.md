@@ -1,7 +1,31 @@
 ---
-title: Mahalia Jackson
-description: American gospel singer, recording artist, entrepreneur and civil rights activist.
-type: biography
+title: "Mahalia Jackson"
+slug: "mahalia-jackson"
+subtitle: "American gospel singer, recording artist, entrepreneur and civil rights activist."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0f08e1c0-af35-4e43-ae75-2f7727bd9fcd"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - civil-rights
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Mahalia Jackson

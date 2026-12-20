@@ -1,12 +1,33 @@
 ---
 title: "Ricky Dillard"
 slug: "ricky-dillard"
-category: "Biographies"
-subcategory: "Entertainment Figures"
-subject_area: "Gospel Music"
-biography_type: "Gospel choir director, conductor, singer, recording artist, and producer"
-status: "encyclopedia draft — source reviewed"
-last_reviewed: "2026-11-30"
+subtitle: "American gospel choir director, singer, and producer whose New Generation ensemble integrates traditional Black church choral music with contemporary styles."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "2c9bab6f-bb35-4711-83e3-3cc3341941a7"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+  - conducting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: "Unrecorded"
+reviewed_date: "2026-11-30"
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Ricky Dillard

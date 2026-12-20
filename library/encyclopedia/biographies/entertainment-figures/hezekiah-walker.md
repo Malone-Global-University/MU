@@ -1,9 +1,32 @@
 ---
 title: "Hezekiah Walker"
-slug: hezekiah-walker
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, choir director, composer, recording producer, bishop, and founder of the Love Fellowship Crusade Choir and Love Fellowship Tabernacle."
+slug: "hezekiah-walker"
+subtitle: "American gospel singer, choir director, composer, recording producer, bishop, and founder of the Love Fellowship Crusade Choir and Love Fellowship Tabernacle."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3d1c0930-f224-4ab8-aeea-7ba952682f80"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - music-production
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Hezekiah Walker

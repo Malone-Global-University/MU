@@ -1,12 +1,34 @@
 ---
 title: "Pastor Mike Jr."
 slug: "pastor-mike-jr"
-category: "Biographies"
-subcategory: "Entertainment Figures"
-subject_area: "Gospel Music"
-biography_type: "Contemporary gospel singer, songwriter, recording artist, and Baptist pastor"
-status: "encyclopedia draft — source reviewed"
-last_reviewed: "2026-11-30"
+subtitle: "American gospel singer, songwriter, and pastor whose recordings combine congregational worship with gospel, rhythm and blues, and hip-hop influences."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "b77293bb-1ce0-4199-ac3d-c2c420f0374f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - blues
+  - rhythm-and-blues
+  - hip-hop
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: "Unrecorded"
+reviewed_date: "2026-11-30"
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Pastor Mike Jr.

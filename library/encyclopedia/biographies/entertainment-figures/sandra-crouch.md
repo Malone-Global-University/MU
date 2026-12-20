@@ -1,7 +1,32 @@
 ---
-title: Sandra Crouch
-description: American gospel singer, songwriter, drummer, percussionist, choir director, recording artist and pastor (1942–2024).
-type: biography
+title: "Sandra Crouch"
+slug: "sandra-crouch"
+subtitle: "American gospel singer, songwriter, drummer, percussionist, choir director, recording artist and pastor (1942–2024)."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "b55621aa-add1-40b7-b4b7-0d369a38818d"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Sandra Crouch

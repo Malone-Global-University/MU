@@ -1,9 +1,31 @@
 ---
 title: "Jekalyn Carr"
-slug: jekalyn-carr
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, recording artist, author, actress, and entrepreneur whose recordings Greater Is Coming, You're Bigger, You Will Win, and Jekalyn X the Legends helped connect contemporary gospel with the genre's older traditions."
+slug: "jekalyn-carr"
+subtitle: "American gospel singer, songwriter, recording artist, author, actress, and entrepreneur whose recordings Greater Is Coming, You're Bigger, You Will Win, and Jekalyn X the Legends helped connect contemporary gospel with the genre's older traditions."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "f08b5949-1188-409b-b978-f55c93b870a9"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Jekalyn Carr

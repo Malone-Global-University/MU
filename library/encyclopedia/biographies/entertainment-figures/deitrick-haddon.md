@@ -1,9 +1,34 @@
 ---
 title: "Deitrick Haddon"
-slug: deitrick-haddon
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, choir director, producer, pastor, film actor, and television personality associated with progressive urban gospel and the Voices of Unity."
+slug: "deitrick-haddon"
+subtitle: "American gospel singer, songwriter, choir director, producer, pastor, film actor, and television personality associated with progressive urban gospel and the Voices of Unity."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "d2ab1ebb-037a-4a91-af57-02e3f6c8671b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - film
+  - television
+  - songwriting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Deitrick Haddon

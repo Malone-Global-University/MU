@@ -1,9 +1,32 @@
 ---
 title: "Muddy Waters"
-slug: muddy-waters
-category: biographies
-subcategory: entertainment-figures
-description: "McKinley Morganfield (commonly dated 1913–1983), the Mississippi-born singer, guitarist, songwriter, and bandleader whose recordings and ensembles helped define Chicago electric blues and profoundly influenced rock and roll."
+slug: "muddy-waters"
+subtitle: "McKinley Morganfield (commonly dated 1913–1983), the Mississippi-born singer, guitarist, songwriter, and bandleader whose recordings and ensembles helped define Chicago electric blues and profoundly influenced rock and roll."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "fbd398b1-32fb-4089-ab39-0f9fb6e251a5"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - rock-and-roll
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Muddy Waters

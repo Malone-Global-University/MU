@@ -1,9 +1,30 @@
 ---
 title: "Joe Ligon"
-slug: joe-ligon
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel vocalist and performing leader whose preaching-inflected singing, work with the Mighty Clouds of Joy, and advocacy of stylistic crossover helped shape modern Black gospel music."
+slug: "joe-ligon"
+subtitle: "American gospel vocalist and performing leader whose preaching-inflected singing, work with the Mighty Clouds of Joy, and advocacy of stylistic crossover helped shape modern Black gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "9dfe5774-4cb4-41ec-8db2-e82c8f906bc3"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Joe Ligon

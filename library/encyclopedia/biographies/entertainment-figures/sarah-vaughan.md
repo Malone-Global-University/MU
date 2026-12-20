@@ -1,3 +1,31 @@
+---
+title: "Sarah Vaughan"
+slug: "sarah-vaughan"
+subtitle: "American jazz singer whose remarkable vocal range, harmonic fluency, and improvisation helped establish modern jazz vocal performance."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "367faee5-112f-4a73-8a90-14aaf214036d"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Sarah Vaughan
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

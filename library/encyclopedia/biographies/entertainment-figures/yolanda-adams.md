@@ -1,9 +1,32 @@
 ---
 title: "Yolanda Adams"
-slug: yolanda-adams
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, broadcaster, actress, and author whose work helped carry contemporary gospel into mainstream R&B and popular culture."
+slug: "yolanda-adams"
+subtitle: "American gospel singer, songwriter, broadcaster, actress, and author whose work helped carry contemporary gospel into mainstream R&B and popular culture."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "7ad37bd9-d3f5-4886-8231-3c65ad646d69"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - rhythm-and-blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Yolanda Adams

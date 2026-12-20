@@ -1,9 +1,30 @@
 ---
 title: "Howlin' Wolf"
-slug: howlin-wolf
-category: biographies
-subcategory: entertainment-figures
-description: "Chester Arthur Burnett (1910–1976), the Mississippi-born blues singer, harmonica player, guitarist, and bandleader whose extraordinary voice and Chess recordings helped establish postwar Chicago electric blues."
+slug: "howlin-wolf"
+subtitle: "Chester Arthur Burnett (1910–1976), the Mississippi-born blues singer, harmonica player, guitarist, and bandleader whose extraordinary voice and Chess recordings helped establish postwar Chicago electric blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "86e561d6-4421-4a36-94c1-7ee06a644efc"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 

@@ -1,7 +1,31 @@
 ---
-title: Charles Albert Tindley
-description: Biography of Charles Albert Tindley, the African American Methodist minister, hymn writer, church leader, and foundational figure in the development of American gospel music.
-type: biography
+title: "Charles Albert Tindley"
+slug: "charles-albert-tindley"
+subtitle: "Biography of Charles Albert Tindley, the African American Methodist minister, hymn writer, church leader, and foundational figure in the development of American gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "02bbbb03-4cb0-4f03-8165-8cb6dfe0735b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Charles Albert Tindley

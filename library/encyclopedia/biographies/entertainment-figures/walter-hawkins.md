@@ -1,7 +1,31 @@
 ---
-title: Walter Hawkins
-description: American gospel singer, composer, pianist, choir director, recording artist, and pastor whose Love Center Choir helped establish contemporary gospel music.
-type: biography
+title: "Walter Hawkins"
+slug: "walter-hawkins"
+subtitle: "American gospel singer, composer, pianist, choir director, recording artist, and pastor whose Love Center Choir helped establish contemporary gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "d23baf72-14b6-42cf-afd9-2598e388a82a"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Walter Hawkins

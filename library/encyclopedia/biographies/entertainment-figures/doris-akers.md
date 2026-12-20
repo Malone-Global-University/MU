@@ -1,7 +1,32 @@
 ---
 title: "Doris Akers"
-description: "American gospel singer, composer, pianist, arranger, publisher, and choir director whose compositions and interracial Sky Pilot Choir helped connect African American gospel music with a broad Christian musical audience."
-type: biography
+slug: "doris-akers"
+subtitle: "American gospel singer, composer, pianist, arranger, publisher, and choir director whose compositions and interracial Sky Pilot Choir helped connect African American gospel music with a broad Christian musical audience."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "9e1b870f-79cb-4629-908f-1d4097ed5ac4"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Doris Akers

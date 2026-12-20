@@ -1,7 +1,31 @@
 ---
 title: "Lucie Campbell"
-description: "Biography of Lucie Eddie Campbell, African American gospel composer, educator, Baptist music director, pianist, and advocate for educational and racial equality."
-type: biography
+slug: "lucie-campbell"
+subtitle: "Biography of Lucie Eddie Campbell, African American gospel composer, educator, Baptist music director, pianist, and advocate for educational and racial equality."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "07707006-5754-422d-ad0d-49e0a8016d7e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Lucie Campbell

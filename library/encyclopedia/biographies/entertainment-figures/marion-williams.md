@@ -1,7 +1,31 @@
 ---
-title: Marion Williams
-description: American gospel singer, pianist, group leader and influential interpreter of African American sacred music.
-type: biography
+title: "Marion Williams"
+slug: "marion-williams"
+subtitle: "American gospel singer, pianist, group leader and influential interpreter of African American sacred music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "bc20dee1-f0e4-41ab-ac89-39146ab18a96"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Marion Williams

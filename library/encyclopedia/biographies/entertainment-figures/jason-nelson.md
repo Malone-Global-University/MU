@@ -1,12 +1,32 @@
 ---
 title: "Jason Nelson"
 slug: "jason-nelson"
-category: "Biographies"
-subcategory: "Entertainment Figures"
-subject_area: "Gospel Music"
-biography_type: "Gospel vocalist, songwriter, worship leader, recording artist, and bishop"
-status: "encyclopedia draft — source reviewed"
-last_reviewed: "2026-11-30"
+subtitle: "American gospel vocalist, songwriter, worship leader, and bishop whose recordings unite Black church traditions with contemporary praise-and-worship music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "7ef8d6ed-6446-4bb3-8634-77d72eb3c929"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: "Unrecorded"
+reviewed_date: "2026-11-30"
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Jason Nelson

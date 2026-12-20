@@ -1,9 +1,32 @@
 ---
 title: "Kim Burrell"
-slug: kim-burrell
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, pianist, vocal interpreter, and pastor whose jazz-inflected improvisation and recordings helped redefine contemporary Black gospel vocal style."
+slug: "kim-burrell"
+subtitle: "American gospel singer, songwriter, pianist, vocal interpreter, and pastor whose jazz-inflected improvisation and recordings helped redefine contemporary Black gospel vocal style."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "1be6e817-275e-47b5-9fea-fbb93a975686"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - jazz
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Kim Burrell

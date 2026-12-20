@@ -1,9 +1,31 @@
 ---
 title: "Bishop Paul S. Morton"
-slug: paul-s-morton
-category: biographies
-subcategory: entertainment-figures
-description: "Canadian-born American gospel singer, preacher, church founder, author, and recording leader whose work connected Black Baptist and Pentecostal worship, mass choirs, and contemporary gospel music."
+slug: "paul-s-morton"
+subtitle: "Canadian-born American gospel singer, preacher, church founder, author, and recording leader whose work connected Black Baptist and Pentecostal worship, mass choirs, and contemporary gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "713e9ac4-7611-4f00-a0d6-5cf6a2f1b6ff"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Bishop Paul S. Morton

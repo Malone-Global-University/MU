@@ -1,7 +1,30 @@
 ---
-title: Robert Anderson
-description: American gospel baritone, composer, music publisher, founding leader of the Gospel Caravan, and major figure in Chicago's golden age of gospel music.
-type: biography
+title: "Robert Anderson"
+slug: "robert-anderson"
+subtitle: "American gospel baritone, composer, music publisher, founding leader of the Gospel Caravan, and major figure in Chicago's golden age of gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "d26e7e25-19c6-4eda-87d2-5beaeecee916"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Robert Anderson

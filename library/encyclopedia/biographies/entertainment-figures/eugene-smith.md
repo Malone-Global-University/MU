@@ -1,7 +1,31 @@
 ---
-title: Eugene Smith
-description: American gospel baritone, songwriter, narrator, and manager of the Roberta Martin Singers (1921–2009).
-type: biography
+title: "Eugene Smith"
+slug: "eugene-smith"
+subtitle: "American gospel baritone, songwriter, narrator, and manager of the Roberta Martin Singers (1921–2009)."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "6474ba1e-a8ab-4844-b247-a2baef63d350"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Eugene Smith

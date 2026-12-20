@@ -1,9 +1,31 @@
 ---
 title: "Chandler Moore"
-slug: chandler-moore
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel and contemporary worship singer, songwriter, musician and former Maverick City Music member, known for Man of Your Word, Jireh, Kingdom, Lead Me On and Chandler Moore: Live in Los Angeles."
+slug: "chandler-moore"
+subtitle: "American gospel and contemporary worship singer, songwriter, musician and former Maverick City Music member, known for Man of Your Word, Jireh, Kingdom, Lead Me On and Chandler Moore: Live in Los Angeles."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "ec45f535-e7a8-4cb7-b1b7-976b1b969ad3"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Chandler Moore

@@ -1,3 +1,33 @@
+---
+title: "Dorothy Dandridge (1922–1965)"
+slug: "dorothy-dandridge"
+subtitle: "American actress, singer, and dancer whose career crossed nightclub entertainment and Hollywood cinema, breaking barriers in film."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "e3a20661-4bcc-4165-bffe-006041580205"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - film
+  - dance
+  - nightclubs
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Dorothy Dandridge (1922–1965)
 
 **Malone Global University | MGU Encyclopedia | Biographies | Entertainment Figures**

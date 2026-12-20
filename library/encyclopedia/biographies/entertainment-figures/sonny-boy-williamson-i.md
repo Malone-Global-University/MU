@@ -1,9 +1,31 @@
 ---
 title: "Sonny Boy Williamson I"
-slug: sonny-boy-williamson-i
-category: biographies
-subcategory: entertainment-figures
-description: "John Lee Curtis 'Sonny Boy' Williamson (1914–1948), Tennessee-born blues harmonica player, singer, and songwriter whose Bluebird recordings established a model for harmonica-led urban blues."
+slug: "sonny-boy-williamson-i"
+subtitle: "John Lee Curtis 'Sonny Boy' Williamson (1914–1948), Tennessee-born blues harmonica player, singer, and songwriter whose Bluebird recordings established a model for harmonica-led urban blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "1f2278a8-d04f-4c2a-9b41-a98039175c3f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 

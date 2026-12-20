@@ -1,9 +1,31 @@
 ---
 title: "Jacky Clark-Chisholm"
-slug: jacky-clark-chisholm
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, evangelist, health educator, and eldest member of the Clark Sisters."
+slug: "jacky-clark-chisholm"
+subtitle: "American gospel singer, songwriter, evangelist, health educator, and eldest member of the Clark Sisters."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3ff2451c-9119-4ae2-a116-82224998e4dc"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Jacky Clark-Chisholm

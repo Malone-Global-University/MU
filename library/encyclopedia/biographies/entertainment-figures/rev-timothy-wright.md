@@ -1,9 +1,33 @@
 ---
 title: "Rev. Timothy Wright"
-slug: rev-timothy-wright
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, pianist, choir director, and Brooklyn pastor whose church-rooted compositions and large-choir recordings made him an influential figure in late-twentieth-century African American gospel music."
+slug: "rev-timothy-wright"
+subtitle: "American gospel singer, songwriter, pianist, choir director, and Brooklyn pastor whose church-rooted compositions and large-choir recordings made him an influential figure in late-twentieth-century African American gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "ba2e961b-6ebc-4e71-b507-ac975085d27f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+  - songwriting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Rev. Timothy Wright

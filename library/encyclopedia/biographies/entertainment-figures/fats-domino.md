@@ -1,3 +1,34 @@
+---
+title: "Fats Domino"
+slug: "fats-domino"
+subtitle: "American pianist, singer, and songwriter whose New Orleans blues and dance rhythms helped establish rock and roll."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0e5bab4b-239a-4432-90f7-3c740dba3ff4"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - rock-and-roll
+  - dance
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Fats Domino
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

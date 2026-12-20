@@ -1,7 +1,31 @@
 ---
-title: Mattie Moss Clark
-description: American gospel composer, arranger, pianist, choir director, music educator, and Church of God in Christ music leader who shaped the mass-choir movement and trained the Clark Sisters.
-type: biography
+title: "Mattie Moss Clark"
+slug: "mattie-moss-clark"
+subtitle: "American gospel composer, arranger, pianist, choir director, music educator, and Church of God in Christ music leader who shaped the mass-choir movement and trained the Clark Sisters."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "41a4cd31-3093-4983-ba5b-7ab9d56dd4ba"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Mattie Moss Clark

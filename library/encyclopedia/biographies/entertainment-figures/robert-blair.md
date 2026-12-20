@@ -1,9 +1,31 @@
 ---
 title: "Robert Blair"
-slug: robert-blair
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel tenor, songwriter and musical leader whose dramatic high-register singing with the Violinaires and Fantastic Violinaires helped sustain the hard-singing Black gospel quartet tradition from the 1960s through 2001."
+slug: "robert-blair"
+subtitle: "American gospel tenor, songwriter and musical leader whose dramatic high-register singing with the Violinaires and Fantastic Violinaires helped sustain the hard-singing Black gospel quartet tradition from the 1960s through 2001."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "81b5566c-664f-441d-b7ba-fba784e10d9d"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Robert Blair

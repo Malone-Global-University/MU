@@ -1,3 +1,31 @@
+---
+title: "Louis Armstrong (1901–1971)"
+slug: "louis-armstrong"
+subtitle: "American jazz trumpeter, cornetist, vocalist, and bandleader whose improvisational style helped establish the soloist as central to jazz."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "93826606-9171-4831-a0a5-02e80b443e2e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Louis Armstrong (1901–1971)
 
 Louis Daniel Armstrong was an American trumpeter, cornetist, singer, composer, bandleader, actor and recording artist who helped establish the improvising soloist as a central figure in jazz. Known professionally as Satchmo and Pops, he developed an approach to musical phrasing that influenced instrumentalists and singers across the twentieth century. His career extended from the brass bands and dance halls of New Orleans to Chicago recording studios, Broadway, Hollywood, international concert tours and the popular music charts of the 1960s.

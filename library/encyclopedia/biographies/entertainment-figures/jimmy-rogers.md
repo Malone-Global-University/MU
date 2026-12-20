@@ -1,9 +1,30 @@
 ---
 title: "Jimmy Rogers"
-slug: jimmy-rogers
-category: biographies
-subcategory: entertainment-figures
-description: "James A. 'Jimmy' Rogers (1924–1997), Mississippi-born singer, guitarist and harmonica player whose rhythm and lead guitar helped define Muddy Waters's early Chicago blues sound and whose Chess recordings became enduring standards."
+slug: "jimmy-rogers"
+subtitle: "James A. 'Jimmy' Rogers (1924–1997), Mississippi-born singer, guitarist and harmonica player whose rhythm and lead guitar helped define Muddy Waters's early Chicago blues sound and whose Chess recordings became enduring standards."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "b345f76d-afea-4760-a8cf-4f298c9c1d59"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Jimmy Rogers

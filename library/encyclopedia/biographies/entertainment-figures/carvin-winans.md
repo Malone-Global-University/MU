@@ -1,7 +1,32 @@
 ---
-title: Carvin Winans
-description: American gospel singer, songwriter, and producer; founding member of the Winans quartet, co-writer of "Tomorrow," and solo recording artist whose work bridges gospel and contemporary R&B.
-type: biography
+title: "Carvin Winans"
+slug: "carvin-winans"
+subtitle: "American gospel singer, songwriter, and producer; founding member of the Winans quartet, co-writer of \"Tomorrow,\" and solo recording artist whose work bridges gospel and contemporary R&B."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "e51d6c71-5fc2-4376-9500-3caa08ad468e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - rhythm-and-blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Carvin Winans

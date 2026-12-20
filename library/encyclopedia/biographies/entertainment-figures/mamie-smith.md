@@ -1,9 +1,34 @@
 ---
 title: "Mamie Smith"
-slug: mamie-smith
-category: biographies
-subcategory: entertainment-figures
-description: "American vaudeville singer, dancer, recording pioneer, and film performer whose 1920 Okeh recording of Crazy Blues helped establish a national market for commercially recorded African American blues."
+slug: "mamie-smith"
+subtitle: "American vaudeville singer, dancer, recording pioneer, and film performer whose 1920 Okeh recording of Crazy Blues helped establish a national market for commercially recorded African American blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0c8700f1-ad9d-4d56-bd8c-724334c62343"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - blues
+  - vaudeville
+  - film
+  - dance
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Mamie Smith

@@ -7,8 +7,11 @@ directory: "encyclopedia"
 subdirectory: "biographies"
 category: "entertainment-figures"
 extension: ".html"
-ledger_id: ENT_0002
-uuid: 15498dff-da20-4bf9-b17e-a5e74af1bc7a
+ledger_id: "ENT_0002"
+uuid: "15498dff-da20-4bf9-b17e-a5e74af1bc7a"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
 
 tags:
   - african-american-history
@@ -22,9 +25,8 @@ tags:
   - paris
   - london
 
-written_by: "ChatGPT GPT-6.0"
+written_by: "ChatGPT Sol-6.0"
 written_date: "2026-11-28"
-
 
 reviewed_by: null
 reviewed_date: null

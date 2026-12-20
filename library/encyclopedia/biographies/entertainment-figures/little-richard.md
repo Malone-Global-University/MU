@@ -1,3 +1,33 @@
+---
+title: "Little Richard"
+slug: "little-richard"
+subtitle: "American singer, pianist, and songwriter whose gospel-derived vocal style and theatrical performances helped establish rock and roll."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "5d8eb2c5-8923-440c-bc19-8edf4887dc42"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - rock-and-roll
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Little Richard
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

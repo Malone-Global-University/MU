@@ -1,3 +1,33 @@
+---
+title: "Sam Cooke"
+slug: "sam-cooke"
+subtitle: "American singer, songwriter, and music entrepreneur whose transition from gospel to popular music helped establish soul."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "f22d3952-d2d7-4eb6-9da7-2db40347fc09"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - soul-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Sam Cooke
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

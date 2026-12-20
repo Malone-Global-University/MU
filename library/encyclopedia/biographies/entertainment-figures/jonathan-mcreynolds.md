@@ -1,9 +1,31 @@
 ---
 title: "Jonathan McReynolds"
-slug: jonathan-mcreynolds
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, guitarist, recording artist, author, professor, and founder of Life Room Label, known for introspective contemporary gospel music."
+slug: "jonathan-mcreynolds"
+subtitle: "American gospel singer, songwriter, guitarist, recording artist, author, professor, and founder of Life Room Label, known for introspective contemporary gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "4583f5b0-22bc-4ad5-bfe7-c6dbae20baea"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Jonathan McReynolds

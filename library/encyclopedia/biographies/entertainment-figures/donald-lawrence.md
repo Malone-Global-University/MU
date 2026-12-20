@@ -1,7 +1,31 @@
 ---
-title: Donald Lawrence
-description: American gospel composer, producer, choir director, arranger and recording artist known for the Tri-City Singers, Donald Lawrence & Co., and modern gospel anthems.
-type: biography
+title: "Donald Lawrence"
+slug: "donald-lawrence"
+subtitle: "American gospel composer, producer, choir director, arranger and recording artist known for the Tri-City Singers, Donald Lawrence & Co., and modern gospel anthems."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "21e774d5-3a16-4f1a-8da2-e9458ab62d46"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Donald Lawrence

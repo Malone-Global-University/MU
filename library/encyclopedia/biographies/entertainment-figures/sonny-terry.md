@@ -1,9 +1,30 @@
 ---
 title: "Sonny Terry"
-slug: sonny-terry
-category: biographies
-subcategory: entertainment-figures
-description: "Saunders or Sanders Terrell (1911–1986), influential American Piedmont blues harmonica virtuoso and singer whose vocal whoops, animal-call effects, and long collaboration with Brownie McGhee connected Southern blues to national and international folk audiences."
+slug: "sonny-terry"
+subtitle: "Saunders or Sanders Terrell (1911–1986), influential American Piedmont blues harmonica virtuoso and singer whose vocal whoops, animal-call effects, and long collaboration with Brownie McGhee connected Southern blues to national and international folk audiences."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "f5e23f9e-c127-47e9-a4c1-fc0661cbfa14"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 ## Overview

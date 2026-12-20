@@ -1,9 +1,31 @@
 ---
 title: "Lightnin' Hopkins"
-slug: lightnin-hopkins
-category: biographies
-subcategory: entertainment-figures
-description: "Texas blues singer, guitarist, and songwriter whose spontaneous storytelling, distinctive guitar accompaniments, and prolific recordings connected rural blues practice with postwar Houston and the international folk-blues revival."
+slug: "lightnin-hopkins"
+subtitle: "Texas blues singer, guitarist, and songwriter whose spontaneous storytelling, distinctive guitar accompaniments, and prolific recordings connected rural blues practice with postwar Houston and the international folk-blues revival."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "f946fd50-c1bd-4cbe-a17b-ea9e85aed2bb"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Lightnin' Hopkins

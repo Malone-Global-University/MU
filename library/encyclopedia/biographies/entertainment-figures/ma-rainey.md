@@ -1,9 +1,31 @@
 ---
 title: "Ma Rainey"
-slug: ma-rainey
-category: biographies
-subcategory: entertainment-figures
-description: "American blues singer, songwriter, touring theatrical star, and Paramount recording artist known as the Mother of the Blues, whose performances linked southern blues to the classic female blues recording era."
+slug: "ma-rainey"
+subtitle: "American blues singer, songwriter, touring theatrical star, and Paramount recording artist known as the Mother of the Blues, whose performances linked southern blues to the classic female blues recording era."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "241e4f95-6374-4ffa-b7b4-222d636fafa4"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Ma Rainey

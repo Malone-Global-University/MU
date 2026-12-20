@@ -1,3 +1,31 @@
+---
+title: "Ella Fitzgerald"
+slug: "ella-fitzgerald"
+subtitle: "American jazz singer and recording artist celebrated for her melodic precision, rhythmic command, and improvisational vocal technique."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "e0450a7c-521c-43c2-b852-ca0237798eed"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Ella Fitzgerald
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

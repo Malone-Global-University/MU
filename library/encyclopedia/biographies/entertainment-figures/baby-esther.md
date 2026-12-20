@@ -1,3 +1,34 @@
+---
+title: "Baby Esther — Esther Lee Jones"
+slug: "baby-esther"
+subtitle: "African American child singer, dancer, acrobat, and vaudeville entertainer who gained international recognition during the Jazz Age."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "fcc6faa9-a6b4-432d-a7bf-64ba2ec3929b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - jazz
+  - vaudeville
+  - dance
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Baby Esther — Esther Lee Jones
 
 **Esther Lee Jones**, professionally known as **Baby Esther**, **Little Esther** and **Li'l Esther** (born circa 1918–1919; date of death unknown), was an African American singer, dancer, acrobat and vaudeville entertainer who achieved international recognition as a child during the late 1920s and early 1930s. Associated with the musical and theatrical culture of the Jazz Age, Jones combined rhythmic vocal improvisation, comic expression and dance in a form of variety entertainment designed for live audiences.

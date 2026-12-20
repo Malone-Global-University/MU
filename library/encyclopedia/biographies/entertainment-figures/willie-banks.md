@@ -1,9 +1,31 @@
 ---
 title: "Willie Banks"
-slug: willie-banks
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, quartet organizer, and longtime leader of Willie Banks and the Messengers, whose testimony-centered singing connected the early Violinaires, Jackson Southernaires, and late-twentieth-century Southern quartet gospel."
+slug: "willie-banks"
+subtitle: "American gospel singer, songwriter, quartet organizer, and longtime leader of Willie Banks and the Messengers, whose testimony-centered singing connected the early Violinaires, Jackson Southernaires, and late-twentieth-century Southern quartet gospel."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "63424b12-656d-433f-b1d6-5e0475f5e7c8"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Willie Banks

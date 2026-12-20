@@ -1,7 +1,31 @@
 ---
-title: Debbie Winans
-description: American gospel vocalist, songwriter, and ministry leader; member of Angie & Debbie Winans and the Winans musical family.
-type: biography
+title: "Debbie Winans"
+slug: "debbie-winans"
+subtitle: "American gospel vocalist, songwriter, and ministry leader; member of Angie & Debbie Winans and the Winans musical family."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "4ee77f11-a89b-4e1b-8b8e-44f4c1153536"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Debbie Winans

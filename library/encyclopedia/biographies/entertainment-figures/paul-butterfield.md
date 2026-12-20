@@ -1,9 +1,30 @@
 ---
 title: "Paul Butterfield"
-slug: paul-butterfield
-category: biographies
-subcategory: entertainment-figures
-description: "Paul Vaughn Butterfield (1942–1987), Chicago-born blues harmonica player, singer and bandleader whose integrated electric blues ensemble and stylistic experiments broadened the reach of Chicago blues in American popular music."
+slug: "paul-butterfield"
+subtitle: "Paul Vaughn Butterfield (1942–1987), Chicago-born blues harmonica player, singer and bandleader whose integrated electric blues ensemble and stylistic experiments broadened the reach of Chicago blues in American popular music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "113d600f-af1c-44fa-8bef-f08b840e24be"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Paul Butterfield

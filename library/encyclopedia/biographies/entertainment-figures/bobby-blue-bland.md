@@ -1,9 +1,32 @@
 ---
 title: "Bobby 'Blue' Bland"
-slug: bobby-blue-bland
-category: biographies
-subcategory: entertainment-figures
-description: "Robert Calvin 'Bobby Blue' Bland (1930–2013), American blues and soul singer whose gospel-inflected vocals, Duke Records performances, and decades of touring helped define modern soul-blues."
+slug: "bobby-blue-bland"
+subtitle: "Robert Calvin 'Bobby Blue' Bland (1930–2013), American blues and soul singer whose gospel-inflected vocals, Duke Records performances, and decades of touring helped define modern soul-blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3aa0671b-40b6-436f-80d1-e01c6db7f02e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - blues
+  - soul-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Bobby “Blue” Bland

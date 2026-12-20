@@ -1,3 +1,33 @@
+---
+title: "Hattie McDaniel (1895–1952)"
+slug: "hattie-mcdaniel"
+subtitle: "American actress, singer, comedian, and radio performer who became the first African American recipient of an Academy Award."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "dcec9321-c50c-4e65-8f25-a23ff50c45d1"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - radio
+  - comedy
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Hattie McDaniel (1895–1952)
 
 **MGU Encyclopedia — Biographies — Entertainment Figures**

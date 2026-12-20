@@ -1,9 +1,31 @@
 ---
 title: "Koryn Hawthorne"
-slug: koryn-hawthorne
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, and performer who placed fourth on The Voice in 2015, achieved major success with 'Won't He Do It' and Unstoppable, and signed with Motown Gospel in 2026."
+slug: "koryn-hawthorne"
+subtitle: "American gospel singer, songwriter, and performer who placed fourth on The Voice in 2015, achieved major success with 'Won't He Do It' and Unstoppable, and signed with Motown Gospel in 2026."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "8c535482-e912-488a-ba64-2eb30f0ac6dd"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Koryn Hawthorne

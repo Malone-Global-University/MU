@@ -1,7 +1,31 @@
 ---
-title: Richard Smallwood
-description: American gospel composer, pianist, singer, choir director, and minister (1948–2025).
-type: biography
+title: "Richard Smallwood"
+slug: "richard-smallwood"
+subtitle: "American gospel composer, pianist, singer, choir director, and minister (1948–2025)."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0faec41c-e4ba-4fb9-87fb-683d7d0aca1b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Richard Smallwood

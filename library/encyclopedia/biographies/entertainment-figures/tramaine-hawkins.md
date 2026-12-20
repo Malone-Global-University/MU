@@ -1,7 +1,30 @@
 ---
-title: Tramaine Hawkins
-description: American gospel soprano and recording artist whose work with the Hawkins family and independent career helped define contemporary gospel and its crossover to mainstream popular music.
-type: biography
+title: "Tramaine Hawkins"
+slug: "tramaine-hawkins"
+subtitle: "American gospel soprano and recording artist whose work with the Hawkins family and independent career helped define contemporary gospel and its crossover to mainstream popular music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "35f722b6-3ae6-40b4-b8e5-e00da7aef0c8"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Tramaine Hawkins

@@ -1,7 +1,31 @@
 ---
-title: Ronald Winans
-description: American gospel vocalist, member of the Winans quartet, choir leader, recording artist, and co-founder of a gospel-associated restaurant venture.
-type: biography
+title: "Ronald Winans"
+slug: "ronald-winans"
+subtitle: "American gospel vocalist, member of the Winans quartet, choir leader, recording artist, and co-founder of a gospel-associated restaurant venture."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "bffa454c-19a9-434a-a2b6-7dd0efa59bf8"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Ronald Winans

@@ -1,7 +1,31 @@
 ---
-title: Marvin Winans
-description: American gospel singer, songwriter, producer, pastor, and founding member of the Winans quartet whose recordings and Detroit ministry helped shape contemporary gospel music.
-type: biography
+title: "Marvin Winans"
+slug: "marvin-winans"
+subtitle: "American gospel singer, songwriter, producer, pastor, and founding member of the Winans quartet whose recordings and Detroit ministry helped shape contemporary gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "54292e52-4715-4f94-a879-16624a33078f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Marvin Winans

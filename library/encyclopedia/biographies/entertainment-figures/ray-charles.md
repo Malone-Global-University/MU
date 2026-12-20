@@ -1,3 +1,35 @@
+---
+title: "Ray Charles"
+slug: "ray-charles"
+subtitle: "American singer, pianist, and composer whose fusion of gospel, blues, jazz, and country music helped establish soul as a major popular tradition."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "a5e65462-c9b3-45a2-b984-4ddbac5986a8"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - jazz
+  - blues
+  - soul-music
+  - country-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Ray Charles
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

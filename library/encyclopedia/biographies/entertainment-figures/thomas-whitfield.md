@@ -1,7 +1,32 @@
 ---
-title: Thomas Whitfield
-description: American gospel singer, pianist, composer, arranger, choir director, and record producer who shaped the sound of contemporary gospel music.
-type: biography
+title: "Thomas Whitfield"
+slug: "thomas-whitfield"
+subtitle: "American gospel singer, pianist, composer, arranger, choir director, and record producer who shaped the sound of contemporary gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0f552df7-9921-40bd-8946-bb1f4b5ef856"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - music-production
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Thomas Whitfield

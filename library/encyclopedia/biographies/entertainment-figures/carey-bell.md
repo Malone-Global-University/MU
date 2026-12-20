@@ -1,9 +1,30 @@
 ---
 title: "Carey Bell"
-slug: carey-bell
-category: biographies
-subcategory: entertainment-figures
-description: "Carey Bell Harrington (1936–2007), Mississippi-born Chicago blues harmonica virtuoso, vocalist, and bandleader whose recordings with Big Walter Horton, Muddy Waters, Willie Dixon, and his son Lurrie Bell helped sustain and renew electric blues."
+slug: "carey-bell"
+subtitle: "Carey Bell Harrington (1936–2007), Mississippi-born Chicago blues harmonica virtuoso, vocalist, and bandleader whose recordings with Big Walter Horton, Muddy Waters, Willie Dixon, and his son Lurrie Bell helped sustain and renew electric blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3e051847-36f8-4850-919c-744e9fb2988a"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Carey Bell

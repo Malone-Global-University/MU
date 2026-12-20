@@ -1,7 +1,31 @@
 ---
-title: Gloria Griffin
-description: American gospel singer, songwriter, and member of the Caravans and Roberta Martin Singers, known for composing and performing "God Specializes."
-type: biography
+title: "Gloria Griffin"
+slug: "gloria-griffin"
+subtitle: "American gospel singer, songwriter, and member of the Caravans and Roberta Martin Singers, known for composing and performing \"God Specializes.\""
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "64adb546-8867-4d3a-9e40-73b5add49898"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Gloria Griffin

@@ -1,3 +1,32 @@
+---
+title: "Bill “Bojangles” Robinson"
+slug: "bill-bojangles-robinson"
+subtitle: "American tap dancer, actor, and vaudeville entertainer whose distinctive rhythmic precision made tap dancing a major attraction in popular entertainment."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "7ae76c2a-355c-48f2-9c68-b86752dca08e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - vaudeville
+  - dance
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Bill “Bojangles” Robinson
 
 **Malone Global University | MGU Encyclopedia | Biographies | Entertainment Figures**

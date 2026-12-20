@@ -1,9 +1,31 @@
 ---
 title: "Shana Wilson-Williams"
-slug: shana-wilson-williams
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, worship leader, and independent recording artist from Detroit, associated with Press in Your Presence, Give Me You, Everlasting, and Time to Live Again."
+slug: "shana-wilson-williams"
+subtitle: "American gospel singer, songwriter, worship leader, and independent recording artist from Detroit, associated with Press in Your Presence, Give Me You, Everlasting, and Time to Live Again."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "8c8dcf27-b086-4ffe-a759-07e1f85216ab"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Shana Wilson-Williams

@@ -1,9 +1,31 @@
 ---
 title: "Travis Greene"
-slug: travis-greene
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, worship leader, recording artist, author, and co-pastor of Forward City Church known for Intentional, Made a Way, and his collaborations with Forward City."
+slug: "travis-greene"
+subtitle: "American gospel singer, songwriter, worship leader, recording artist, author, and co-pastor of Forward City Church known for Intentional, Made a Way, and his collaborations with Forward City."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "7a0fd59b-da2c-4ff6-bc05-dfd7b31c860a"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Travis Greene

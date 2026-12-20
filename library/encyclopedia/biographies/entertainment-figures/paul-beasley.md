@@ -1,9 +1,31 @@
 ---
 title: "Paul Beasley"
-slug: paul-beasley
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel tenor and falsetto vocalist whose work with Willie Neal Johnson's Gospel Keynotes, the Mighty Clouds of Joy, and the Blind Boys of Alabama linked three generations of African American gospel-quartet performance."
+slug: "paul-beasley"
+subtitle: "American gospel tenor and falsetto vocalist whose work with Willie Neal Johnson's Gospel Keynotes, the Mighty Clouds of Joy, and the Blind Boys of Alabama linked three generations of African American gospel-quartet performance."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "92ef0b79-fbfd-4698-8e95-aa6889c8a1a9"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Paul Beasley

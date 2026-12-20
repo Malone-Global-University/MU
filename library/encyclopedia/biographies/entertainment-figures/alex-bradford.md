@@ -1,7 +1,32 @@
 ---
-title: Alex Bradford
-description: American gospel singer, pianist, composer, choir leader, and musical-theater artist who brought postwar gospel performance to records and the stage.
-type: biography
+title: "Alex Bradford"
+slug: "alex-bradford"
+subtitle: "American gospel singer, pianist, composer, choir leader, and musical-theater artist who brought postwar gospel performance to records and the stage."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "d77d1223-7c75-433b-b45c-04d9451351db"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - musical-theater
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Alex Bradford

@@ -1,9 +1,31 @@
 ---
 title: "Maranda Curtis"
-slug: maranda-curtis
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter and worship leader known for The Maranda Experience, Open Heaven, Die to Live, and Worship Restored, and for the congregational song Nobody Like You Lord."
+slug: "maranda-curtis"
+subtitle: "American gospel singer, songwriter and worship leader known for The Maranda Experience, Open Heaven, Die to Live, and Worship Restored, and for the congregational song Nobody Like You Lord."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "1a5e4d94-8717-4a12-973c-7e168ba5009b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Maranda Curtis

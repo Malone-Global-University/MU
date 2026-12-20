@@ -1,3 +1,33 @@
+---
+title: "Vera-Ellen (1921–1981)"
+slug: "vera-ellen"
+subtitle: "American dancer, actress, and musical-theater performer renowned for her technically accomplished dance performances in Hollywood musicals."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3c97789b-0c77-4a0e-889d-e5ab8d82898c"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - musical-theater
+  - film
+  - dance
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Vera-Ellen (1921–1981)
 
 

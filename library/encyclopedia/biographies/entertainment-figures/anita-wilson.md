@@ -1,12 +1,34 @@
 ---
 title: "Anita Wilson"
-slug: anita-wilson
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, producer, worship leader, and recording executive whose work connects the Black Baptist church, Chicago gospel, jazz, soul, and independent recording."
-subject_area: "Gospel Music"
-editorial_cutoff: "2026-11-30"
-status: "source-reviewed draft"
+slug: "anita-wilson"
+subtitle: "American gospel singer, songwriter, producer, worship leader, and recording executive whose work connects the Black Baptist church, Chicago gospel, jazz, soul, and independent recording."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3f879dd8-c227-4961-8c20-a074b7970f0e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+  - jazz
+  - soul-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Anita Wilson

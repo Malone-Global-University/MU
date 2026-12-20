@@ -1,9 +1,30 @@
 ---
 title: "Koko Taylor"
-slug: koko-taylor
-category: biographies
-subcategory: entertainment-figures
-description: "Cora Walton Taylor (1928–2009), American Chicago blues singer and bandleader known as the Queen of the Blues, whose commanding voice, Chess and Alligator recordings, and international performances sustained electric blues across generations."
+slug: "koko-taylor"
+subtitle: "Cora Walton Taylor (1928–2009), American Chicago blues singer and bandleader known as the Queen of the Blues, whose commanding voice, Chess and Alligator recordings, and international performances sustained electric blues across generations."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "88ea091e-57a5-4ea8-b4e5-53d106c47536"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Koko Taylor

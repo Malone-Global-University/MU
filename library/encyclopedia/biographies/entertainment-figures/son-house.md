@@ -1,9 +1,30 @@
 ---
 title: "Son House"
-slug: son-house
-category: biographies
-subcategory: entertainment-figures
-description: "American Delta blues singer, slide guitarist, former Baptist preacher, and recording artist whose Paramount sides, Library of Congress field performances, and 1960s revival recordings helped define the expressive vocabulary of Mississippi Delta blues."
+slug: "son-house"
+subtitle: "American Delta blues singer, slide guitarist, former Baptist preacher, and recording artist whose Paramount sides, Library of Congress field performances, and 1960s revival recordings helped define the expressive vocabulary of Mississippi Delta blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "9249de3e-9177-400c-a3a8-1b2eb3cdcc84"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Son House

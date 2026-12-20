@@ -1,9 +1,30 @@
 ---
 title: "Big Walter Horton"
-slug: big-walter-horton
-category: biographies
-subcategory: entertainment-figures
-description: "Walter 'Shakey' Horton (born 1917, 1918, or 1921; died 1981), Mississippi-born blues harmonica virtuoso whose Memphis and Chicago recordings, exceptional tone, and collaborations shaped electric blues."
+slug: "big-walter-horton"
+subtitle: "Walter 'Shakey' Horton (born 1917, 1918, or 1921; died 1981), Mississippi-born blues harmonica virtuoso whose Memphis and Chicago recordings, exceptional tone, and collaborations shaped electric blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "445677f0-7f98-442b-b033-0e227cb3c7c3"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Big Walter Horton

@@ -1,9 +1,31 @@
 ---
 title: "Geoffrey Golden"
-slug: geoffrey-golden
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, worship leader, author, and theologian from Cleveland, Ohio; winner of BET's seventh Sunday Best season, whose work spans Kingdom...LIVE!, See Revival, Night Vision, and Prayers for Black America."
+slug: "geoffrey-golden"
+subtitle: "American gospel singer, songwriter, worship leader, author, and theologian from Cleveland, Ohio; winner of BET's seventh Sunday Best season, whose work spans Kingdom...LIVE!, See Revival, Night Vision, and Prayers for Black America."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3ea46d98-ea66-449d-b994-d23ec2395ca0"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Geoffrey Golden

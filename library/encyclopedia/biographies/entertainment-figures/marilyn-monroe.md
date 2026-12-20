@@ -1,3 +1,31 @@
+---
+title: "Marilyn Monroe"
+slug: "marilyn-monroe"
+subtitle: "American actress, model, singer, and film producer who became an internationally recognized figure of classical Hollywood cinema."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "51aed410-6cc2-4489-9a44-3085d85a0d44"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - film
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Marilyn Monroe
 
 **Marilyn Monroe** (born **Norma Jeane Mortenson**, June 1, 1926 – August 1962) was an American actress, model, singer, and film producer who became one of the most recognizable personalities of twentieth-century cinema. A major star of the Hollywood studio system during the 1950s, she appeared in films that included *Niagara* (1953), *Gentlemen Prefer Blondes* (1953), *The Seven Year Itch* (1955), *Bus Stop* (1956), *Some Like It Hot* (1959), and *The Misfits* (1961). Her performances combined glamour, comic timing, musical ability, and an unusual capacity to convey vulnerability within commercial entertainment.

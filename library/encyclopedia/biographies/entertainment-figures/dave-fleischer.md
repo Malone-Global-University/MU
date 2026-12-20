@@ -1,3 +1,31 @@
+---
+title: "Dave Fleischer"
+slug: "dave-fleischer"
+subtitle: "American animation director, producer, and studio executive whose work at Fleischer Studios helped shape early theatrical sound animation."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "dc88abd5-3cd5-446d-89b1-14b80ec3225e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - animation
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Dave Fleischer
 
 **David Fleischer (July 14, 1894 – June 25, 1979)** was an American animation director, producer, performer, and studio executive who co-founded the enterprise that became Fleischer Studios with his older brother, Max Fleischer. During the silent and early sound eras, he helped develop a distinctive form of American theatrical animation combining physical comedy, musical performance, fantastic transformations, and the culture of urban popular entertainment. His directing credits encompass the *Out of the Inkwell*, *Talkartoons*, *Betty Boop*, *Popeye the Sailor*, and *Superman* series, as well as the animated features *Gulliver's Travels* (1939) and *Mr. Bug Goes to Town* (1941–1942).

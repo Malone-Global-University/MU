@@ -1,7 +1,31 @@
 ---
-title: CeCe Winans
-description: American gospel singer, recording artist, songwriter, author, and church leader whose career with BeBe Winans and as a solo performer helped shape contemporary gospel and modern worship music.
-type: biography
+title: "CeCe Winans"
+slug: "cece-winans"
+subtitle: "American gospel singer, recording artist, songwriter, author, and church leader whose career with BeBe Winans and as a solo performer helped shape contemporary gospel and modern worship music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "9fa3f378-4d20-4461-9800-21f31fa63064"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # CeCe Winans

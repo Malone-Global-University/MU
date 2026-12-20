@@ -1,9 +1,31 @@
 ---
 title: "Tasha Cobbs Leonard"
-slug: tasha-cobbs-leonard
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, worship leader, pastor, author, and recording artist whose career includes Break Every Chain, For Your Glory, TASHA, and TASHA Unscripted."
+slug: "tasha-cobbs-leonard"
+subtitle: "American gospel singer, songwriter, worship leader, pastor, author, and recording artist whose career includes Break Every Chain, For Your Glory, TASHA, and TASHA Unscripted."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "8d86a794-c157-4fa2-a6d9-e57fdcd09b10"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 ## Overview

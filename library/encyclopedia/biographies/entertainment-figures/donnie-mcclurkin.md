@@ -1,9 +1,33 @@
 ---
 title: "Donnie McClurkin"
-slug: donnie-mcclurkin
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, choir director, radio host, and pastor whose recordings include Donnie McClurkin, Live in London and More, and Finally."
+slug: "donnie-mcclurkin"
+subtitle: "American gospel singer, songwriter, choir director, radio host, and pastor whose recordings include Donnie McClurkin, Live in London and More, and Finally."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "07c81dd8-b9f5-4d78-a12b-c541a0aeb22d"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - radio
+  - songwriting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Donnie McClurkin

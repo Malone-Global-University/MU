@@ -1,7 +1,31 @@
 ---
-title: Vanessa Bell Armstrong
-description: American gospel vocalist and recording artist whose Detroit church roots, crossover recordings, and contemporary gospel performances bridged traditional sacred singing and R&B.
-type: biography
+title: "Vanessa Bell Armstrong"
+slug: "vanessa-bell-armstrong"
+subtitle: "American gospel vocalist and recording artist whose Detroit church roots, crossover recordings, and contemporary gospel performances bridged traditional sacred singing and R&B."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "ea1bda38-5542-447a-af8e-ff6d8cbbbd90"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - rhythm-and-blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Vanessa Bell Armstrong

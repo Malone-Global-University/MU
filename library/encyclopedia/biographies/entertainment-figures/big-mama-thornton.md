@@ -1,9 +1,32 @@
 ---
 title: "Big Mama Thornton"
-slug: big-mama-thornton
-category: biographies
-subcategory: entertainment-figures
-description: "Willie Mae 'Big Mama' Thornton (1926–1984), American blues and rhythm-and-blues singer, songwriter, drummer, and harmonica player whose original 'Hound Dog' and composition 'Ball and Chain' helped shape popular music."
+slug: "big-mama-thornton"
+subtitle: "Willie Mae 'Big Mama' Thornton (1926–1984), American blues and rhythm-and-blues singer, songwriter, drummer, and harmonica player whose original 'Hound Dog' and composition 'Ball and Chain' helped shape popular music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "9f415344-fbd9-4264-b84f-dd88a1b9071c"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - rhythm-and-blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Big Mama Thornton

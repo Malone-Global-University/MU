@@ -1,3 +1,35 @@
+---
+title: "Red Skelton"
+slug: "red-skelton"
+subtitle: "American comedian, actor, pantomimist, and broadcaster whose character performances spanned vaudeville, radio, film, and television."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "45bdc70c-d6f8-40b1-bc9f-2be8f06370d0"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - vaudeville
+  - film
+  - television
+  - radio
+  - comedy
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Red Skelton
 
 **Richard Bernard “Red” Skelton (July 18, 1913 – September 17, 1997)** was an American comedian, actor, pantomimist, writer, radio broadcaster, television host and painter. His career extended from traveling variety shows and vaudeville to Hollywood feature films, nationally sponsored radio and two decades of weekly network television. He became one of the best-known American interpreters of physical comedy, combining elaborate facial expressions, vocal characterization, slapstick and sentimental clowning.

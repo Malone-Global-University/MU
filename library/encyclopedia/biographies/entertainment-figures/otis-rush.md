@@ -1,9 +1,31 @@
 ---
 title: "Otis Rush"
-slug: otis-rush
-category: biographies
-subcategory: entertainment-figures
-description: "Otis Rush (1934 or 1935–2018), Mississippi-born Chicago blues guitarist, singer and songwriter whose Cobra recordings, intensely expressive left-handed technique and West Side sound transformed electric blues."
+slug: "otis-rush"
+subtitle: "Otis Rush (1934 or 1935–2018), Mississippi-born Chicago blues guitarist, singer and songwriter whose Cobra recordings, intensely expressive left-handed technique and West Side sound transformed electric blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "d4fcc736-e53a-4a48-9239-d64336b39d99"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Otis Rush

@@ -1,3 +1,31 @@
+---
+title: "Duke Ellington"
+slug: "duke-ellington"
+subtitle: "American jazz composer, pianist, and orchestra leader whose ambitious compositions and distinctive ensemble writing transformed orchestral jazz."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "b4e9f7bd-96c4-46b5-ad03-4e242c745442"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Duke Ellington
 
 **Edward Kennedy Ellington (April 29, 1899 – May 24, 1974)** was an American composer, pianist, arranger and orchestra leader whose career transformed jazz into a medium for ambitious composition without abandoning its foundations in dance, improvisation, blues and popular entertainment. Known professionally as Duke Ellington, he led an orchestra for approximately half a century, developing a repertoire that ranged from three-minute records and nightclub accompaniments to theatrical revues, motion-picture scores, extended suites and sacred concerts.

@@ -1,7 +1,31 @@
 ---
-title: Sheri Jones-Moffett
-description: American gospel singer, songwriter, recording artist and member of the gospel duo Ted & Sheri, known for her lead vocal on Donald Lawrence and the Tri-City Singers' “Encourage Yourself.”
-type: biography
+title: "Sheri Jones-Moffett"
+slug: "sheri-jones-moffett"
+subtitle: "American gospel singer, songwriter, recording artist and member of the gospel duo Ted & Sheri, known for her lead vocal on Donald Lawrence and the Tri-City Singers' “Encourage Yourself.”"
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "5f14ca7d-d9e2-4139-8fb4-23d336e7d5f3"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Sheri Jones-Moffett

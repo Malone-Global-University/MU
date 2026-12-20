@@ -1,9 +1,33 @@
 ---
 title: "Dottie Peoples"
-slug: dottie-peoples
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, record producer, broadcaster, and label executive whose traditional church-rooted performances, especially 'On Time God,' became central to modern African American gospel music."
+slug: "dottie-peoples"
+subtitle: "American gospel singer, songwriter, record producer, broadcaster, and label executive whose traditional church-rooted performances, especially 'On Time God,' became central to modern African American gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "11b11abc-c258-4d64-a1b9-9702c38c06da"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+  - songwriting
+  - music-production
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Dottie Peoples

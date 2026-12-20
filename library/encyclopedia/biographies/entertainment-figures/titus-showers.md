@@ -1,9 +1,32 @@
 ---
 title: "Titus Showers"
-slug: titus-showers
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter and recording artist from Hammond, Louisiana, whose career with the family ensemble the Showers preceded the solo projects Who? and Titus Showers and the gospel-radio hit It's Gonna Be Alright."
+slug: "titus-showers"
+subtitle: "American gospel singer, songwriter and recording artist from Hammond, Louisiana, whose career with the family ensemble the Showers preceded the solo projects Who? and Titus Showers and the gospel-radio hit It's Gonna Be Alright."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "005de708-9d3f-4ef7-b7bd-cba063b63e36"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - radio
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Titus Showers

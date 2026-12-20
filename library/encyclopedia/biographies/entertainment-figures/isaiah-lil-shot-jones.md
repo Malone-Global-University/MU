@@ -1,9 +1,30 @@
 ---
 title: "Isaiah ‘Lil’ Shot’ Jones"
-slug: isaiah-lil-shot-jones
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel high-tenor and falsetto singer, founding member of Detroit's Violinaires, and early architect of their treble-centered quartet sound, heard on Another Soldier Gone and later recordings with Robert Blair."
+slug: "isaiah-lil-shot-jones"
+subtitle: "American gospel high-tenor and falsetto singer, founding member of Detroit's Violinaires, and early architect of their treble-centered quartet sound, heard on Another Soldier Gone and later recordings with Robert Blair."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "27047cd1-d85c-4c63-98a7-e926522a3d3b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Isaiah “Lil’ Shot” Jones

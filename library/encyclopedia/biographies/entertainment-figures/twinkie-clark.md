@@ -1,9 +1,30 @@
 ---
 title: "Twinkie Clark"
-slug: twinkie-clark
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel composer, singer, arranger, producer, Hammond organist, and principal musical architect of the Clark Sisters."
+slug: "twinkie-clark"
+subtitle: "American gospel composer, singer, arranger, producer, Hammond organist, and principal musical architect of the Clark Sisters."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "fbcd1fe7-b345-4012-a718-d5c139281629"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Twinkie Clark

@@ -1,9 +1,31 @@
 ---
 title: "Sonny Boy Williamson II"
-slug: sonny-boy-williamson-ii
-category: biographies
-subcategory: entertainment-figures
-description: "Sonny Boy Williamson II (Aleck 'Rice' Miller; probably c. 1912–1965), Mississippi-born blues singer, songwriter and harmonica virtuoso whose King Biscuit Time broadcasts, Trumpet and Checker recordings, and European performances shaped modern blues."
+slug: "sonny-boy-williamson-ii"
+subtitle: "Sonny Boy Williamson II (Aleck 'Rice' Miller; probably c. 1912–1965), Mississippi-born blues singer, songwriter and harmonica virtuoso whose King Biscuit Time broadcasts, Trumpet and Checker recordings, and European performances shaped modern blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "73a8b802-e7bc-4d70-9afa-a869922e7478"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 

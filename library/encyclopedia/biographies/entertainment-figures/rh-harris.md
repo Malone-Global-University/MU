@@ -1,7 +1,31 @@
 ---
-title: R. H. Harris
-description: American gospel tenor, quartet innovator, and formative lead singer of the Soul Stirrers whose vocal methods influenced modern gospel and soul music.
-type: biography
+title: "R. H. Harris"
+slug: "rh-harris"
+subtitle: "American gospel tenor, quartet innovator, and formative lead singer of the Soul Stirrers whose vocal methods influenced modern gospel and soul music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0b0207b0-d64b-48b9-9e9c-85a9afd6d25b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - soul-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # R. H. Harris

@@ -1,3 +1,33 @@
+---
+title: "Lena Horne (1917–2010)"
+slug: "lena-horne"
+subtitle: "American singer, actress, and civil rights activist whose career connected Harlem nightclubs, big-band music, Hollywood musicals, and Broadway."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "162dc4b9-8b90-47f0-9704-e01acc7afe41"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - musical-theater
+  - film
+  - civil-rights
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Lena Horne (1917–2010)
 
 Lena Mary Calhoun Horne was an American singer, dancer, actress, recording artist and civil rights activist whose career connected Harlem's nightclub culture, the big-band era, Hollywood musicals, Broadway and the struggle against racial discrimination. Born in Brooklyn on June 30, 1917, she began performing professionally as a teenager and became one of the most recognizable Black entertainers of the twentieth century. Her performances in *Cabin in the Sky* and *Stormy Weather* (both 1943) established her international screen identity, but her career as a concert and nightclub singer proved considerably longer than her period as a Hollywood contract player.

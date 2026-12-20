@@ -1,7 +1,30 @@
 ---
-title: Queen C. Anderson
-description: American gospel alto and leading interpreter of W. Herbert Brewster's sacred music at East Trigg Baptist Church in Memphis, influential in the emergence of modern gospel singing.
-type: biography
+title: "Queen C. Anderson"
+slug: "queen-c-anderson"
+subtitle: "American gospel alto and leading interpreter of W. Herbert Brewster's sacred music at East Trigg Baptist Church in Memphis, influential in the emergence of modern gospel singing."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "913d0322-d618-4f44-a984-52a7f3c27fe7"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Queen C. Anderson

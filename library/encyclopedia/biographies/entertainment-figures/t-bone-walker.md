@@ -1,9 +1,32 @@
 ---
 title: "T-Bone Walker"
-slug: t-bone-walker
-category: biographies
-subcategory: entertainment-figures
-description: "American blues guitarist, singer, songwriter, and bandleader whose amplified single-note solos, swing-based arrangements, and stagecraft helped establish the vocabulary of modern electric blues."
+slug: "t-bone-walker"
+subtitle: "American blues guitarist, singer, songwriter, and bandleader whose amplified single-note solos, swing-based arrangements, and stagecraft helped establish the vocabulary of modern electric blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "f4a8ef9c-f166-4a93-9c24-812e1108a4e9"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 ## Overview

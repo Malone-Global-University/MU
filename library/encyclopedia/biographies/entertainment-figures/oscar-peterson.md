@@ -1,3 +1,31 @@
+---
+title: "Oscar Peterson"
+slug: "oscar-peterson"
+subtitle: "Canadian jazz pianist, composer, and bandleader whose technical virtuosity and swing made him a major figure in international jazz."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "a01232f2-4735-40fc-b293-3b39647d4e04"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Oscar Peterson
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

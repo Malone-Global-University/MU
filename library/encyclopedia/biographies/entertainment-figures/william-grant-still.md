@@ -1,3 +1,34 @@
+---
+title: "William Grant Still"
+slug: "william-grant-still"
+subtitle: "American composer, conductor, instrumentalist, and arranger whose career connected the symphonic tradition, jazz, popular music, and film."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "2a579d47-dbfd-4c54-bc17-b4d9c8b7100f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+  - film
+  - classical-music
+  - conducting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # William Grant Still
 
 **William Grant Still (May 11, 1895 – December 3, 1978)** was an American composer, conductor, instrumentalist, arranger and orchestrator whose career joined the commercial music industry of the Jazz Age to the institutions of American concert music. His works encompassed symphonies, operas, ballets, chamber music, art songs, choral compositions and music for broadcasting and motion pictures. He is particularly associated with his *Afro-American Symphony*, first performed in 1931, and *Troubled Island*, produced by the New York City Opera in 1949.

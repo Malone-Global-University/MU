@@ -1,7 +1,31 @@
 ---
-title: Brother Joe May
-description: Biography of Brother Joe May, the Mississippi-born African American gospel singer known as the Thunderbolt of the Middle West, examining his musical development, recordings, religious ministry, and legacy.
-type: biography
+title: "Brother Joe May"
+slug: "brother-joe-may"
+subtitle: "Biography of Brother Joe May, the Mississippi-born African American gospel singer known as the Thunderbolt of the Middle West, examining his musical development, recordings, religious ministry, and legacy."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "daeec3cd-f3d8-4f80-ac8f-deba0d8a299b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Brother Joe May

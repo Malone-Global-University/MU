@@ -1,3 +1,33 @@
+---
+title: "Jack Johnson (1878–1946)"
+slug: "jack-johnson"
+subtitle: "American boxer, entertainer, and nightclub proprietor who became the first African American world heavyweight boxing champion."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "e8884efd-d7da-4c51-aaf0-f20a017b80b4"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - boxing
+  - nightclubs
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Jack Johnson (1878–1946)
 
 **MGU Encyclopedia — Biographies — Entertainment Figures**

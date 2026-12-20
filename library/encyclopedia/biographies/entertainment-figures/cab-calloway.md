@@ -1,7 +1,32 @@
 ---
-title: Cab Calloway
-description: American jazz vocalist, bandleader, songwriter, dancer, actor and author.
-type: biography
+title: "Cab Calloway"
+slug: "cab-calloway"
+subtitle: "American jazz vocalist, bandleader, songwriter, dancer, actor and author."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "b0146fd9-3448-46bc-b723-e0194827d83a"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+  - dance
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Cab Calloway

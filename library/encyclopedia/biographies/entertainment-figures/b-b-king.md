@@ -1,9 +1,32 @@
 ---
 title: "B. B. King"
-slug: b-b-king
-category: biographies
-subcategory: entertainment-figures
-description: "Riley B. King (1925–2015), American blues singer, guitarist, songwriter, radio broadcaster, and international performer whose expressive electric-guitar phrasing helped define modern blues."
+slug: "b-b-king"
+subtitle: "Riley B. King (1925–2015), American blues singer, guitarist, songwriter, radio broadcaster, and international performer whose expressive electric-guitar phrasing helped define modern blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "49afa3da-08ff-43ec-8f4d-613cf8994121"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - radio
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # B. B. King

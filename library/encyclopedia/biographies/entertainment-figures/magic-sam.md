@@ -1,9 +1,31 @@
 ---
 title: "Magic Sam"
-slug: magic-sam
-category: biographies
-subcategory: entertainment-figures
-description: "Samuel Gene 'Magic Sam' Maghett (1937–1969), Mississippi-born singer, songwriter and electric guitarist whose Cobra singles and Delmark albums established a defining vocabulary of Chicago West Side blues."
+slug: "magic-sam"
+subtitle: "Samuel Gene 'Magic Sam' Maghett (1937–1969), Mississippi-born singer, songwriter and electric guitarist whose Cobra singles and Delmark albums established a defining vocabulary of Chicago West Side blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "16ac0847-c10a-443f-b4e1-3189aa8cdf68"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Magic Sam

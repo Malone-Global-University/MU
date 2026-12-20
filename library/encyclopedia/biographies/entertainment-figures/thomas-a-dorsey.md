@@ -1,7 +1,33 @@
 ---
-title: Thomas A. Dorsey
-description: Biography of Thomas Andrew Dorsey, the African American blues pianist, gospel composer, choir director, publisher, and institution builder widely recognized as the father of modern gospel music.
-type: biography
+title: "Thomas A. Dorsey"
+slug: "thomas-a-dorsey"
+subtitle: "Biography of Thomas Andrew Dorsey, the African American blues pianist, gospel composer, choir director, publisher, and institution builder widely recognized as the father of modern gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "2d14e4e2-5241-4528-a292-1d54596aa422"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+  - blues
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 ## Overview

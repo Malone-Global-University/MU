@@ -1,9 +1,31 @@
 ---
 title: "Dante Bowe"
-slug: dante-bowe
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel and contemporary Christian singer, songwriter, worship leader, and recording executive associated with Bethel Music, Maverick City Music, and TRUE Music; Grammy-winning collaborator and solo recording artist."
+slug: "dante-bowe"
+subtitle: "American gospel and contemporary Christian singer, songwriter, worship leader, and recording executive associated with Bethel Music, Maverick City Music, and TRUE Music; Grammy-winning collaborator and solo recording artist."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "61f1952b-7bfd-4e21-82af-44440e98c6bd"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Dante Bowe

@@ -1,9 +1,31 @@
 ---
 title: "Eddie Taylor"
-slug: eddie-taylor
-category: biographies
-subcategory: entertainment-figures
-description: "Eddie Taylor (1923–1985), Mississippi-born Chicago blues guitarist, singer and songwriter whose rhythmic invention, Jimmy Reed partnership and solo recordings helped establish postwar electric blues."
+slug: "eddie-taylor"
+subtitle: "Eddie Taylor (1923–1985), Mississippi-born Chicago blues guitarist, singer and songwriter whose rhythmic invention, Jimmy Reed partnership and solo recordings helped establish postwar electric blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "84fdf543-6881-482f-b119-68fa81ddf8e7"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Eddie Taylor

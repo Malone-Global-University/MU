@@ -1,9 +1,30 @@
 ---
 title: "James Cotton"
-slug: james-cotton
-category: biographies
-subcategory: entertainment-figures
-description: "James Henry 'Superharp' Cotton (1935–2017), Mississippi-born American blues harmonica virtuoso, singer and bandleader whose work with Sonny Boy Williamson II, Howlin' Wolf, Muddy Waters and his own bands helped define modern electric blues."
+slug: "james-cotton"
+subtitle: "James Henry 'Superharp' Cotton (1935–2017), Mississippi-born American blues harmonica virtuoso, singer and bandleader whose work with Sonny Boy Williamson II, Howlin' Wolf, Muddy Waters and his own bands helped define modern electric blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0ebd6a65-46f7-4cc3-b90f-0b1a99a1943f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # James Cotton

@@ -1,7 +1,31 @@
 ---
-title: Angie Winans
-description: American gospel singer, songwriter, keyboardist, producer, author, and member of the gospel duo Angie & Debbie Winans.
-type: biography
+title: "Angie Winans"
+slug: "angie-winans"
+subtitle: "American gospel singer, songwriter, keyboardist, producer, author, and member of the gospel duo Angie & Debbie Winans."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "b1e73181-3afb-45c8-8159-78a9f580b558"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Angie Winans

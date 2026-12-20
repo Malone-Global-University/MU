@@ -1,9 +1,32 @@
 ---
 title: "Ryan Ellis"
-slug: ryan-ellis
-category: biographies
-subcategory: entertainment-figures
-description: "American singer, songwriter, worship leader and former U.S. Navy serviceman whose gospel- and R&B-influenced Christian music includes 'Heart of the Father,' 'Better Days,' and the albums Ryan Ellis, Real Love, and NO HALO."
+slug: "ryan-ellis"
+subtitle: "American singer, songwriter, worship leader and former U.S. Navy serviceman whose gospel- and R&B-influenced Christian music includes 'Heart of the Father,' 'Better Days,' and the albums Ryan Ellis, Real Love, and NO HALO."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "379ad871-3735-47ce-9ede-2400705930e7"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - rhythm-and-blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Ryan Ellis

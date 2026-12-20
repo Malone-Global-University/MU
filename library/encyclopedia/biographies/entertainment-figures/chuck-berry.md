@@ -1,3 +1,35 @@
+---
+title: "Chuck Berry"
+slug: "chuck-berry"
+subtitle: "American guitarist, singer, and songwriter whose fusion of rhythm and blues, country music, and narrative songwriting helped establish rock and roll."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "87c91699-a6a5-49d3-a1eb-3ea7adad391d"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - rhythm-and-blues
+  - rock-and-roll
+  - country-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Chuck Berry
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

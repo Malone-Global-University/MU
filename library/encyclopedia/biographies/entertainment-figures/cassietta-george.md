@@ -1,7 +1,31 @@
 ---
-title: Cassietta George
-description: American gospel singer, songwriter and recording artist associated with the Caravans and the development of traditional and contemporary gospel music.
-type: biography
+title: "Cassietta George"
+slug: "cassietta-george"
+subtitle: "American gospel singer, songwriter and recording artist associated with the Caravans and the development of traditional and contemporary gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "ed4d626c-c87f-43cf-9716-09bd2cf587b5"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Cassietta George

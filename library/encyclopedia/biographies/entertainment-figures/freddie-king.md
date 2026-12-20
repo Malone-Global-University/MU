@@ -1,9 +1,30 @@
 ---
 title: "Freddie King"
-slug: freddie-king
-category: biographies
-subcategory: entertainment-figures
-description: "Freddie King (1934–1976), Texas-born Chicago blues guitarist and singer whose Federal instrumentals, commanding vocals, and later Shelter and RSO albums influenced modern electric blues and blues-rock."
+slug: "freddie-king"
+subtitle: "Freddie King (1934–1976), Texas-born Chicago blues guitarist and singer whose Federal instrumentals, commanding vocals, and later Shelter and RSO albums influenced modern electric blues and blues-rock."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "5d5eb140-c762-48ed-8615-337b42d26db2"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Freddie King

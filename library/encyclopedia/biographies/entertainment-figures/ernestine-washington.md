@@ -1,7 +1,30 @@
 ---
 title: "Ernestine Washington"
-description: "Biography of Sister Ernestine Beatrice Washington, an American Pentecostal gospel singer, recording artist, and church music leader known as the Songbird of the East."
-type: biography
+slug: "ernestine-washington"
+subtitle: "Biography of Sister Ernestine Beatrice Washington, an American Pentecostal gospel singer, recording artist, and church music leader known as the Songbird of the East."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "c2747514-6705-4d5e-ada6-2b0bfb1ab3d4"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Ernestine Washington

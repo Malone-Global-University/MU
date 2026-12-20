@@ -1,7 +1,31 @@
 ---
-title: Roberta Martin
-description: American gospel pianist, singer, composer, arranger, music publisher, and founder of the Roberta Martin Singers whose ensemble style and publishing enterprise shaped the golden age of African American gospel music.
-type: biography
+title: "Roberta Martin"
+slug: "roberta-martin"
+subtitle: "American gospel pianist, singer, composer, arranger, music publisher, and founder of the Roberta Martin Singers whose ensemble style and publishing enterprise shaped the golden age of African American gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "aa837d86-0f0e-4a71-802d-762bbf1b34eb"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Roberta Martin

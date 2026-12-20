@@ -1,3 +1,36 @@
+---
+title: "James Brown"
+slug: "james-brown"
+subtitle: "American singer, dancer, songwriter, and bandleader whose rhythmic innovations helped transform rhythm and blues into soul and establish funk."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "6028d295-f092-4e79-9301-ac015d946b7e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - rhythm-and-blues
+  - soul-music
+  - funk
+  - dance
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # James Brown
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

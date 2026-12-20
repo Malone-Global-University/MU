@@ -1,7 +1,31 @@
 ---
-title: Edna Gallmon Cooke
-description: American gospel singer, songwriter, and recording artist known for her expressive vocal technique, musical sermons, and recordings for Republic and Nashboro Records.
-type: biography
+title: "Edna Gallmon Cooke"
+slug: "edna-gallmon-cooke"
+subtitle: "American gospel singer, songwriter, and recording artist known for her expressive vocal technique, musical sermons, and recordings for Republic and Nashboro Records."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "d0d4b739-ddc5-4cab-a5b7-1c6d78e3e1ae"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Edna Gallmon Cooke

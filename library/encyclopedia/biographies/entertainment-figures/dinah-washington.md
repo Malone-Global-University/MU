@@ -1,3 +1,34 @@
+---
+title: "Dinah Washington"
+slug: "dinah-washington"
+subtitle: "American singer, pianist, and recording artist whose performances connected gospel, blues, jazz, rhythm and blues, and popular song."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "6778395d-5540-46e4-81b1-3109b71f8bff"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - jazz
+  - blues
+  - rhythm-and-blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Dinah Washington
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

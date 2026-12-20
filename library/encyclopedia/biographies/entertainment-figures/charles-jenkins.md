@@ -1,12 +1,31 @@
 ---
 title: "Charles Jenkins"
 slug: "charles-jenkins"
-category: "Biographies"
-subcategory: "Entertainment Figures"
-subject_area: "Gospel Music"
-biography_type: "Gospel singer, songwriter, record executive, and Baptist minister"
-status: "encyclopedia draft — source reviewed"
-last_reviewed: "2026-11-30"
+subtitle: "American gospel singer, songwriter, producer, and Baptist minister whose work connects church choirs and contemporary gospel recording."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "f353749f-5d75-4776-b430-2c2ffaca2c68"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: "Unrecorded"
+reviewed_date: "2026-11-30"
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Charles Jenkins

@@ -1,7 +1,30 @@
 ---
-title: Clarence Fountain
-description: American gospel singer, founding member and longtime leader of the Blind Boys of Alabama, and pioneer of hard gospel quartet performance.
-type: biography
+title: "Clarence Fountain"
+slug: "clarence-fountain"
+subtitle: "American gospel singer, founding member and longtime leader of the Blind Boys of Alabama, and pioneer of hard gospel quartet performance."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0411bda0-6197-4984-92d0-ef01b28c90ca"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Clarence Fountain

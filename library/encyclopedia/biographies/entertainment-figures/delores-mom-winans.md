@@ -1,7 +1,30 @@
 ---
-title: Delores “Mom” Winans
-description: American gospel singer, pianist, recording artist, and matriarch of the Winans musical family.
-type: biography
+title: "Delores “Mom” Winans"
+slug: "delores-mom-winans"
+subtitle: "American gospel singer, pianist, recording artist, and matriarch of the Winans musical family."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "671f7dec-c2e5-49e0-8993-36cf94ed3df6"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Delores “Mom” Winans

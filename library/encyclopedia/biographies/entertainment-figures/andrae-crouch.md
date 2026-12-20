@@ -1,7 +1,30 @@
 ---
-title: Andraé Crouch
-description: American gospel singer, composer, pianist, arranger, recording artist, producer, and pastor whose work transformed contemporary gospel music.
-type: biography
+title: "Andraé Crouch"
+slug: "andrae-crouch"
+subtitle: "American gospel singer, composer, pianist, arranger, recording artist, producer, and pastor whose work transformed contemporary gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "d2d077c4-9f90-4ae1-8c55-52c301781eec"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Andraé Crouch

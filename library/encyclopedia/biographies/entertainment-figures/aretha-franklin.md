@@ -1,3 +1,33 @@
+---
+title: "Aretha Franklin"
+slug: "aretha-franklin"
+subtitle: "American singer, pianist, and songwriter whose gospel-rooted performances helped define soul music and shaped secular popular singing."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "1d56bcc6-aedc-4adc-b77d-e3621fe4dd3a"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - soul-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Aretha Franklin
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

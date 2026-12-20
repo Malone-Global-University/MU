@@ -1,9 +1,30 @@
 ---
 title: "Snooky Pryor"
-slug: snooky-pryor
-category: biographies
-subcategory: entertainment-figures
-description: "James Edward 'Snooky' Pryor (1919 or 1921–2006), Mississippi-born Chicago blues harmonica player, singer, and recording artist who helped define the amplified postwar blues sound and returned to prominence late in life."
+slug: "snooky-pryor"
+subtitle: "James Edward 'Snooky' Pryor (1919 or 1921–2006), Mississippi-born Chicago blues harmonica player, singer, and recording artist who helped define the amplified postwar blues sound and returned to prominence late in life."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "95b1151a-b91a-444d-b8b0-6c50d892f419"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Snooky Pryor

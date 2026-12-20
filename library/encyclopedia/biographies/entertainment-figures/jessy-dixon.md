@@ -1,7 +1,32 @@
 ---
-title: Jessy Dixon
-description: American gospel singer, pianist, songwriter, choir leader and minister whose work connected Chicago gospel, Paul Simon's concerts and contemporary Christian music.
-type: biography
+title: "Jessy Dixon"
+slug: "jessy-dixon"
+subtitle: "American gospel singer, pianist, songwriter, choir leader and minister whose work connected Chicago gospel, Paul Simon's concerts and contemporary Christian music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "418c2136-d493-4281-9078-6a36e9b70271"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Jessy Dixon

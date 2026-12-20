@@ -1,7 +1,31 @@
 ---
-title: Dorothy Norwood
-description: American gospel singer, songwriter, evangelist, producer and recording artist known for her gospel storytelling.
-type: biography
+title: "Dorothy Norwood"
+slug: "dorothy-norwood"
+subtitle: "American gospel singer, songwriter, evangelist, producer and recording artist known for her gospel storytelling."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3065966d-eb92-4e72-acdd-345956d405a3"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Dorothy Norwood

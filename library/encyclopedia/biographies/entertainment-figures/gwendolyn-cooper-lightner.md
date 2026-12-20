@@ -1,7 +1,31 @@
 ---
 title: "Gwendolyn Cooper Lightner"
-description: "American gospel pianist, arranger, choir director, accompanist, and educator who helped establish the Los Angeles gospel music tradition and co-founded the Voices of Hope."
-type: biography
+slug: "gwendolyn-cooper-lightner"
+subtitle: "American gospel pianist, arranger, choir director, accompanist, and educator who helped establish the Los Angeles gospel music tradition and co-founded the Voices of Hope."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "80af689d-ca1f-41f6-92e9-6ee7086c46e3"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Gwendolyn Cooper Lightner

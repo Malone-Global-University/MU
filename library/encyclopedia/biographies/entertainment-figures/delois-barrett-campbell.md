@@ -1,7 +1,30 @@
 ---
-title: Delois Barrett Campbell
-description: American gospel soprano, recording artist, longtime Roberta Martin Singer, and leading member of the Barrett Sisters (1926–2011).
-type: biography
+title: "Delois Barrett Campbell"
+slug: "delois-barrett-campbell"
+subtitle: "American gospel soprano, recording artist, longtime Roberta Martin Singer, and leading member of the Barrett Sisters (1926–2011)."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "de6cdd11-891b-411f-b8df-55625b63736c"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Delois Barrett Campbell

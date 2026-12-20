@@ -1,9 +1,32 @@
 ---
 title: "Karen Clark Sheard"
-slug: karen-clark-sheard
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, Clark Sisters member, Grammy Award winner, recording entrepreneur, and church leader."
+slug: "karen-clark-sheard"
+subtitle: "American gospel singer, songwriter, Clark Sisters member, Grammy Award winner, recording entrepreneur, and church leader."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "f024f11d-e5a2-4172-9741-babdb4807604"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+  - music-production
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Karen Clark Sheard

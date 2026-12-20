@@ -1,9 +1,32 @@
 ---
 title: "Lowell Fulson"
-slug: lowell-fulson
-category: biographies
-subcategory: entertainment-figures
-description: "Lowell Fulson (1921–1999), Oklahoma-born blues guitarist, singer, songwriter and bandleader whose Oklahoma, Oakland, Los Angeles, Checker and Kent recordings helped define West Coast blues and soul-blues."
+slug: "lowell-fulson"
+subtitle: "Lowell Fulson (1921–1999), Oklahoma-born blues guitarist, singer, songwriter and bandleader whose Oklahoma, Oakland, Los Angeles, Checker and Kent recordings helped define West Coast blues and soul-blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "2ede5237-ea6f-45bd-9c8a-07b1694f4eaa"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - soul-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Lowell Fulson

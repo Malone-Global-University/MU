@@ -1,7 +1,31 @@
 ---
-title: Archie Brownlee
-description: American gospel tenor and pioneering lead singer of the Five Blind Boys of Mississippi, whose powerful vocal style helped shape hard gospel and early soul music.
-type: biography
+title: "Archie Brownlee"
+slug: "archie-brownlee"
+subtitle: "American gospel tenor and pioneering lead singer of the Five Blind Boys of Mississippi, whose powerful vocal style helped shape hard gospel and early soul music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "8961d1da-eea5-4645-a93f-e4beeedab76e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - soul-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Archie Brownlee

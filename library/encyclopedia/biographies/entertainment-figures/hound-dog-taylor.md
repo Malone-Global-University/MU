@@ -1,9 +1,30 @@
 ---
 title: "Hound Dog Taylor"
-slug: hound-dog-taylor
-category: biographies
-subcategory: entertainment-figures
-description: "Theodore Roosevelt 'Hound Dog' Taylor (1915 or 1917–1975), Mississippi-born Chicago blues singer and slide guitarist whose HouseRockers trio and first Alligator Records album helped redefine raw electric blues."
+slug: "hound-dog-taylor"
+subtitle: "Theodore Roosevelt 'Hound Dog' Taylor (1915 or 1917–1975), Mississippi-born Chicago blues singer and slide guitarist whose HouseRockers trio and first Alligator Records album helped redefine raw electric blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "4fc5a42f-bb86-4807-ae74-dd65902c4657"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 

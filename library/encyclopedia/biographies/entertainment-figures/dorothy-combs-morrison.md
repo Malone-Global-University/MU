@@ -1,7 +1,32 @@
 ---
-title: Dorothy Combs Morrison
-description: American gospel, soul and blues vocalist, featured lead singer on the Edwin Hawkins Singers' international hit "Oh Happy Day."
-type: biography
+title: "Dorothy Combs Morrison"
+slug: "dorothy-combs-morrison"
+subtitle: "American gospel, soul and blues vocalist, featured lead singer on the Edwin Hawkins Singers' international hit \"Oh Happy Day.\""
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "9996dcd3-1599-4664-835e-5b2317e06111"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - blues
+  - soul-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Dorothy Combs Morrison

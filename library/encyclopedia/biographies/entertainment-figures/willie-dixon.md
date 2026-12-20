@@ -1,9 +1,32 @@
 ---
 title: "Willie Dixon"
-slug: willie-dixon
-category: biographies
-subcategory: entertainment-figures
-description: "Willie James Dixon (1915–1992), the Mississippi-born Chicago blues songwriter, upright bassist, singer, arranger, producer, and advocate for musicians' rights whose songs became foundational to electric blues and rock and roll."
+slug: "willie-dixon"
+subtitle: "Willie James Dixon (1915–1992), the Mississippi-born Chicago blues songwriter, upright bassist, singer, arranger, producer, and advocate for musicians' rights whose songs became foundational to electric blues and rock and roll."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "6ca6f8d6-dafc-4f4f-9edc-03b389b8cc00"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - rock-and-roll
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Willie Dixon

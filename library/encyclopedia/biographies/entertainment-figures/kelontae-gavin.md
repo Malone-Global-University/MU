@@ -1,9 +1,31 @@
 ---
 title: "Kelontae Gavin"
-slug: kelontae-gavin
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, multi-instrumentalist and worship leader whose cafeteria performance went viral in 2014 and whose recordings include The Higher Experience, The N.O.W. Experience, Testify, and At the Meeting."
+slug: "kelontae-gavin"
+subtitle: "American gospel singer, songwriter, multi-instrumentalist and worship leader whose cafeteria performance went viral in 2014 and whose recordings include The Higher Experience, The N.O.W. Experience, Testify, and At the Meeting."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0aa65004-f8e5-458b-9db8-98e91fa1c39f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Kelontae Gavin

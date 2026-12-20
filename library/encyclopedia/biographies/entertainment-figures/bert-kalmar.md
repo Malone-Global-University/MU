@@ -1,3 +1,34 @@
+---
+title: "Bert Kalmar (1884–1947)"
+slug: "bert-kalmar"
+subtitle: "American vaudeville performer, lyricist, composer, and screenwriter whose partnership with Harry Ruby bridged Tin Pan Alley, Broadway, and Hollywood."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "bfe27ed9-3be4-46e6-83cb-1e6bfa3577f5"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - vaudeville
+  - musical-theater
+  - film
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Bert Kalmar (1884–1947)
 
 

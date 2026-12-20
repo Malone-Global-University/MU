@@ -1,7 +1,31 @@
 ---
-title: Inez Andrews
-description: American gospel singer, songwriter, group leader and recording artist associated with the Caravans and the Andrewettes.
-type: biography
+title: "Inez Andrews"
+slug: "inez-andrews"
+subtitle: "American gospel singer, songwriter, group leader and recording artist associated with the Caravans and the Andrewettes."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "aeeefe7e-640a-4442-8fa2-463f8251a763"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 ## Overview

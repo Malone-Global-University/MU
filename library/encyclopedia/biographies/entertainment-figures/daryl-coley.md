@@ -1,7 +1,33 @@
 ---
-title: Daryl Coley
-description: American gospel vocalist, songwriter, keyboardist, choir director, and pastor whose jazz-inflected singing helped define contemporary gospel music.
-type: biography
+title: "Daryl Coley"
+slug: "daryl-coley"
+subtitle: "American gospel vocalist, songwriter, keyboardist, choir director, and pastor whose jazz-inflected singing helped define contemporary gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "94d7648f-7b60-4341-8238-fb32fbbafede"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - jazz
+  - songwriting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Daryl Coley

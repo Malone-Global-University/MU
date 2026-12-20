@@ -1,7 +1,33 @@
 ---
-title: BeBe Winans
-description: American gospel and R&B singer, songwriter, record producer, author, and stage performer whose work with CeCe Winans helped expand contemporary gospel music's audience.
-type: biography
+title: "BeBe Winans"
+slug: "bebe-winans"
+subtitle: "American gospel and R&B singer, songwriter, record producer, author, and stage performer whose work with CeCe Winans helped expand contemporary gospel music's audience."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "31b070ef-99c4-4652-a4d1-9397dacf97c0"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - rhythm-and-blues
+  - songwriting
+  - music-production
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # BeBe Winans

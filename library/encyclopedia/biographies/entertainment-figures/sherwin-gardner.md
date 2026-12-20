@@ -1,9 +1,31 @@
 ---
 title: "Sherwin Gardner"
-slug: sherwin-gardner
-category: biographies
-subcategory: entertainment-figures
-description: "Trinidadian gospel singer, songwriter, producer and worship leader whose recordings blend reggae, soca, dancehall, contemporary gospel and Afrobeats; known for 'I Worship You,' 'Because of You' and 'Find Me Here (Blessings Find Me).'"
+slug: "sherwin-gardner"
+subtitle: "Trinidadian gospel singer, songwriter, producer and worship leader whose recordings blend reggae, soca, dancehall, contemporary gospel and Afrobeats; known for 'I Worship You,' 'Because of You' and 'Find Me Here (Blessings Find Me).'"
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "c405d2a1-8021-4043-95ff-0022cfe319a0"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Sherwin Gardner

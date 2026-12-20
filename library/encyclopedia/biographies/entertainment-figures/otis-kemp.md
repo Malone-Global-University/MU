@@ -1,7 +1,31 @@
 ---
-title: Otis Kemp
-description: Biography of the South Florida gospel singer, songwriter, producer, and community arts organizer known for Daily Bread, Everything, Church Parking Lot, and his Miami-rooted recordings.
-type: biography
+title: "Otis Kemp"
+slug: "otis-kemp"
+subtitle: "Biography of the South Florida gospel singer, songwriter, producer, and community arts organizer known for Daily Bread, Everything, Church Parking Lot, and his Miami-rooted recordings."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "909a4bf5-a01e-4438-b199-eaad3e99ed64"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Otis Kemp

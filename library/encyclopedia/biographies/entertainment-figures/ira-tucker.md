@@ -1,7 +1,31 @@
 ---
-title: Ira Tucker
-description: American gospel singer, songwriter, performer and longtime lead vocalist of the Dixie Hummingbirds (1925–2008).
-type: biography
+title: "Ira Tucker"
+slug: "ira-tucker"
+subtitle: "American gospel singer, songwriter, performer and longtime lead vocalist of the Dixie Hummingbirds (1925–2008)."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0d8de27f-b380-4ac5-9bc0-0b8085c917bb"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 ## Overview

@@ -10,8 +10,8 @@ extension: ".html"
 ledger_id: "ENT_0001"
 uuid: "f55166b1-97f8-48dd-9c18-bf75aaa2a79a"
 status: completed
-uploaded_date: "2026-12-09"
-updated_date: "2026-12-09"
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
 
 tags:
   - african-american-history

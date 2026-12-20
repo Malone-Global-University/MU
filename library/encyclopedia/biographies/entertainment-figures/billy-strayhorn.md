@@ -1,3 +1,32 @@
+---
+title: "Billy Strayhorn (1915–1967)"
+slug: "billy-strayhorn"
+subtitle: "American jazz composer, pianist, arranger, and lyricist whose long partnership with Duke Ellington produced enduring works of orchestral jazz."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "91bcae35-8c4b-49e9-8f1f-2e5acf28be0f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Billy Strayhorn (1915–1967)
 
 **MGU Encyclopedia — Biographies — Entertainment Figures**

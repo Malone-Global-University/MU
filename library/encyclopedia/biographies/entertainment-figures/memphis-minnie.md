@@ -1,9 +1,31 @@
 ---
 title: "Memphis Minnie"
-slug: memphis-minnie
-category: biographies
-subcategory: entertainment-figures
-description: "American blues guitarist, singer, songwriter, and bandleader whose long recording career connected Mississippi country blues, Memphis street performance, and electrified Chicago blues."
+slug: "memphis-minnie"
+subtitle: "American blues guitarist, singer, songwriter, and bandleader whose long recording career connected Mississippi country blues, Memphis street performance, and electrified Chicago blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "bea58855-225f-45e0-bd12-1d899213c4d4"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Memphis Minnie

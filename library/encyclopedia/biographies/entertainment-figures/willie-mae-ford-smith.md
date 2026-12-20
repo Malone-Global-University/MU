@@ -1,7 +1,31 @@
 ---
-title: Willie Mae Ford Smith
-description: American gospel singer, evangelist, minister, and vocal educator who helped develop traditional African American gospel solo performance and founded the Soloists' Bureau of the National Convention of Gospel Choirs and Choruses.
-type: biography
+title: "Willie Mae Ford Smith"
+slug: "willie-mae-ford-smith"
+subtitle: "American gospel singer, evangelist, minister, and vocal educator who helped develop traditional African American gospel solo performance and founded the Soloists' Bureau of the National Convention of Gospel Choirs and Choruses."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "a7e3a8d2-4fc7-4564-83b9-dff0b2f0b66e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Willie Mae Ford Smith

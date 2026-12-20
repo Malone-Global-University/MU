@@ -1,7 +1,30 @@
 ---
-title: Sallie Martin
-description: American gospel singer, choir organizer, music publisher, and entrepreneur who helped establish the national gospel music movement and co-founded the Martin and Morris Music Company.
-type: biography
+title: "Sallie Martin"
+slug: "sallie-martin"
+subtitle: "American gospel singer, choir organizer, music publisher, and entrepreneur who helped establish the national gospel music movement and co-founded the Martin and Morris Music Company."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "5b418bed-c335-4395-8a18-c591549da76b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Sallie Martin

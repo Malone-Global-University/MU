@@ -1,3 +1,33 @@
+---
+title: "Otis Redding"
+slug: "otis-redding"
+subtitle: "American singer, songwriter, and recording entrepreneur whose expressive vocal style helped define Southern soul music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "321be8b8-8344-4f05-befb-0ffff13ae080"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - soul-music
+  - songwriting
+  - music-production
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Otis Redding
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

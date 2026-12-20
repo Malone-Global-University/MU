@@ -1,9 +1,30 @@
 ---
 title: "Mississippi John Hurt"
-slug: mississippi-john-hurt
-category: biographies
-subcategory: entertainment-figures
-description: "John Smith 'Mississippi John' Hurt (born in the 1890s–1966), Mississippi songster, acoustic blues singer, and fingerstyle guitarist whose 1928 OKeh recordings and 1963 rediscovery linked rural Black musical traditions with the American folk revival."
+slug: "mississippi-john-hurt"
+subtitle: "John Smith 'Mississippi John' Hurt (born in the 1890s–1966), Mississippi songster, acoustic blues singer, and fingerstyle guitarist whose 1928 OKeh recordings and 1963 rediscovery linked rural Black musical traditions with the American folk revival."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "8d230b48-2336-449c-ba01-a0a974d3de5e"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Mississippi John Hurt

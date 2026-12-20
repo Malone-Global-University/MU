@@ -1,9 +1,30 @@
 ---
 title: "Albert Collins"
-slug: albert-collins
-category: biographies
-subcategory: entertainment-figures
-description: "Albert Collins (1932–1993), Texas-born electric blues guitarist, singer and bandleader renowned as the Master of the Telecaster for his piercing fingerstyle tone, minor-key tunings, and commanding performances."
+slug: "albert-collins"
+subtitle: "Albert Collins (1932–1993), Texas-born electric blues guitarist, singer and bandleader renowned as the Master of the Telecaster for his piercing fingerstyle tone, minor-key tunings, and commanding performances."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "6d8f0116-7830-4ce7-8317-7e5732b2b744"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Albert Collins

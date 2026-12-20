@@ -1,3 +1,34 @@
+---
+title: "Nina Simone"
+slug: "nina-simone"
+subtitle: "American pianist, singer, arranger, and civil rights activist whose performances united classical technique, jazz, blues, gospel, and folk music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "c9083e23-3193-4a82-a0c2-fd06ca0f8f3f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - jazz
+  - blues
+  - civil-rights
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Nina Simone
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

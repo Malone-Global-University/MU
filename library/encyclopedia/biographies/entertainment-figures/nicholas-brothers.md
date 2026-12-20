@@ -1,3 +1,33 @@
+---
+title: "Nicholas Brothers"
+slug: "nicholas-brothers"
+subtitle: "African American dance partnership whose intricate jazz tap, acrobatics, and coordinated performances transformed stage and screen dance."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "140766aa-d412-43d9-a240-f03e0f9f34a7"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - jazz
+  - dance
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Nicholas Brothers
 
 The **Nicholas Brothers** were an African American dance partnership consisting of **Fayard Antonio Nicholas (1914–2006)** and **Harold Lloyd Nicholas (1921–2000)**. Beginning as child entertainers in Philadelphia, they developed a distinctive form of jazz tap dancing that combined intricate percussion, dramatic elevation, acrobatics, balletic line, humor, and the closely coordinated musical conversation of two performers. Their careers carried them from vaudeville and Harlem nightclubs to Broadway, Hollywood, European theaters, television, and the late twentieth-century revival of American tap dance.

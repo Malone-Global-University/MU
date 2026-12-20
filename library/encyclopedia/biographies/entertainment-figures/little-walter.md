@@ -1,9 +1,31 @@
 ---
 title: "Little Walter"
-slug: little-walter
-category: biographies
-subcategory: entertainment-figures
-description: "Marion Walter Jacobs (commonly dated 1930–1968), Louisiana-born blues harmonica innovator, singer, guitarist, songwriter, and bandleader whose amplified performances helped establish the vocabulary of modern Chicago blues."
+slug: "little-walter"
+subtitle: "Marion Walter Jacobs (commonly dated 1930–1968), Louisiana-born blues harmonica innovator, singer, guitarist, songwriter, and bandleader whose amplified performances helped establish the vocabulary of modern Chicago blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "e25b5b9f-ad68-4a8d-8fb4-873ce5a64087"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Little Walter

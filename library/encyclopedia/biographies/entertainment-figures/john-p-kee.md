@@ -1,9 +1,32 @@
 ---
 title: "John P. Kee"
-slug: john-p-kee
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, choir director, producer, and pastor known for the New Life Community Choir and influential urban gospel recordings."
+slug: "john-p-kee"
+subtitle: "American gospel singer, songwriter, choir director, producer, and pastor known for the New Life Community Choir and influential urban gospel recordings."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "608d7063-9753-473b-ba6c-9c94174a05ce"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+  - choir-direction
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # John P. Kee

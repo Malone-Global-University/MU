@@ -1,7 +1,31 @@
 ---
 title: "Kenneth Morris"
-description: "American gospel composer, pianist, organist, arranger, educator, and co-founder of Martin and Morris Music Studio, whose publishing enterprise and keyboard innovations helped shape African American gospel music."
-type: biography
+slug: "kenneth-morris"
+subtitle: "American gospel composer, pianist, organist, arranger, educator, and co-founder of Martin and Morris Music Studio, whose publishing enterprise and keyboard innovations helped shape African American gospel music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "2c315c0b-a628-4909-8bb8-471372a9b9f5"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - african-american-history
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Kenneth Morris

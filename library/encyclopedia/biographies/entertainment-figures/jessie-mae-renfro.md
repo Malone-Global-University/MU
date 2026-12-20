@@ -1,7 +1,30 @@
 ---
 title: "Jessie Mae Renfro"
-description: "Biography of Jessie Mae Renfro Sapp, an American gospel singer, recording artist, evangelist, and church music director associated with Peacock Records and Oklahoma's Church of God in Christ tradition."
-type: biography
+slug: "jessie-mae-renfro"
+subtitle: "Biography of Jessie Mae Renfro Sapp, an American gospel singer, recording artist, evangelist, and church music director associated with Peacock Records and Oklahoma's Church of God in Christ tradition."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "2db770a8-b804-4d6f-a72f-bd99e935f909"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Jessie Mae Renfro

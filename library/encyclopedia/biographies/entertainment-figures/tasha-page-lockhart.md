@@ -1,7 +1,31 @@
 ---
-title: Tasha Page-Lockhart
-description: Biography of the Detroit-born gospel vocalist, songwriter, author, and Sunday Best champion whose career extends from Witness to contemporary gospel recordings and independent music production.
-type: biography
+title: "Tasha Page-Lockhart"
+slug: "tasha-page-lockhart"
+subtitle: "Biography of the Detroit-born gospel vocalist, songwriter, author, and Sunday Best champion whose career extends from Witness to contemporary gospel recordings and independent music production."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "4172223b-8305-4138-a4cc-d7738e0d149b"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 ## Overview

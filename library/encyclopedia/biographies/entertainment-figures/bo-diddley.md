@@ -1,3 +1,33 @@
+---
+title: "Bo Diddley"
+slug: "bo-diddley"
+subtitle: "American singer, guitarist, and songwriter whose distinctive rhythms and electric blues techniques helped establish rock and roll."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "7dfd0fdd-1274-4df2-92b8-e388cba3cd2f"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - rock-and-roll
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Bo Diddley
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

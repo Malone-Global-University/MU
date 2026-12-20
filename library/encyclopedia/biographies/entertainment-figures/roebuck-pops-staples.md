@@ -1,7 +1,33 @@
 ---
-title: Roebuck "Pops" Staples
-description: American gospel and blues guitarist, singer, songwriter, civil rights-era performer, and founder of the Staple Singers.
-type: biography
+title: "Roebuck \"Pops\" Staples"
+slug: "roebuck-pops-staples"
+subtitle: "American gospel and blues guitarist, singer, songwriter, civil rights-era performer, and founder of the Staple Singers."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "2b547349-8f09-490b-a55b-c41a429982f5"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - blues
+  - songwriting
+  - civil-rights
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Roebuck “Pops” Staples

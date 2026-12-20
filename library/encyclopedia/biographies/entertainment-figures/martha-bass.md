@@ -1,7 +1,30 @@
 ---
-title: Martha Bass
-description: American gospel contralto, former member of the Ward Singers, Checker Records recording artist, and matriarch of the musical family of Fontella Bass and David Peaston.
-type: biography
+title: "Martha Bass"
+slug: "martha-bass"
+subtitle: "American gospel contralto, former member of the Ward Singers, Checker Records recording artist, and matriarch of the musical family of Fontella Bass and David Peaston."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0b05a202-691d-491f-9a67-9833ebb0e475"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Martha Bass

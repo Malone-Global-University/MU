@@ -1,9 +1,30 @@
 ---
 title: "Junior Wells"
-slug: junior-wells
-category: biographies
-subcategory: entertainment-figures
-description: "Amos Blackmore, known as Junior Wells (1934–1998), Memphis-born Chicago blues harmonica player, singer, bandleader, and longtime Buddy Guy collaborator whose recordings include Messin' with the Kid and Hoodoo Man Blues."
+slug: "junior-wells"
+subtitle: "Amos Blackmore, known as Junior Wells (1934–1998), Memphis-born Chicago blues harmonica player, singer, bandleader, and longtime Buddy Guy collaborator whose recordings include Messin' with the Kid and Hoodoo Man Blues."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "8dcaa34a-48fa-4316-88ed-1089cf24a866"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Junior Wells

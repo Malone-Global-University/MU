@@ -1,9 +1,31 @@
 ---
 title: "Willie Neal Johnson"
-slug: willie-neal-johnson
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, quartet leader, and recording artist known as the Country Boy, whose work with the Gospel Keynotes connected blues-inflected Black gospel quartet singing with choir collaborations and contemporary gospel audiences."
+slug: "willie-neal-johnson"
+subtitle: "American gospel singer, quartet leader, and recording artist known as the Country Boy, whose work with the Gospel Keynotes connected blues-inflected Black gospel quartet singing with choir collaborations and contemporary gospel audiences."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "4e7c4d4c-3645-4d4c-8b8e-d8d1e4f0c8c5"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Willie Neal Johnson

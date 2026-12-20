@@ -1,3 +1,35 @@
+---
+title: "Helen Kane"
+slug: "helen-kane"
+subtitle: "American vaudeville singer, musical-comedy actress, and early sound-film performer known for her distinctive vocal inflections and Jazz Age repertoire."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "500737af-cef5-40bd-a54c-1adc76435784"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+  - vaudeville
+  - musical-theater
+  - film
+  - comedy
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Helen Kane
 
 **Helen Kane** (August 4, 1904 – September 26, 1966) was an American vaudeville performer, popular singer, musical-comedy actress and early sound-film star. Known professionally as the “Boop-Boop-a-Doop Girl,” she achieved national prominence during the closing years of the Jazz Age through a distinctive combination of childlike vocal inflection, rhythmic nonsense syllables, romantic comedy and exaggerated facial expression. Her signature number, *I Wanna Be Loved by You*, introduced in the Broadway musical *Good Boy* in 1928, became one of the enduring musical associations of the Roaring Twenties.

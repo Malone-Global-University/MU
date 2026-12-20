@@ -1,3 +1,31 @@
+---
+title: "Fats Waller"
+slug: "fats-waller"
+subtitle: "American jazz pianist, organist, composer, and entertainer whose Harlem stride technique and comic performance style shaped swing-era popular music."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "d3c331e7-e0d1-4c08-a81c-b2c1d45f8ea6"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
+---
 # Fats Waller
 
 **Malone Global University | MGU Encyclopedia | Entertainment Figures**

@@ -1,9 +1,31 @@
 ---
 title: "Matt 'Guitar' Murphy"
-slug: matt-guitar-murphy
-category: biographies
-subcategory: entertainment-figures
-description: "Matthew Tyler 'Guitar' Murphy (1929–2018), Mississippi-born electric blues guitarist whose work with Memphis Slim, Chicago recording artists, James Cotton, and the Blues Brothers united blues precision with jazz-inflected improvisation."
+slug: "matt-guitar-murphy"
+subtitle: "Matthew Tyler 'Guitar' Murphy (1929–2018), Mississippi-born electric blues guitarist whose work with Memphis Slim, Chicago recording artists, James Cotton, and the Blues Brothers united blues precision with jazz-inflected improvisation."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "6ea30ec5-541e-4305-8702-a237e34e01e9"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - jazz
+  - blues
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Matt “Guitar” Murphy

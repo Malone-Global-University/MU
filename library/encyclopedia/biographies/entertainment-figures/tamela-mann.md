@@ -1,9 +1,31 @@
 ---
 title: "Tamela Mann"
-slug: tamela-mann
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel singer, songwriter, actress, producer, and entrepreneur known for Take Me to the King, God Provides, the album Best Days, and her roles in Tyler Perry's stage and screen productions."
+slug: "tamela-mann"
+subtitle: "American gospel singer, songwriter, actress, producer, and entrepreneur known for Take Me to the King, God Provides, the album Best Days, and her roles in Tyler Perry's stage and screen productions."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "c54c0f79-8974-4ad1-93ef-01a60a3cdc56"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 ## Overview

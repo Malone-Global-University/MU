@@ -1,9 +1,31 @@
 ---
 title: "Naomi Raine"
-slug: naomi-raine
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel and contemporary worship singer, songwriter, guitarist, and record-label founder, known for Maverick City Music, 'Jireh,' her solo albums Journey and Cover the Earth, and ReFraine Records."
+slug: "naomi-raine"
+subtitle: "American gospel and contemporary worship singer, songwriter, guitarist, and record-label founder, known for Maverick City Music, 'Jireh,' her solo albums Journey and Cover the Earth, and ReFraine Records."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "3e98eea9-124f-4f41-aee7-8289eb4c985a"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Naomi Raine

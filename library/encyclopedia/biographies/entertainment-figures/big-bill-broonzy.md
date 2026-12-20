@@ -1,9 +1,31 @@
 ---
 title: "Big Bill Broonzy"
-slug: big-bill-broonzy
-category: biographies
-subcategory: entertainment-figures
-description: "American blues singer, guitarist, songwriter, bandleader, and cultural intermediary whose prolific Chicago recordings, Carnegie Hall appearance, antiracist songs, and European tours linked rural blues, urban ensemble blues, and the folk revival."
+slug: "big-bill-broonzy"
+subtitle: "American blues singer, guitarist, songwriter, bandleader, and cultural intermediary whose prolific Chicago recordings, Carnegie Hall appearance, antiracist songs, and European tours linked rural blues, urban ensemble blues, and the folk revival."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "d916fa82-a718-488f-8b7e-edd5e85a7696"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - blues
+  - songwriting
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Big Bill Broonzy

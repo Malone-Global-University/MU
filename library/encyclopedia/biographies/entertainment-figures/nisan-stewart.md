@@ -1,9 +1,33 @@
 ---
 title: "Nisan Stewart"
-slug: nisan-stewart
-category: biographies
-subcategory: entertainment-figures
-description: "American gospel musician, drummer, songwriter, record producer, founder of the Soul Seekers, and pastor."
+slug: "nisan-stewart"
+subtitle: "American gospel musician, drummer, songwriter, record producer, founder of the Soul Seekers, and pastor."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "a0d2e002-93bf-46da-8391-909d1bbbc170"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - entertainment-figures
+  - gospel-music
+  - soul-music
+  - songwriting
+  - music-production
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-08"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: null
+last_edited_date: null
 ---
 
 # Nisan Stewart
