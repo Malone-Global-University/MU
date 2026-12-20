@@ -6,11 +6,8 @@ subcategory: entertainment-figures
 description: "Chester Arthur Burnett (1910–1976), the Mississippi-born blues singer, harmonica player, guitarist, and bandleader whose extraordinary voice and Chess recordings helped establish postwar Chicago electric blues."
 ---
 
-# Howlin' Wolf
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Chester Arthur Burnett** (**June 10, 1910 – January 10, 1976**), professionally known as **Howlin' Wolf**, was an American blues singer, harmonica player, guitarist, songwriter, and bandleader. From the Mississippi Delta to the clubs and recording studios of Chicago, he developed a musical identity instantly recognizable by its enormous vocal force, unexpected falsetto cries, rolling riffs, and combination of rural blues phrasing with the power of an amplified band. His recordings for **Chess Records**, especially **“Moanin' at Midnight,” “How Many More Years,” “Smokestack Lightnin',” “Spoonful,” “The Red Rooster,” “Back Door Man,”** and **“Killing Floor,”** became central to the language of electric blues and exerted a considerable influence on rock music. [1–7]
 

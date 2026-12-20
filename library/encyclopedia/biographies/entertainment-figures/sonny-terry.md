@@ -6,11 +6,7 @@ subcategory: entertainment-figures
 description: "Saunders or Sanders Terrell (1911–1986), influential American Piedmont blues harmonica virtuoso and singer whose vocal whoops, animal-call effects, and long collaboration with Brownie McGhee connected Southern blues to national and international folk audiences."
 ---
 
-# Sonny Terry
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Sonny Terry** (generally dated **October 24, 1911 – March 11 or 12, 1986**), commonly identified in historical sources as **Saunders or Sanders Terrell**, was an American blues harmonica player, singer, recording artist, and performer whose command of sound made him one of the most distinctive figures in twentieth-century American vernacular music. Terry brought the harmonica into dialogue with the human voice, using fast repeated notes, bent pitches, hand-controlled timbres, imitations of trains and animals, and high vocal whoops that could seem to emerge from the instrument itself. His performances linked the street and dance traditions of the Carolina Piedmont with concert halls, Broadway stages, folk music recording companies, international festivals, and mass-media soundtracks. [1–5]
 

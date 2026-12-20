@@ -4,7 +4,7 @@ description: American gospel singer, songwriter, group leader and recording arti
 type: biography
 ---
 
-# Inez Andrews
+## Overview
 
 **Inez McConico** (April 14, 1929 – December 19, 2012), professionally known as **Inez Andrews**, was an American gospel singer, songwriter, group leader, and recording artist. A prominent figure in the golden age of African American gospel music, Andrews achieved national recognition as a member of the Caravans, the Chicago-based ensemble led by Albertina Walker. Her dramatic interpretation of the traditional spiritual “Mary Don't You Weep,” recorded in December 1958 and released in early 1959, became one of the group's best-known recordings and established her reputation as an unusually expressive gospel vocalist.
 

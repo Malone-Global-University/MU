@@ -4,7 +4,7 @@ description: Biography of the Detroit-born gospel vocalist, songwriter, author, 
 type: biography
 ---
 
-# Tasha Page-Lockhart
+## Overview
 
 **Tasha Page-Lockhart** is an American gospel singer, songwriter, recording artist, author, and performer whose national breakthrough came when she won the sixth season of BET's televised gospel competition *Sunday Best* in 2013. Raised in Detroit in a musical family that included gospel vocalist **Lisa Page Brooks**, her mother, and **Michael A. Brooks**, her stepfather and a founder of Commissioned, Page-Lockhart gained experience in vocal performance before establishing a solo recording career. Her work combines a forceful, improvisatory gospel vocal style with the rhythmic language of contemporary R&B, testimony-centered writing, and the performance conventions of African American church music. [1–5]
 

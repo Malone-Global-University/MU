@@ -6,9 +6,7 @@ subcategory: entertainment-figures
 description: "American blues guitarist, singer, songwriter, and bandleader whose amplified single-note solos, swing-based arrangements, and stagecraft helped establish the vocabulary of modern electric blues."
 ---
 
-# T-Bone Walker
-
-**Malone Global University | MGU Encyclopedia | Biographies**
+## Overview
 
 ## 1. Overview
 

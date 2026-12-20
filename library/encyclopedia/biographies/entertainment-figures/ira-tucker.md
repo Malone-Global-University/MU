@@ -4,7 +4,7 @@ description: American gospel singer, songwriter, performer and longtime lead voc
 type: biography
 ---
 
-# Ira Tucker
+## Overview
 
 **Ira B. Tucker Sr.** (May 17, 1925 – June 24, 2008), professionally known as **Ira Tucker**, was an American gospel singer, songwriter, arranger and stage performer who spent approximately seven decades with the **Dixie Hummingbirds**, one of the most influential African American gospel vocal groups. Born in Spartanburg, South Carolina, Tucker joined the ensemble as a teenager in the late 1930s and developed from a young singer into its celebrated lead vocalist and, eventually, a principal custodian of its repertoire and public identity. His emotionally charged vocal delivery, mastery of shifting registers, and physically expressive performances helped reshape the conventions of quartet gospel singing. [1–4]
 

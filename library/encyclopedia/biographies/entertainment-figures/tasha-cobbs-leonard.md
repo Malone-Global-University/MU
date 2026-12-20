@@ -6,11 +6,7 @@ subcategory: entertainment-figures
 description: "American gospel singer, songwriter, worship leader, pastor, author, and recording artist whose career includes Break Every Chain, For Your Glory, TASHA, and TASHA Unscripted."
 ---
 
-# Tasha Cobbs Leonard
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Tasha Cobbs Leonard** (born **Natasha Tameika Cobbs**, July 7, 1981) is an American gospel singer, songwriter, worship leader, pastor, author, and recording artist whose work has shaped contemporary African American gospel and the broader international praise-and-worship repertoire. Raised in Jesup, Georgia, in a pastor's household, she developed her public voice in local church worship before moving to Atlanta in 2006. Her independent recording *Smile* (2010) preceded the commercial breakthrough of ***Grace*** (2013), which included her influential interpretation of **“Break Every Chain.”** Subsequent recordings such as “For Your Glory,” “Fill Me Up,” “Put a Praise on It,” “You Know My Name,” and “This Is a Move” demonstrated a powerful lead voice combined with highly participatory live arrangements. [1–5]
 

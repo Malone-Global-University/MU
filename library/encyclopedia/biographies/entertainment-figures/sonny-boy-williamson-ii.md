@@ -6,11 +6,8 @@ subcategory: entertainment-figures
 description: "Sonny Boy Williamson II (Aleck 'Rice' Miller; probably c. 1912–1965), Mississippi-born blues singer, songwriter and harmonica virtuoso whose King Biscuit Time broadcasts, Trumpet and Checker recordings, and European performances shaped modern blues."
 ---
 
-# Sonny Boy Williamson II
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Sonny Boy Williamson II** (probably born **circa 1912**, died **May 25, 1965**), most often identified as **Aleck or Alex “Rice” Miller**, was an American blues harmonica player, singer, songwriter and broadcaster who became one of the Mississippi Delta's most influential musicians. His career connected itinerant rural performance, live commercial radio in **Helena, Arkansas**, independent recordings in **Jackson, Mississippi**, and the postwar Chicago blues record industry. He was a major personality on **KFFA's *King Biscuit Time*** beginning in 1941 and subsequently recorded for **Trumpet Records** and the **Chess/Checker** organization. His best-known performances include **“Eyesight to the Blind,” “Nine Below Zero,” “Mighty Long Time,” “Don't Start Me Talkin',” “Keep It to Yourself,” “Your Funeral and My Trial,” “Fattening Frogs for Snakes,” “Help Me,”** and **“Bring It On Home.”** [1–8]
 

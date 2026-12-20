@@ -9,6 +9,9 @@ category: "entertainment-figures"
 extension: ".html"
 ledger_id: "ENT_0001"
 uuid: "f55166b1-97f8-48dd-9c18-bf75aaa2a79a"
+status: completed
+uploaded_date: "2026-12-09"
+updated_date: "2026-12-09"
 
 tags:
   - african-american-history
@@ -399,8 +402,8 @@ Those questions call for additional business records, contemporary reporting, co
 
 ## Related Articles
 
-- [The Cotton Club](../../art/music/music-history/cotton-club.html) — The Harlem nightclub scene in which many of Bricktop’s contemporaries worked.
-- [The Origins of Betty Boop](../../art/film-and-media/film-history/origins-of-betty-boop.html) — Popular entertainment and performance culture during the Jazz Age.
+- [The Cotton Club](../../art/music/history/cotton-club.html) — The Harlem nightclub scene in which many of Bricktop’s contemporaries worked.
+- [The Origins of Betty Boop](../../art/film-and-media/history/origins-of-betty-boop.html) — Popular entertainment and performance culture during the Jazz Age.
 
 ## Related People
 

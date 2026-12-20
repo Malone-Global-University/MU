@@ -4,7 +4,7 @@ description: Biography of American gospel vocalist, songwriter, recording artist
 type: biography
 ---
 
-# Ted Winn
+## Overview
 
 **Ted Winn** is an American gospel singer, songwriter, recording artist, and music-publishing entrepreneur whose career connects the choir traditions of Memphis with modern urban contemporary gospel. He first gained national recognition as one half of **Ted & Sheri**, his recording partnership with Sheri Jones-Moffett. Their debut album, *The Healing Starts Right There* (2001), brought them two Stellar Gospel Music Awards, while their second album, *Celebrate* (2004), expanded their reach in gospel radio and concert performance. The duo's distinctive mixture of tightly coordinated vocals, gospel improvisation, contemporary arrangement, and older sacred material helped establish them as a recognizable partnership during the early twenty-first century. [1–4]
 

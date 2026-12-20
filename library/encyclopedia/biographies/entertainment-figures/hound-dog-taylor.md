@@ -6,11 +6,9 @@ subcategory: entertainment-figures
 description: "Theodore Roosevelt 'Hound Dog' Taylor (1915 or 1917–1975), Mississippi-born Chicago blues singer and slide guitarist whose HouseRockers trio and first Alligator Records album helped redefine raw electric blues."
 ---
 
-# Hound Dog Taylor
 
-**Malone Global University | MGU Encyclopedia | Biographies**
 
-## 1. Overview
+## Overview
 
 **Theodore Roosevelt “Hound Dog” Taylor** (**April 12, 1915 or 1917 – December 17, 1975**) was an American blues singer, electric slide guitarist, songwriter, and bandleader whose exuberant, rough-edged performances became a central example of Chicago's postwar tavern blues. Born in **Natchez, Mississippi**, and raised in the Mississippi Delta, he worked in agriculture and other occupations before building a career on Chicago's South and West Sides. The compact ensemble identified with his mature sound—Taylor on lead slide guitar and vocals, **Brewer Phillips** on second guitar, and **Ted Harvey** on drums—played insistent shuffles, amplified boogies, instrumentals, and slow blues without the conventional electric bass that anchored many Chicago ensembles. Taylor's first widely distributed album, ***Hound Dog Taylor and the HouseRockers* (1971)**, was also the inaugural release of **Alligator Records**, the label Bruce Iglauer established in large part because he believed the band deserved to be recorded. [1–5]
 

@@ -6,11 +6,7 @@ subcategory: entertainment-figures
 description: "American gospel singer, songwriter, actress, producer, and entrepreneur known for Take Me to the King, God Provides, the album Best Days, and her roles in Tyler Perry's stage and screen productions."
 ---
 
-# Tamela Mann
-
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **Tamela Mann** (born **Tamela Jean Johnson**, reportedly June 9, 1966) is an American gospel singer, songwriter, record producer, actress, author, and entertainment entrepreneur whose career connects the late-twentieth-century gospel-choir revival with twenty-first-century recording, musical theater, television, and independent media production. Raised in **Fort Worth, Texas**, and recognized for a commanding, flexible soprano voice, she emerged professionally as a member of **Kirk Franklin and the Family** before recording under her own name. Her signature songs include **“Take Me to the King,” “I Can Only Imagine,” “God Provides,” “Change Me,” “Touch from You,”** and **“Working for Me.”** Her prominent recording projects include *Best Days* (2012), *One Way* (2016), *Overcomer* (2021), and *Live Breathe Fight* (2024). [1–6]
 

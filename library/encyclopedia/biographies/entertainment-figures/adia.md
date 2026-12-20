@@ -1,15 +1,38 @@
 ---
 title: "ADIA"
 slug: "adia"
-category: "Biographies"
-subcategory: "Entertainment Figures"
-subject_area: "Gospel Music"
-biography_type: "Christian R&B singer, songwriter, recording artist, and vocal arranger"
-status: "encyclopedia draft — source reviewed"
-last_reviewed: "2026-11-30"
+subtitle: "American gospel and Christian R&B singer, songwriter, recording artist, and vocal arranger."
+
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "entertainment-figures"
+extension: ".html"
+ledger_id: null
+uuid: "0e1cd9ca-b556-487d-832f-db9e99daded6"
+status: completed
+uploaded_date: null
+updated_date: null
+
+tags:
+  - gospel-music
+  - christian-rnb
+  - contemporary-christian-music
+  - songwriting
+  - vocal-arrangement
+  - stellar-awards
+  - african-american-music
+
+written_by: "Unrecorded"
+written_date: null
+
+reviewed_by: "Unrecorded"
+reviewed_date: "2026-11-30"
+
+last_edited_by: null
+last_edited_date: null
 ---
 
-# ADIA
+## Overview
 
 **Destiny Adia Andrews**, professionally known as **ADIA** or **Adia**, is an American gospel and Christian rhythm-and-blues (R&B) singer, songwriter, recording artist, and vocal arranger associated with northern Alabama and the contemporary gospel recording industry. Her career has developed across several phases: an early connection to the soundtrack of Deitrick Haddon's film *A Beautiful Soul* (2012); the Xist Music/Malaco album *Behind Enemy Lines* (2014); independent releases including *Frontline* (2020) and *Hold It All Together* (2022); and the breakthrough recording “On the Way,” originally released in 2024. Her approach places explicitly Christian themes within vocal and production conventions associated with contemporary R&B, hip-hop, and gospel worship. [1–7]
 

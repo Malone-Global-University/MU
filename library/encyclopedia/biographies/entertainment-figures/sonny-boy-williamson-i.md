@@ -6,11 +6,8 @@ subcategory: entertainment-figures
 description: "John Lee Curtis 'Sonny Boy' Williamson (1914–1948), Tennessee-born blues harmonica player, singer, and songwriter whose Bluebird recordings established a model for harmonica-led urban blues."
 ---
 
-# Sonny Boy Williamson I
 
-**Malone Global University | MGU Encyclopedia | Biographies**
-
-## 1. Overview
+## Overview
 
 **John Lee Curtis Williamson** (**March 30, 1914 – June 1, 1948**), professionally known as **Sonny Boy Williamson**, was an American blues harmonica player, singer, songwriter, and recording artist who helped establish the harmonica as a commanding lead voice in commercial urban blues. Born in **Madison County, Tennessee**, near Jackson, he grew up in a musical world where church singing, country blues, informal dance entertainment, and the itinerant careers of working musicians intersected. He traveled through Tennessee and adjoining states before finding opportunities in the blues recording network centered increasingly on **Chicago**. His debut Bluebird session on **May 5, 1937**, held at the **Leland Hotel in Aurora, Illinois**, produced the influential **“Good Morning, School Girl,” “Sugar Mama Blues,”** and **“Blue Bird Blues.”** The records helped make a singer who also played harmonica a viable bandleader and principal commercial artist rather than merely an instrumental accompanist. [1–6]
 

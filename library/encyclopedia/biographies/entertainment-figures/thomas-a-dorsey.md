@@ -4,7 +4,7 @@ description: Biography of Thomas Andrew Dorsey, the African American blues piani
 type: biography
 ---
 
-# Thomas A. Dorsey
+## Overview
 
 **Thomas Andrew Dorsey** (July 1, 1899 – January 23, 1993), professionally known during his blues career as **Georgia Tom**, was an American pianist, singer, composer, arranger, music publisher, choir director, and Christian evangelist. Widely recognized as the father of modern gospel music, Dorsey helped transform African American religious music into a nationally organized tradition of composition, performance, education, and publication. His most enduring gospel compositions include “Take My Hand, Precious Lord” and “There'll Be Peace in the Valley for Me.”
 
