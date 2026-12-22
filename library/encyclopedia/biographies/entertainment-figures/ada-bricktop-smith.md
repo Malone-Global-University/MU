@@ -356,7 +356,7 @@ Smith died in New York City in early 1984 at the age of eighty-nine. Contemporar
 
 In 2013 she was inducted into the West Virginia Music Hall of Fame, recognizing the international achievements of an entertainer whose life began in that state. [[22](#ref-22)]
 
-## Significance and Legacy
+## Historical Significance and Legacy
 
 Smith's importance can be assessed in several related dimensions. As a performer, she transmitted traditions of American variety entertainment into international cabaret culture. As an entrepreneur, she developed a recognizable hospitality business across multiple countries. As a professional intermediary, she helped connect musicians to opportunities, patrons, and audiences. As a historical witness, she preserved recollections of entertainment networks that are difficult to reconstruct from recordings alone.
 

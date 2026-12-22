@@ -1,10 +1,37 @@
 ---
 title: "Babe Ruth"
-description: "American baseball pitcher and outfielder George Herman Ruth, whose record-setting power hitting, championship career, and celebrity transformed professional baseball during the twentieth century."
-type: biography
----
+slug: "babe-ruth"
+subtitle: "American baseball pitcher and outfielder George Herman Ruth, whose record-setting power hitting, championship career, and celebrity transformed professional baseball during the twentieth century."
 
-# Babe Ruth
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "athletes"
+contract_type: "biographies-athletes"
+extension: ".html"
+ledger_id: ATH_0005
+uuid: "80077878-2ba2-46e9-be4f-73ae59ff6276"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - baseball
+  - major-league-baseball
+  - sports-history
+  - new-york-yankees
+  - boston-red-sox
+  - power-hitting
+  - american-popular-culture
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-12-03"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
+---
 
 ## Overview
 
@@ -18,7 +45,7 @@ His celebrity extended beyond ballparks. Newspapers, promotional appearances, mo
 
 Ruth's achievements occurred within a professional system that excluded Black players from the American and National leagues. Understanding that institutional context is essential to interpreting comparisons across generations. His career remains a foundational subject in the history of baseball, athletic labor, popular culture, and the development of American mass-market spectator sport.
 
-## Biographical Information
+## Biographical Profile
 
 | Field | Information |
 |---|---|

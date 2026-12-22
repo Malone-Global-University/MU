@@ -1,10 +1,37 @@
 ---
-title: Gottfried Wilhelm Leibniz
-description: German philosopher, mathematician, logician and polymath whose rationalist system developed the principle of sufficient reason, complete concepts, monadology, pre-established harmony and independent methods of calculus.
-type: biography
+title: "Gottfried Wilhelm Leibniz"
+slug: gottfried-wilhelm-leibniz
+subtitle: "German philosopher, mathematician, logician and polymath whose rationalist system developed the principle of sufficient reason, complete concepts, monadology, pre-established harmony and independent methods of calculus."
+uuid: "c84e2a17-5f93-4d68-a721-9b36e0c45f82"
+contract_type: biographies-mathematicians
+layout: sidebar
+directory: encyclopedia
+subdirectory: biographies
+category: mathematical-figures
+extension: ".html"
+status: completed
+uploaded_date: null
+updated_date: null
+tags:
+  - mathematics
+  - philosophy
+  - calculus
+  - mathematical-logic
+  - binary-arithmetic
+  - rationalism
+  - monadology
+  - mathematical-figures
+  - german-mathematicians
+written_by: "ChatGPT-6.2"
+written_date: "2026-12-21"
+
+reviewed_by: null
+reviewed_date: null
+last_edited_by: null
+last_edited_date: null
 ---
 
-# Gottfried Wilhelm Leibniz
+## Overview
 
 **Gottfried Wilhelm Leibniz** (July 1, 1646 – November 14, 1716), sometimes Latinized as **Godefridus Guilielmus Leibnitius**, was a German philosopher, mathematician, logician, jurist, historian, diplomat and scientific organizer. One of the most ambitious intellectual figures of early modern Europe, he argued that reality is intelligible through reason, that every fact has an adequate explanation, and that the ultimate constituents of created reality are indivisible, active units later known as *monads*. His contributions to metaphysics, epistemology and philosophical theology were accompanied by fundamental mathematical achievements, especially the independent development of differential and integral calculus and a notation that became central to its subsequent use. He also explored binary arithmetic, mechanical calculation, the formal organization of knowledge and the establishment of scientific academies.
 
@@ -12,7 +39,7 @@ Leibniz's philosophy addressed a series of interconnected questions: What makes 
 
 Leibniz's career unfolded within a Europe transformed by the Thirty Years' War, confessional disagreement, the Scientific Revolution, expanding scholarly correspondence and competition among courts and academies. He spent significant periods working for the courts of Mainz and Hanover, frequently applying philosophical and mathematical knowledge to legal reform, engineering, historical research, diplomacy and religious reconciliation. His mature work drew on Aristotle and scholasticism as well as on Descartes, Hobbes, Spinoza, Locke and the emerging mathematical sciences. Subsequent philosophers—including Christian Wolff, Émilie du Châtelet, Immanuel Kant and Bertrand Russell—read him in very different ways. Leibniz is therefore best understood neither as an isolated inventor of abstract principles nor as the author of a completely uniform doctrine, but as a thinker whose lifelong effort to reconcile logic, nature, individuality and divine wisdom generated enduring philosophical problems. [1–8]
 
-## Biographical information
+## Biographical Profile
 
 | Category | Details |
 |---|---|

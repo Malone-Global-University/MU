@@ -1,5 +1,38 @@
-# Jack Johnson (1878–1946)
+---
+title: "Jack Johnson (1878–1946)"
+slug: "jack-johnson"
+subtitle: "American professional boxer, entertainer, nightclub proprietor, and inventor who became the first African American world heavyweight boxing champion and challenged racial barriers in American sport."
 
+directory: "encyclopedia"
+subdirectory: "biographies"
+category: "athletes"
+extension: ".html"
+ledger_id: ATH_0001
+uuid: "fdcef351-03dc-4d7b-8a51-cd3622267b59"
+status: completed
+uploaded_date: "2026-12-20"
+updated_date: "2026-12-20"
+
+tags:
+  - boxing
+  - heavyweight-boxing
+  - african-american-history
+  - sports-history
+  - civil-rights
+  - nightclub-entrepreneurship
+  - harlem-renaissance
+
+written_by: "ChatGPT Sol-6.0"
+written_date: "2026-11-28"
+
+reviewed_by: null
+reviewed_date: null
+
+last_edited_by: "Joseph Malone"
+last_edited_date: "2026-12-20"
+---
+
+## Overview
 
 John Arthur “Jack” Johnson, also identified in biographical sources as Arthur John Johnson (March 31, 1878 – June 10, 1946), was an American professional boxer, entertainer, nightclub proprietor and inventor. Known as the Galveston Giant, he became the first African American world heavyweight boxing champion by defeating Tommy Burns in Sydney, Australia, on December 26, 1908. He held the championship until his defeat by Jess Willard in Havana, Cuba, on April 5, 1915.
 
@@ -7,7 +40,7 @@ Johnson's importance extended beyond competitive sport. His career exposed the r
 
 His activities in Chicago and Harlem also placed him within the history of American nightlife. Club Deluxe, an establishment associated with Johnson in the early 1920s, became the predecessor of the Cotton Club, connecting the history of the heavyweight championship to the entertainment institutions of the Harlem Renaissance. [1–6, 28, 29]
 
-## Biographical profile
+## Biographical Profile
 
 | Field | Information |
 |---|---|
@@ -366,42 +399,42 @@ The following is a selective historical record, not a comprehensive statistical 
 
 ### Existing biographies in the Entertainment Figures collection
 
-- [Duke Ellington](duke-ellington.md) — later Cotton Club orchestra leader.
-- [Cab Calloway](cab-calloway.md) — Harlem nightclub performer and orchestra leader.
-- [Jimmie Lunceford](jimmie-lunceford.md) — swing orchestra leader associated with the Cotton Club.
-- [Ada “Bricktop” Smith](ada-bricktop-smith.md) — nightclub proprietor whose career also connects Chicago, Harlem and international entertainment.
-- [Ethel Waters](ethel-waters.md) — influential singer associated with the Cotton Club.
-- [Adelaide Hall](adelaide-hall.md) — vocalist and nightclub proprietor.
-- [Bill “Bojangles” Robinson](bill-bojangles-robinson.md) — entertainer and sporting entrepreneur.
-- [Lena Horne](lena-horne.md) — performer associated with the Cotton Club's later history.
-- [Nicholas Brothers](nicholas-brothers.md) — dance partnership associated with Harlem nightlife.
+- [Duke Ellington](duke-ellington.html) — later Cotton Club orchestra leader.
+- [Cab Calloway](cab-calloway.html) — Harlem nightclub performer and orchestra leader.
+- [Jimmie Lunceford](jimmie-lunceford.html) — swing orchestra leader associated with the Cotton Club.
+- [Ada “Bricktop” Smith](ada-bricktop-smith.html) — nightclub proprietor whose career also connects Chicago, Harlem and international entertainment.
+- [Ethel Waters](ethel-waters.html) — influential singer associated with the Cotton Club.
+- [Adelaide Hall](adelaide-hall.html) — vocalist and nightclub proprietor.
+- [Bill “Bojangles” Robinson](bill-bojangles-robinson.html) — entertainer and sporting entrepreneur.
+- [Lena Horne](lena-horne.html) — performer associated with the Cotton Club's later history.
+- [Nicholas Brothers](nicholas-brothers.html) — dance partnership associated with Harlem nightlife.
 
 ### Existing historical subjects
 
-- [African American Vaudeville](../../art/film-and-media/history/african-american-vaudeville.md) — the theatrical economy that supported many of Johnson's contemporaries.
+- [African American Vaudeville](../../art/film-and-media/history/african-american-vaudeville.html) — the theatrical economy that supported many of Johnson's contemporaries.
 - Cotton Club — institutional history of the successor to Club Deluxe; link to be activated once its canonical directory is confirmed.
 
 ### Proposed biographies and backstories
 
 | Proposed filename | Subject |
 |---|---|
-| `owney-madden.md` | Prohibition-era entrepreneur associated with the Cotton Club |
-| `sam-langford.md` | Canadian-born boxing pioneer and contemporary |
-| `joe-jeanette.md` | Black heavyweight contender |
-| `sam-mcvey.md` | Internationally active Black heavyweight |
-| `joe-choynski.md` | Early opponent and reported mentor |
-| `tommy-burns.md` | Champion defeated by Johnson in 1908 |
-| `james-j-jeffries.md` | Former champion and 1910 challenger |
-| `jess-willard.md` | Successor as heavyweight champion |
-| `tex-rickard.md` | Major boxing and entertainment promoter |
-| `joe-louis.md` | Next Black world heavyweight champion |
-| `james-earl-jones.md` | Actor in the fictionalized Johnson biography |
-| `miles-davis.md` | Composer of music for the 1970 documentary |
-| `jack-johnson-mann-act-prosecution.md` | Trial, appellate proceedings, sentence and pardon |
-| `jack-johnson-james-jeffries-1910.md` | Sporting event and racial consequences |
-| `cafe-de-champion.md` | Johnson's Chicago entertainment enterprise |
-| `the-great-white-hope-1970.md` | Film adaptation of Howard Sackler's play |
-| `prizefight-film-censorship.md` | Early cinema, interstate commerce and the Sims Act |
+| `owney-madden.html` | Prohibition-era entrepreneur associated with the Cotton Club |
+| `sam-langford.html` | Canadian-born boxing pioneer and contemporary |
+| `joe-jeanette.html` | Black heavyweight contender |
+| `sam-mcvey.html` | Internationally active Black heavyweight |
+| `joe-choynski.html` | Early opponent and reported mentor |
+| `tommy-burns.html` | Champion defeated by Johnson in 1908 |
+| `james-j-jeffries.html` | Former champion and 1910 challenger |
+| `jess-willard.html` | Successor as heavyweight champion |
+| `tex-rickard.html` | Major boxing and entertainment promoter |
+| `joe-louis.html` | Next Black world heavyweight champion |
+| `james-earl-jones.html` | Actor in the fictionalized Johnson biography |
+| `miles-davis.html` | Composer of music for the 1970 documentary |
+| `jack-johnson-mann-act-prosecution.html` | Trial, appellate proceedings, sentence and pardon |
+| `jack-johnson-james-jeffries-1910.html` | Sporting event and racial consequences |
+| `cafe-de-champion.html` | Johnson's Chicago entertainment enterprise |
+| `the-great-white-hope-1970.html` | Film adaptation of Howard Sackler's play |
+| `prizefight-film-censorship.html` | Early cinema, interstate commerce and the Sims Act |
 
 ## References
 

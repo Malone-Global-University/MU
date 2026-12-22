@@ -351,7 +351,7 @@ Hall died at Charing Cross Hospital in London on November 7, 1993. Contemporary 
 
 In 2024 English Heritage installed a blue plaque at 1 Collingham Road in South Kensington, where Hall lived for much of her later career. The commemoration situates her within Britain's cultural history as well as American jazz history. [[16](#ref-16)]
 
-## Significance and Legacy
+## Historical Significance and Legacy
 
 Adelaide Hall occupies several overlapping positions in the history of entertainment. She contributed to the breakthrough of Black Broadway in the 1920s, demonstrated the expressive potential of the wordless jazz vocal, participated in the careers of major instrumentalists, helped operate international entertainment businesses and worked within the development of British broadcasting.
 

@@ -1,10 +1,35 @@
 ---
-title: René Descartes
-description: French philosopher, mathematician and natural philosopher associated with Cartesian rationalism, analytic geometry and mind–body dualism.
-type: biography
+title: "René Descartes"
+slug: rene-descartes
+subtitle: "French philosopher, mathematician and natural philosopher associated with Cartesian rationalism, analytic geometry and mind–body dualism."
+uuid: "7b2f61c8-9e34-4a85-b6d2-13f08c97e452"
+contract_type: biographies-mathematicians
+layout: sidebar
+directory: encyclopedia
+subdirectory: biographies
+category: mathematical-figures
+extension: ".html"
+status: completed
+uploaded_date: null
+updated_date: null
+tags:
+  - mathematics
+  - philosophy
+  - analytic-geometry
+  - rationalism
+  - cartesian-philosophy
+  - mathematical-figures
+  - french-mathematicians
+written_by: "ChatGPT-6.2"
+written_date: "2026-12-21"
+
+reviewed_by: null
+reviewed_date: null
+last_edited_by: null
+last_edited_date: null
 ---
 
-# René Descartes
+## Overview
 
 **René Descartes** (March 31, 1596 – February 11, 1650), also known by the Latinized name **Renatus Cartesius**, was a French philosopher, mathematician, and natural philosopher whose work helped transform European intellectual life during the seventeenth century. His attempt to establish a secure foundation for knowledge through systematic doubt produced one of the most influential arguments in the history of philosophy, commonly expressed as *cogito, ergo sum* (I think, therefore I am). His mathematical researches connected algebraic operations with geometrical problems, while his natural philosophy sought to explain physical and biological phenomena through matter, motion, and mechanical organization.
 
@@ -12,7 +37,7 @@ Descartes developed his intellectual program during a period of religious confli
 
 Descartes is frequently described as a founder of modern philosophy and a principal representative of continental rationalism. Such descriptions identify his historical influence but should not obscure the dependence of his project on earlier philosophical, mathematical, and theological traditions. His account of the distinction between thinking mind and extended matter, known as Cartesian substance dualism, remains a major point of reference in philosophy of mind. His particular physical theories were largely displaced by subsequent scientific developments, but his commitment to mathematical intelligibility, explicit reasoning, and the examination of intellectual foundations continued to influence philosophy and science. [1–12]
 
-## Biographical information
+## Biographical Profile
 
 | Category | Details |
 |---|---|
