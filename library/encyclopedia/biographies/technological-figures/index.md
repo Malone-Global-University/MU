@@ -5,8 +5,8 @@ uuid: "1e69b30e-9276-4b02-88eb-cafd04411494"
 contract_type: directory-index
 layout: grid
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-01"
+updated_date: "2026-12-24"
 tags:
   - biographies
   - technological-figures
@@ -22,252 +22,252 @@ Linked entries are available in this collection. Other entries are reserved for 
 
 ## A
 
-- Abbas ibn Firnas <!-- planned: abbas-ibn-firnas.html -->
-- Adele Goldberg <!-- planned: adele-goldberg.html -->
-- Adi Shamir <!-- planned: adi-shamir.html -->
-- Al-Jazari <!-- planned: al-jazari.html -->
-- Alan Kay <!-- planned: alan-kay.html -->
-- Alberto Santos-Dumont <!-- planned: alberto-santos-dumont.html -->
-- Alexander Graham Bell <!-- planned: alexander-graham-bell.html -->
-- Alice H. Parker <!-- planned: alice-h-parker.html -->
-- Allen Newell <!-- planned: allen-newell.html -->
-- Anders Hejlsberg <!-- planned: anders-hejlsberg.html -->
-- Andrew Ng <!-- planned: andrew-ng.html -->
-- Antonio Meucci <!-- planned: antonio-meucci.html -->
-- Aprille Ericsson <!-- planned: aprille-ericsson.html -->
+- [Abbas ibn Firnas](abbas-ibn-firnas.html)
+- [Adele Goldberg](adele-goldberg.html)
+- [Adi Shamir](adi-shamir.html)
+- [Al-Jazari](al-jazari.html)
+- [Alan Kay](alan-kay.html)
+- [Alberto Santos-Dumont](alberto-santos-dumont.html)
+- [Alexander Graham Bell](alexander-graham-bell.html)
+- [Alice H. Parker](alice-h-parker.html)
+- [Allen Newell](allen-newell.html)
+- [Anders Hejlsberg](anders-hejlsberg.html)
+- [Andrew Ng](andrew-ng.html)
+- [Antonio Meucci](antonio-meucci.html)
+- [Aprille Ericsson](aprille-ericsson.html)
 
 ## B
 
-- Barbara Liskov <!-- planned: barbara-liskov.html -->
-- Bertha Benz <!-- planned: bertha-benz.html -->
-- Betty Holberton <!-- planned: betty-holberton.html -->
-- Beulah Louise Henry <!-- planned: beulah-louise-henry.html -->
-- Bi Sheng <!-- planned: bi-sheng.html -->
-- Bill English <!-- planned: bill-english.html -->
-- Bjarne Stroustrup <!-- planned: bjarne-stroustrup.html -->
-- Brendan Eich <!-- planned: brendan-eich.html -->
-- Brian Kernighan <!-- planned: brian-kernighan.html -->
+- [Barbara Liskov](barbara-liskov.html)
+- [Bertha Benz](bertha-benz.html)
+- [Betty Holberton](betty-holberton.html)
+- [Beulah Louise Henry](beulah-louise-henry.html)
+- [Bi Sheng](bi-sheng.html)
+- [Bill English](bill-english.html)
+- [Bjarne Stroustrup](bjarne-stroustrup.html)
+- [Brendan Eich](brendan-eich.html)
+- [Brian Kernighan](brian-kernighan.html)
 
 ## C
 
-- Cai Lun <!-- planned: cai-lun.html -->
-- Charles K. Kao <!-- planned: charles-k-kao.html -->
-- Christine Darden <!-- planned: christine-darden.html -->
-- Clifford Berry <!-- planned: clifford-berry.html -->
-- Cynthia Dwork <!-- planned: cynthia-dwork.html -->
+- [Cai Lun](cai-lun.html)
+- [Charles K. Kao](charles-k-kao.html)
+- [Christine Darden](christine-darden.html)
+- [Clifford Berry](clifford-berry.html)
+- [Cynthia Dwork](cynthia-dwork.html)
 
 ## D
 
-- David Chaum <!-- planned: david-chaum.html -->
-- Demis Hassabis <!-- planned: demis-hassabis.html -->
-- Donald Davies <!-- planned: donald-davies.html -->
-- Donald Knuth <!-- planned: donald-knuth.html -->
-- Dorothy Vaughan <!-- planned: dorothy-vaughan.html -->
-- Douglas Engelbart <!-- planned: douglas-engelbart.html -->
+- [David Chaum](david-chaum.html)
+- [Demis Hassabis](demis-hassabis.html)
+- [Donald Davies](donald-davies.html)
+- [Donald Knuth](donald-knuth.html)
+- [Dorothy Vaughan](dorothy-vaughan.html)
+- [Douglas Engelbart](douglas-engelbart.html)
 
 ## E
 
-- Edith Clarke <!-- planned: edith-clarke.html -->
-- Edsger W. Dijkstra <!-- planned: edsger-w-dijkstra.html -->
-- Edwin Howard Armstrong <!-- planned: edwin-howard-armstrong.html -->
-- Eli Whitney <!-- planned: eli-whitney.html -->
-- Elijah McCoy <!-- planned: elijah-mccoy.html -->
-- Elisha Gray <!-- planned: elisha-gray.html -->
-- Elisha Otis <!-- planned: elisha-otis.html -->
-- Elizabeth J. Feinler <!-- planned: elizabeth-j-feinler.html -->
+- [Edith Clarke](edith-clarke.html)
+- [Edsger W. Dijkstra](edsger-w-dijkstra.html)
+- [Edwin Howard Armstrong](edwin-howard-armstrong.html)
+- [Eli Whitney](eli-whitney.html)
+- [Elijah McCoy](elijah-mccoy.html)
+- [Elisha Gray](elisha-gray.html)
+- [Elisha Otis](elisha-otis.html)
+- [Elizabeth J. Feinler](elizabeth-j-feinler.html)
 
 ## F
 
-- Federico Faggin <!-- planned: federico-faggin.html -->
-- Fei-Fei Li <!-- planned: fei-fei-li.html -->
-- Filippo Brunelleschi <!-- planned: filippo-brunelleschi.html -->
-- Frances E. Allen <!-- planned: frances-e-allen.html -->
-- Frances Northcutt <!-- planned: frances-northcutt.html -->
-- Frances Spence <!-- planned: frances-spence.html -->
+- [Federico Faggin](federico-faggin.html)
+- [Fei-Fei Li](fei-fei-li.html)
+- [Filippo Brunelleschi](filippo-brunelleschi.html)
+- [Frances E. Allen](frances-e-allen.html)
+- [Frances Northcutt](frances-northcutt.html)
+- [Frances Spence](frances-spence.html)
 
 ## G
 
-- Garrett Morgan <!-- planned: garrett-morgan.html -->
-- Gene Amdahl <!-- planned: gene-amdahl.html -->
-- Geoffrey Hinton <!-- planned: geoffrey-hinton.html -->
-- George Antheil <!-- planned: george-antheil.html -->
-- George Stephenson <!-- planned: george-stephenson.html -->
-- Gladys West <!-- planned: gladys-west.html -->
-- Gordon Moore <!-- planned: gordon-moore.html -->
-- Granville T. Woods <!-- planned: granville-t-woods.html -->
-- Guglielmo Marconi <!-- planned: guglielmo-marconi.html -->
-- Guido van Rossum <!-- planned: guido-van-rossum.html -->
-- Gunpei Yokoi <!-- planned: gunpei-yokoi.html -->
-- Gustave Eiffel <!-- planned: gustave-eiffel.html -->
+- [Garrett Morgan](garrett-morgan.html)
+- [Gene Amdahl](gene-amdahl.html)
+- [Geoffrey Hinton](geoffrey-hinton.html)
+- [George Antheil](george-antheil.html)
+- [George Stephenson](george-stephenson.html)
+- [Gladys West](gladys-west.html)
+- [Gordon Moore](gordon-moore.html)
+- [Granville T. Woods](granville-t-woods.html)
+- [Guglielmo Marconi](guglielmo-marconi.html)
+- [Guido van Rossum](guido-van-rossum.html)
+- [Gunpei Yokoi](gunpei-yokoi.html)
+- [Gustave Eiffel](gustave-eiffel.html)
 
 ## H
 
-- Hedy Lamarr <!-- planned: hedy-lamarr.html -->
-- Hero of Alexandria <!-- planned: hero-of-alexandria.html -->
-- Hideo Itokawa <!-- planned: hideo-itokawa.html -->
-- Howard Aiken <!-- planned: howard-aiken.html -->
+- [Hedy Lamarr](hedy-lamarr.html)
+- [Hero of Alexandria](hero-of-alexandria.html)
+- [Hideo Itokawa](hideo-itokawa.html)
+- [Howard Aiken](howard-aiken.html)
 
 ## I
 
-- Igor Sikorsky <!-- planned: igor-sikorsky.html -->
-- Imhotep <!-- planned: imhotep.html -->
-- Isambard Kingdom Brunel <!-- planned: isambard-kingdom-brunel.html -->
-- Ivan Sutherland <!-- planned: ivan-sutherland.html -->
+- [Igor Sikorsky](igor-sikorsky.html)
+- [Imhotep](imhotep.html)
+- [Isambard Kingdom Brunel](isambard-kingdom-brunel.html)
+- [Ivan Sutherland](ivan-sutherland.html)
 
 ## J
 
-- J. Presper Eckert <!-- planned: j-presper-eckert.html -->
-- Jack Kilby <!-- planned: jack-kilby.html -->
-- James E. West <!-- planned: james-e-west.html -->
-- James Gosling <!-- planned: james-gosling.html -->
-- James H. Clark <!-- planned: james-h-clark.html -->
-- James Hargreaves <!-- planned: james-hargreaves.html -->
-- James Watt <!-- planned: james-watt.html -->
-- Jean Bartik <!-- planned: jean-bartik.html -->
-- Jerry Lawson <!-- planned: jerry-lawson.html -->
-- Johannes Gutenberg <!-- planned: johannes-gutenberg.html -->
-- John Atanasoff <!-- planned: john-atanasoff.html -->
-- John Backus <!-- planned: john-backus.html -->
-- John Carmack <!-- planned: john-carmack.html -->
-- John Harrison <!-- planned: john-harrison.html -->
-- John Houbolt <!-- planned: john-houbolt.html -->
-- John Logie Baird <!-- planned: john-logie-baird.html -->
-- John Mauchly <!-- planned: john-mauchly.html -->
-- John McCarthy <!-- planned: john-mccarthy.html -->
-- John Smeaton <!-- planned: john-smeaton.html -->
-- Jon Postel <!-- planned: jon-postel.html -->
-- Joseph Bazalgette <!-- planned: joseph-bazalgette.html -->
-- Joseph Marie Jacquard <!-- planned: joseph-marie-jacquard.html -->
-- Joseph Weizenbaum <!-- planned: joseph-weizenbaum.html -->
-- Josephine Cochrane <!-- planned: josephine-cochrane.html -->
-- Judea Pearl <!-- planned: judea-pearl.html -->
+- [J. Presper Eckert](j-presper-eckert.html)
+- [Jack Kilby](jack-kilby.html)
+- [James E. West](james-e-west.html)
+- [James Gosling](james-gosling.html)
+- [James H. Clark](james-h-clark.html)
+- [James Hargreaves](james-hargreaves.html)
+- [James Watt](james-watt.html)
+- [Jean Bartik](jean-bartik.html)
+- [Jerry Lawson](jerry-lawson.html)
+- [Johannes Gutenberg](johannes-gutenberg.html)
+- [John Atanasoff](john-atanasoff.html)
+- [John Backus](john-backus.html)
+- [John Carmack](john-carmack.html)
+- [John Harrison](john-harrison.html)
+- [John Houbolt](john-houbolt.html)
+- [John Logie Baird](john-logie-baird.html)
+- [John Mauchly](john-mauchly.html)
+- [John McCarthy](john-mccarthy.html)
+- [John Smeaton](john-smeaton.html)
+- [Jon Postel](jon-postel.html)
+- [Joseph Bazalgette](joseph-bazalgette.html)
+- [Joseph Marie Jacquard](joseph-marie-jacquard.html)
+- [Joseph Weizenbaum](joseph-weizenbaum.html)
+- [Josephine Cochrane](josephine-cochrane.html)
+- [Judea Pearl](judea-pearl.html)
 
 ## K
 
-- Karen Spärck Jones <!-- planned: karen-sparck-jones.html -->
-- Karl Benz <!-- planned: karl-benz.html -->
-- Katherine Johnson <!-- planned: katherine-johnson.html -->
-- Kathleen Antonelli <!-- planned: kathleen-antonelli.html -->
-- Ken Thompson <!-- planned: ken-thompson.html -->
-- Konrad Zuse <!-- planned: konrad-zuse.html -->
-- Konstantin Tsiolkovsky <!-- planned: konstantin-tsiolkovsky.html -->
-- Krisztina Holly <!-- planned: krisztina-holly.html -->
+- [Karen Spärck Jones](karen-sparck-jones.html)
+- [Karl Benz](karl-benz.html)
+- [Katherine Johnson](katherine-johnson.html)
+- [Kathleen Antonelli](kathleen-antonelli.html)
+- [Ken Thompson](ken-thompson.html)
+- [Konrad Zuse](konrad-zuse.html)
+- [Konstantin Tsiolkovsky](konstantin-tsiolkovsky.html)
+- [Krisztina Holly](krisztina-holly.html)
 
 ## L
 
-- Larry Roberts <!-- planned: larry-roberts.html -->
-- Leonard Adleman <!-- planned: leonard-adleman.html -->
-- Leonard Kleinrock <!-- planned: leonard-kleinrock.html -->
-- Leonardo da Vinci <!-- planned: leonardo-da-vinci.html -->
-- Leslie Lamport <!-- planned: leslie-lamport.html -->
-- Lewis Howard Latimer <!-- planned: lewis-howard-latimer.html -->
-- Linus Torvalds <!-- planned: linus-torvalds.html -->
-- Lonnie Johnson <!-- planned: lonnie-johnson.html -->
-- Louis Blériot <!-- planned: louis-bleriot.html -->
-- Louis Pouzin <!-- planned: louis-pouzin.html -->
+- [Larry Roberts](larry-roberts.html)
+- [Leonard Adleman](leonard-adleman.html)
+- [Leonard Kleinrock](leonard-kleinrock.html)
+- [Leonardo da Vinci](leonardo-da-vinci.html)
+- [Leslie Lamport](leslie-lamport.html)
+- [Lewis Howard Latimer](lewis-howard-latimer.html)
+- [Linus Torvalds](linus-torvalds.html)
+- [Lonnie Johnson](lonnie-johnson.html)
+- [Louis Blériot](louis-bleriot.html)
+- [Louis Pouzin](louis-pouzin.html)
 
 ## M
 
-- Margaret Burnett <!-- planned: margaret-burnett.html -->
-- Margaret E. Knight <!-- planned: margaret-e-knight.html -->
-- Margaret Hamilton <!-- planned: margaret-hamilton.html -->
-- Marian Croak <!-- planned: marian-croak.html -->
-- Mark Dean <!-- planned: mark-dean.html -->
-- Marlyn Meltzer <!-- planned: marlyn-meltzer.html -->
-- Martin Hellman <!-- planned: martin-hellman.html -->
-- Marvin Minsky <!-- planned: marvin-minsky.html -->
-- Mary Allen Wilkes <!-- planned: mary-allen-wilkes.html -->
-- Mary Anderson <!-- planned: mary-anderson.html -->
-- Mary Beatrice Davidson Kenner <!-- planned: mary-beatrice-davidson-kenner.html -->
-- Mary W. Jackson <!-- planned: mary-w-jackson.html -->
-- Masatoshi Shima <!-- planned: masatoshi-shima.html -->
-- Max Faget <!-- planned: max-faget.html -->
-- Mitch Kapor <!-- planned: mitch-kapor.html -->
+- [Margaret Burnett](margaret-burnett.html)
+- [Margaret E. Knight](margaret-e-knight.html)
+- [Margaret Hamilton](margaret-hamilton.html)
+- [Marian Croak](marian-croak.html)
+- [Mark Dean](mark-dean.html)
+- [Marlyn Meltzer](marlyn-meltzer.html)
+- [Martin Hellman](martin-hellman.html)
+- [Marvin Minsky](marvin-minsky.html)
+- [Mary Allen Wilkes](mary-allen-wilkes.html)
+- [Mary Anderson](mary-anderson.html)
+- [Mary Beatrice Davidson Kenner](mary-beatrice-davidson-kenner.html)
+- [Mary W. Jackson](mary-w-jackson.html)
+- [Masatoshi Shima](masatoshi-shima.html)
+- [Max Faget](max-faget.html)
+- [Mitch Kapor](mitch-kapor.html)
 
 ## N
 
-- Narinder Singh Kapany <!-- planned: narinder-singh-kapany.html -->
-- Niklaus Wirth <!-- planned: niklaus-wirth.html -->
-- Nikola Tesla <!-- planned: nikola-tesla.html -->
+- [Narinder Singh Kapany](narinder-singh-kapany.html)
+- [Niklaus Wirth](niklaus-wirth.html)
+- [Nikola Tesla](nikola-tesla.html)
 
 ## O
 
-- Octave Chanute <!-- planned: octave-chanute.html -->
-- Orville Wright <!-- planned: orville-wright.html -->
-- Otis Boykin <!-- planned: otis-boykin.html -->
+- [Octave Chanute](octave-chanute.html)
+- [Orville Wright](orville-wright.html)
+- [Otis Boykin](otis-boykin.html)
 
 ## P
 
-- Patricia Bath <!-- planned: patricia-bath.html -->
-- Paul Baran <!-- planned: paul-baran.html -->
-- Percy Spencer <!-- planned: percy-spencer.html -->
-- Philip Emeagwali <!-- planned: philip-emeagwali.html -->
-- Philo Farnsworth <!-- planned: philo-farnsworth.html -->
+- [Patricia Bath](patricia-bath.html)
+- [Paul Baran](paul-baran.html)
+- [Percy Spencer](percy-spencer.html)
+- [Philip Emeagwali](philip-emeagwali.html)
+- [Philo Farnsworth](philo-farnsworth.html)
 
 ## R
 
-- Radia Perlman <!-- planned: radia-perlman.html -->
-- Ralph H. Baer <!-- planned: ralph-h-baer.html -->
-- Ralph Merkle <!-- planned: ralph-merkle.html -->
-- Reginald Fessenden <!-- planned: reginald-fessenden.html -->
-- Richard Arkwright <!-- planned: richard-arkwright.html -->
-- Richard Stallman <!-- planned: richard-stallman.html -->
-- Richard Trevithick <!-- planned: richard-trevithick.html -->
-- Robert E. Kahn <!-- planned: robert-e-kahn.html -->
-- Robert Fulton <!-- planned: robert-fulton.html -->
-- Robert H. Goddard <!-- planned: robert-h-goddard.html -->
-- Robert Noyce <!-- planned: robert-noyce.html -->
-- Robert Stephenson <!-- planned: robert-stephenson.html -->
-- Ron Rivest <!-- planned: ron-rivest.html -->
-- Rudolf Diesel <!-- planned: rudolf-diesel.html -->
-- Ruth Teitelbaum <!-- planned: ruth-teitelbaum.html -->
+- [Radia Perlman](radia-perlman.html)
+- [Ralph H. Baer](ralph-h-baer.html)
+- [Ralph Merkle](ralph-merkle.html)
+- [Reginald Fessenden](reginald-fessenden.html)
+- [Richard Arkwright](richard-arkwright.html)
+- [Richard Stallman](richard-stallman.html)
+- [Richard Trevithick](richard-trevithick.html)
+- [Robert E. Kahn](robert-e-kahn.html)
+- [Robert Fulton](robert-fulton.html)
+- [Robert H. Goddard](robert-h-goddard.html)
+- [Robert Noyce](robert-noyce.html)
+- [Robert Stephenson](robert-stephenson.html)
+- [Ron Rivest](ron-rivest.html)
+- [Rudolf Diesel](rudolf-diesel.html)
+- [Ruth Teitelbaum](ruth-teitelbaum.html)
 
 ## S
 
-- Samuel Crompton <!-- planned: samuel-crompton.html -->
-- Samuel Morse <!-- planned: samuel-morse.html -->
-- Sarah E. Goode <!-- planned: sarah-e-goode.html -->
-- Sergei Korolev <!-- planned: sergei-korolev.html -->
-- Seymour Cray <!-- planned: seymour-cray.html -->
-- Shafi Goldwasser <!-- planned: shafi-goldwasser.html -->
-- Shigeru Miyamoto <!-- planned: shigeru-miyamoto.html -->
-- Silvio Micali <!-- planned: silvio-micali.html -->
-- Sophie Wilson <!-- planned: sophie-wilson.html -->
-- Stephanie Kwolek <!-- planned: stephanie-kwolek.html -->
-- Steve Crocker <!-- planned: steve-crocker.html -->
-- Steve Furber <!-- planned: steve-furber.html -->
-- Su Song <!-- planned: su-song.html -->
-- Susan Kare <!-- planned: susan-kare.html -->
+- [Samuel Crompton](samuel-crompton.html)
+- [Samuel Morse](samuel-morse.html)
+- [Sarah E. Goode](sarah-e-goode.html)
+- [Sergei Korolev](sergei-korolev.html)
+- [Seymour Cray](seymour-cray.html)
+- [Shafi Goldwasser](shafi-goldwasser.html)
+- [Shigeru Miyamoto](shigeru-miyamoto.html)
+- [Silvio Micali](silvio-micali.html)
+- [Sophie Wilson](sophie-wilson.html)
+- [Stephanie Kwolek](stephanie-kwolek.html)
+- [Steve Crocker](steve-crocker.html)
+- [Steve Furber](steve-furber.html)
+- [Su Song](su-song.html)
+- [Susan Kare](susan-kare.html)
 
 ## T
 
-- Takiyüddin <!-- planned: takiyuddin.html -->
-- Ted Hoff <!-- planned: ted-hoff.html -->
-- Thomas Newcomen <!-- planned: thomas-newcomen.html -->
-- Tommy Flowers <!-- planned: tommy-flowers.html -->
+- [Takiyüddin](takiyuddin.html)
+- [Ted Hoff](ted-hoff.html)
+- [Thomas Newcomen](thomas-newcomen.html)
+- [Tommy Flowers](tommy-flowers.html)
 
 ## V
 
-- Valentin Glushko <!-- planned: valentin-glushko.html -->
-- Valerie Thomas <!-- planned: valerie-thomas.html -->
-- Vint Cerf <!-- planned: vint-cerf.html -->
-- Vitruvius <!-- planned: vitruvius.html -->
-- Vladimir Zworykin <!-- planned: vladimir-zworykin.html -->
+- [Valentin Glushko](valentin-glushko.html)
+- [Valerie Thomas](valerie-thomas.html)
+- [Vint Cerf](vint-cerf.html)
+- [Vitruvius](vitruvius.html)
+- [Vladimir Zworykin](vladimir-zworykin.html)
 
 ## W
 
-- Walter Brattain <!-- planned: walter-brattain.html -->
-- Wernher von Braun <!-- planned: wernher-von-braun.html -->
-- Whitfield Diffie <!-- planned: whitfield-diffie.html -->
-- Wilbur Wright <!-- planned: wilbur-wright.html -->
-- William Shockley <!-- planned: william-shockley.html -->
+- [Walter Brattain](walter-brattain.html)
+- [Wernher von Braun](wernher-von-braun.html)
+- [Whitfield Diffie](whitfield-diffie.html)
+- [Wilbur Wright](wilbur-wright.html)
+- [William Shockley](william-shockley.html)
 
 ## Y
 
-- Yann LeCun <!-- planned: yann-lecun.html -->
-- Yoshua Bengio <!-- planned: yoshua-bengio.html -->
-- Yukihiro Matsumoto <!-- planned: yukihiro-matsumoto.html -->
+- [Yann LeCun](yann-lecun.html)
+- [Yoshua Bengio](yoshua-bengio.html)
+- [Yukihiro Matsumoto](yukihiro-matsumoto.html)
 
 ## Z
 
-- Zhang Heng <!-- planned: zhang-heng.html -->
+- [Zhang Heng](zhang-heng.html)
