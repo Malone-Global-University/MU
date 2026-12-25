@@ -10,8 +10,8 @@ contract_type: "biographies-athletes"
 extension: ".html"
 uuid: "43e899d2-3d0d-4470-a444-6f838ac70bfa"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-21"
+updated_date: "2026-12-21"
 
 tags:
   - tennis

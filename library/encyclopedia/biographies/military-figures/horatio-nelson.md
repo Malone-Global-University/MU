@@ -10,8 +10,8 @@ contract_type: "biographies-military"
 extension: ".html"
 uuid: "1efa93bc-b2d6-4a67-9b45-e4af064d7a89"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-24"
+updated_date: "2026-12-24"
 
 tags:
   - horatio-nelson
@@ -38,8 +38,6 @@ last_edited_date: null
 ---
 
 ## Overview
-
-# Horatio Nelson
 
 **Horatio Nelson, 1st Viscount Nelson** (**29 September 1758 – 21 October 1805**) was a British naval officer who became one of the most consequential maritime commanders of the French Revolutionary and Napoleonic Wars. Rising from a clergyman's household in Norfolk to the rank of vice-admiral, he helped secure British control of important sea routes through victories at the **Battle of the Nile (1798)**, **Battle of Copenhagen (1801)**, and **Battle of Trafalgar (1805)**. He was mortally wounded aboard **HMS *Victory*** at Trafalgar, an engagement that shattered the immediate fighting capacity of the combined French and Spanish fleet. His death converted an already celebrated commander into a national symbol whose reputation has endured for more than two centuries. [1–4]
 

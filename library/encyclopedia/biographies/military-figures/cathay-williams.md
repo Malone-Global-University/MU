@@ -10,8 +10,8 @@ contract_type: "biographies-military"
 extension: ".html"
 uuid: "e18f7a42-9c63-4b85-a2d1-76f309ce548b"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-22"
+updated_date: "2026-12-22"
 
 tags:
   - cathay-williams

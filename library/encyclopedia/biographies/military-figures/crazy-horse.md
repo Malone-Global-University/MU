@@ -10,8 +10,8 @@ contract_type: "biographies-military"
 extension: ".html"
 uuid: "29b94521-f6a6-412f-8d31-7d8659ee196d"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-22"
+updated_date: "2026-12-22"
 
 tags:
   - crazy-horse

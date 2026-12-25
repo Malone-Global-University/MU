@@ -10,8 +10,8 @@ contract_type: "biographies-military"
 extension: ".html"
 uuid: "a7d83f26-5b91-4ec8-9f42-61e0c3b785da"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-22"
+updated_date: "2026-12-22"
 
 tags:
   - geronimo

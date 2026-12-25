@@ -10,8 +10,8 @@ contract_type: "biographies-military"
 extension: ".html"
 uuid: "9fecc0ff-3b5f-4f3f-982b-0bd55ea08401"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-22"
+updated_date: "2026-12-22"
 
 tags:
   - george-c-marshall

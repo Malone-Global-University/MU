@@ -10,8 +10,8 @@ contract_type: "biographies-military"
 extension: ".html"
 uuid: "22927e1d-a833-4b69-b2fa-e568947a18b3"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-22"
+updated_date: "2026-12-22"
 
 tags:
   - erwin-rommel

@@ -10,8 +10,8 @@ contract_type: "biographies-athletes"
 extension: ".html"
 uuid: "a3b71090-5d70-440c-8d50-a24e086185d4"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-21"
+updated_date: "2026-12-21"
 
 tags:
   - basketball

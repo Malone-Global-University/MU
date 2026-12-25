@@ -10,8 +10,8 @@ contract_type: "biographies-military"
 extension: ".html"
 uuid: "b3e672f1-8a94-4dc5-9e27-61f08cb452da"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-24"
+updated_date: "2026-12-24"
 
 tags:
   - jan-zizka
@@ -39,8 +39,6 @@ last_edited_date: null
 
 ## Overview
 
-
-# Jan Žižka
 
 **Jan Žižka of Trocnov and the Chalice** (Czech: *Jan Žižka z Trocnova a Kalicha*; **born probably around 1360; died 11 October 1424**) was a Bohemian military commander and one of the leading figures of the Hussite Revolution. His emergence as a field captain during the upheavals of 1419 transformed the military prospects of a religious reform movement resisting King Sigismund of Luxembourg and successive crusading armies. He is especially associated with the defense of **Vítkov Hill in Prague (1420)**, the fighting at **Sudoměř (1420)**, the operations around **Kutná Hora and Německý Brod (1421–1422)**, and his defeat of a rival Bohemian coalition at **Malešov (1424)**. The success of the armies under his leadership came from organization, discipline, terrain selection, fortifications, and a mixture of weapons and troops—particularly defended wagons and early gunpowder weapons—rather than from any single miraculous invention. [1–6]
 

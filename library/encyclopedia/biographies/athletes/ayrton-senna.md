@@ -10,8 +10,8 @@ contract_type: "biographies-athletes"
 extension: ".html"
 uuid: "3bb97155-4adb-402b-9a29-a564dae2c1ab"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-21"
+updated_date: "2026-12-21"
 
 tags:
   - motor-racing

@@ -11,8 +11,8 @@ extension: ".html"
 ledger_id: ATH-P007
 uuid: "fe2b2520-5c99-4ce2-a6ce-78cc20c0c56b"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-21"
+updated_date: "2026-12-21"
 
 tags:
   - golf

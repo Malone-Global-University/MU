@@ -10,8 +10,8 @@ contract_type: "biographies-athletes"
 extension: ".html"
 uuid: "83ee11f0-6671-4c1d-b251-8ad1a9d66cc0"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-21"
+updated_date: "2026-12-21"
 
 tags:
   - cycling

@@ -10,8 +10,8 @@ contract_type: "biographies-athletes"
 extension: ".html"
 uuid: "6265de9f-300f-4d5c-a333-fc5c6eda0cfa"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-21"
+updated_date: "2026-12-21"
 
 tags:
   - multisport-athletes

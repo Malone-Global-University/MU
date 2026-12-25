@@ -10,8 +10,8 @@ contract_type: "biographies-military"
 extension: ".html"
 uuid: "63d78fb8-b43a-43b5-b477-7ad7491c2a3b"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-24"
+updated_date: "2026-12-24"
 
 tags:
   - harriet-tubman
@@ -38,8 +38,6 @@ last_edited_date: null
 ---
 
 ## Overview
-
-# Harriet Tubman
 
 **Harriet Tubman** (born **Araminta Ross**, approximately **1822**; died **March 10, 1913**) was an American abolitionist and wartime operative who served the United States during the Civil War as a **scout, intelligence organizer, nurse, cook, and guide to military expeditions**. Born into slavery on Maryland's Eastern Shore, she escaped in 1849, returned repeatedly to lead others to freedom, and applied the knowledge and relationships developed in that work to Union operations in the South. Her best-documented military achievement was her part in planning and conducting the **Combahee River Raid of June 1–2, 1863**, when Union forces struck plantations and Confederate assets in coastal South Carolina and assisted the escape of more than 700 enslaved men, women, and children. [1–5]
 

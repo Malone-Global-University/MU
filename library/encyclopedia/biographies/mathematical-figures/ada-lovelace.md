@@ -10,8 +10,8 @@ subdirectory: biographies
 category: mathematical-figures
 extension: ".html"
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-24"
+updated_date: "2026-12-24"
 tags:
   - mathematics
   - computer-science
