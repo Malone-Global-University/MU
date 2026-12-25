@@ -5,8 +5,8 @@ uuid: "d6fc3f2e-7256-4f7b-9faa-b558dad9c889"
 contract_type: directory-index
 layout: grid
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-01" 
+updated_date: "2026-12-24"
 tags:
   - biographies
   - business-figures

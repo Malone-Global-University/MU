@@ -5,8 +5,8 @@ uuid: "24aea47e-4f28-4524-a00b-fbc3052e7fc4"
 contract_type: directory-index
 layout: grid
 status: completed
-uploaded_date: null
-updated_date: null
+uploaded_date: "2026-12-01"
+updated_date: "2026-12-24"
 tags:
   - biographies
   - political-figures
