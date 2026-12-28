@@ -1,18 +1,11 @@
 ---
 title: "Charles McGee"
-slug: "charles-mcgee"
 subtitle: "Charles Edward McGee, African American military aviator, Tuskegee Airman, United States Air Force officer, and honorary brigadier general whose thirty-year active-duty career encompassed World War II, the Korean War, and the Vietnam War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "694cc58a-9594-41bf-9929-49b804ca0697"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - charles-mcgee
   - tuskegee-airmen
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

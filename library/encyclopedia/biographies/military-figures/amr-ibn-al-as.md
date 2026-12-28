@@ -1,18 +1,11 @@
 ---
 title: "Amr ibn al-As"
-slug: "amr-ibn-al-as"
 subtitle: "Qurayshi military commander, companion of Muhammad, conqueror and twice governor of Egypt, and political ally of Muawiya ibn Abi Sufyan during the formation of the early Islamic caliphate."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "d2e42109-c23a-4e04-8516-78f6ee7b4794"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - amr-ibn-al-as
   - military-history
@@ -31,11 +24,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-25"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

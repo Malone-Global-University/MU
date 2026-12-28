@@ -1,18 +1,11 @@
 ---
 title: "Babur"
-slug: "babur"
 subtitle: "Zahir al-Din Muhammad Babur, Timurid prince, military commander, writer, and founder of the Mughal dynasty whose campaigns connected Central Asia, Afghanistan, and the northern Indian subcontinent."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "3ab9a6a5-6c01-44fe-aa96-b34d7e84110b"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - babur
   - timurid-dynasty
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

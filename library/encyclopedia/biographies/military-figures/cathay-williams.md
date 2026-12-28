@@ -1,18 +1,11 @@
 ---
 title: "Cathay Williams"
-slug: "cathay-williams"
 subtitle: "Cathay Williams (born circa 1842–1844; death date uncertain), formerly enslaved Missourian who served as Private William Cathay in Company A, 38th U.S. Infantry, from 1866 to 1868 and is the only documented woman to have enlisted as a Buffalo Soldier."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "e18f7a42-9c63-4b85-a2d1-76f309ce548b"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - cathay-williams
   - united-states-army
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

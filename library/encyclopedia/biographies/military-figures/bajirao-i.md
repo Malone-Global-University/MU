@@ -1,18 +1,11 @@
 ---
 title: "Bajirao I"
-slug: "bajirao-i"
 subtitle: "Peshwa of the Maratha state under Chhatrapati Shahu from 1720 to 1740, military commander, and architect of Maratha expansion from the western Deccan into Gujarat, Malwa, Bundelkhand, and northern India."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "2eb0518b-d4e6-4c4b-875b-10cd63abb2b4"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - bajirao-i
   - maratha-history
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

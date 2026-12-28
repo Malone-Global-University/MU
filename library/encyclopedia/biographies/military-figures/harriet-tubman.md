@@ -1,18 +1,11 @@
 ---
 title: "Harriet Tubman"
-slug: "harriet-tubman"
 subtitle: "Harriet Tubman (c. 1822–1913), American abolitionist, Union Army scout, intelligence organizer, nurse, and operational guide whose work helped enable the June 1863 Combahee River Raid and the liberation of more than 700 enslaved people."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "63d78fb8-b43a-43b5-b477-7ad7491c2a3b"
 status: completed
-uploaded_date: "2026-12-24"
-updated_date: "2026-12-24"
-
+template: article
 tags:
   - harriet-tubman
   - united-states-army
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

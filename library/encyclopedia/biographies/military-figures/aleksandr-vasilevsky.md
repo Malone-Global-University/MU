@@ -1,18 +1,11 @@
 ---
 title: "Aleksandr Vasilevsky"
-slug: "aleksandr-vasilevsky"
 subtitle: "Marshal of the Soviet Union, chief of the General Staff during the Second World War, commander of the Third Belorussian Front and Soviet forces in the Far East, and postwar military minister of the Soviet Union."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "47875649-c81f-4c85-9d7e-e282397ba436"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - aleksandr-vasilevsky
   - soviet-union
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-25"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

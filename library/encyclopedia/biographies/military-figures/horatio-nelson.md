@@ -1,18 +1,11 @@
 ---
 title: "Horatio Nelson"
-slug: "horatio-nelson"
 subtitle: "Horatio Nelson (1758–1805), British naval commander whose victories at the Nile, Copenhagen, and Trafalgar helped establish Royal Navy supremacy during the French Revolutionary and Napoleonic Wars; an examination of his tactics, command system, political controversies, and historical legacy."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "1efa93bc-b2d6-4a67-9b45-e4af064d7a89"
 status: completed
-uploaded_date: "2026-12-24"
-updated_date: "2026-12-24"
-
+template: article
 tags:
   - horatio-nelson
   - royal-navy
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

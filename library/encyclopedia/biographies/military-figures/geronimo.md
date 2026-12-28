@@ -1,18 +1,11 @@
 ---
 title: "Geronimo"
-slug: "geronimo"
 subtitle: "Geronimo (Goyahkla, c. 1820s–1909), Bedonkohe Chiricahua Apache medicine man and war leader whose resistance in the U.S.–Mexico borderlands, 1886 surrender, and subsequent imprisonment illuminate the Apache Wars, forced removal, and Indigenous historical memory."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "a7d83f26-5b91-4ec8-9f42-61e0c3b785da"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - geronimo
   - chiricahua-apache
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

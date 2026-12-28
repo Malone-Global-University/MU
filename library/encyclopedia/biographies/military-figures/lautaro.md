@@ -1,18 +1,11 @@
 ---
 title: "Lautaro"
-slug: "lautaro"
 subtitle: "Leftraru, a sixteenth-century Mapuche military leader whose resistance to Spanish conquest during the early Arauco War challenged colonial expansion in south-central Chile and made him an enduring figure in Indigenous and Chilean historical memory."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "ee6ab1b8-4c70-420a-b5e2-687b274a04d6"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - lautaro
   - leftraru
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-22"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

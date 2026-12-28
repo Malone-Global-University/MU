@@ -1,18 +1,11 @@
 ---
 title: "Hannibal Barca"
-slug: "hannibal-barca"
 subtitle: "Hannibal Barca (c. 247–c. 183 BCE), Carthaginian general of the Second Punic War, whose invasion of Italy, victories at Trebia, Lake Trasimene and Cannae, and eventual defeat at Zama transformed ancient Mediterranean military history."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "771d9a6e-5f49-40ba-bbe3-58b0d44c50e7"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - hannibal-barca
   - ancient-carthage
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

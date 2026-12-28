@@ -1,18 +1,11 @@
 ---
 title: "Alfred von Schlieffen"
-slug: "alfred-von-schlieffen"
 subtitle: "Alfred Graf von Schlieffen, Prussian and Imperial German field marshal, chief of the Great General Staff, and military theorist whose studies of decisive battle and plans for a European war became central to the history and historiography of the First World War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "710fb19b-eb17-4676-9d3d-2a2c8f9d6ba3"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - alfred-von-schlieffen
   - kingdom-of-prussia
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-25"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

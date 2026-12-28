@@ -1,18 +1,11 @@
 ---
 title: "Alauddin Khalji"
-slug: "alauddin-khalji"
 subtitle: "Alauddin Muhammad Shah Khalji, sultan of Delhi from 1296 to 1316, military commander and administrator whose resistance to the Mongols, conquests in northern India, campaigns in the Deccan, and fiscal reforms transformed the Delhi Sultanate."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "03ab1858-6c07-4dbb-aecb-05859cac6763"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - alauddin-khalji
   - delhi-sultanate
@@ -33,11 +26,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-25"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

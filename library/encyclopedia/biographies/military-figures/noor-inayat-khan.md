@@ -1,18 +1,11 @@
 ---
 title: "Noor Inayat Khan"
-slug: "noor-inayat-khan"
 subtitle: "British wartime wireless operator of Indian and American parentage, Sufi writer, and Special Operations Executive agent who sustained communications with the French Resistance in 1943 and was posthumously awarded the George Cross after her murder at Dachau."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "351b65f4-7377-41b3-9027-9ca6a851aaf3"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - noor-inayat-khan
   - second-world-war
@@ -31,11 +24,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-22"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

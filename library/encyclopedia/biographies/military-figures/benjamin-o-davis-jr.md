@@ -1,18 +1,11 @@
 ---
 title: "Benjamin O. Davis Jr."
-slug: "benjamin-o-davis-jr"
 subtitle: "Benjamin Oliver Davis Jr. (1912–2002), United States military aviator and four-star general who commanded the Tuskegee Airmen's 99th Fighter Squadron and 332nd Fighter Group during World War II and became the first African American general officer in the United States Air Force."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "fcf9c162-670b-4f7b-bd9d-7cf548b9676d"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - benjamin-o-davis-jr
   - united-states-air-force
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

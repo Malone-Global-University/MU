@@ -1,18 +1,11 @@
 ---
 title: "Jan Žižka"
-slug: "jan-zizka"
 subtitle: "Jan Žižka of Trocnov (c. 1360–1424), Bohemian Hussite commander whose leadership at Sudoměř, Vítkov Hill, Kutná Hora, and Malešov shaped the Hussite Wars; an assessment of his armies, wagon defenses, religious commitments, internal conflicts, and historical memory."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "b3e672f1-8a94-4dc5-9e27-61f08cb452da"
 status: completed
-uploaded_date: "2026-12-24"
-updated_date: "2026-12-24"
-
+template: article
 tags:
   - jan-zizka
   - kingdom-of-bohemia
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

@@ -1,18 +1,11 @@
 ---
 title: "Anna Mae Hays"
-slug: "anna-mae-hays"
 subtitle: "United States Army nurse, military medical administrator, thirteenth Chief of the Army Nurse Corps, and the first woman in American military history to attain general officer rank."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "8c62e35b-9f14-4a78-b2d6-71e503cf984a"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - anna-mae-hays
   - united-states-army
@@ -31,11 +24,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

@@ -1,18 +1,11 @@
 ---
 title: "Qin Liangyu"
-slug: "qin-liangyu"
 subtitle: "Late Ming military commander and hereditary-domain administrator of Shizhu whose troops served in the Bozhou campaign, the northeastern frontier wars, the defense of the imperial capital, and the struggle to protect Sichuan during the Ming–Qing transition."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "262cc1bc-9d6e-42e9-b7b8-c80541818fe4"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - qin-liangyu
   - ming-dynasty
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-22"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

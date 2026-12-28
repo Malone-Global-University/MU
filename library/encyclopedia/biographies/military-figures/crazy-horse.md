@@ -1,18 +1,11 @@
 ---
 title: "Crazy Horse"
-slug: "crazy-horse"
 subtitle: "Crazy Horse (Tȟašúŋke Witkó; circa 1840–1877), Oglala Lakota war leader who resisted United States encroachment on Lakota lands and helped lead allied Indigenous forces at the Rosebud and Little Bighorn in 1876."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "29b94521-f6a6-412f-8d31-7d8659ee196d"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - crazy-horse
   - oglala-lakota
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

@@ -1,18 +1,11 @@
 ---
 title: "Alexander Suvorov"
-slug: "alexander-suvorov"
 subtitle: "Alexander Vasilyevich Suvorov, Russian imperial generalissimo and military theorist whose campaigns against the Ottoman Empire, Polish-Lithuanian resistance, and Revolutionary France helped shape the expansion of the Russian Empire and the military history of eighteenth-century Europe."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "651ecb5f-368c-46e3-a2b7-7ad2ad31a938"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - alexander-suvorov
   - russian-empire
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-25"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

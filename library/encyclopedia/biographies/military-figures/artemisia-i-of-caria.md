@@ -1,18 +1,11 @@
 ---
 title: "Artemisia I of Caria"
-slug: "artemisia-i-of-caria"
 subtitle: "Artemisia I of Caria, early fifth-century BCE ruler of Halicarnassus and naval commander serving the Achaemenid Persian Empire under Xerxes I, renowned for her strategic counsel and participation in the Battle of Salamis in 480 BCE."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "4975eaa7-d4a3-45d0-9dac-5baee2a70159"
 status: completed
-uploaded_date: "2026-12-21"
-updated_date: "2026-12-21"
-
+template: article
 tags:
   - artemisia-i-of-caria
   - ancient-caria
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

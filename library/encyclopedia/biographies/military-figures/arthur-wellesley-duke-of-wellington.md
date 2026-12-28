@@ -1,18 +1,11 @@
 ---
 title: "Arthur Wellesley, Duke of Wellington"
-slug: "arthur-wellesley-duke-of-wellington"
 subtitle: "Arthur Wellesley, first Duke of Wellington, Irish-born British field marshal and statesman whose campaigns in India, the Iberian Peninsula, and Waterloo helped shape British imperial power and the European settlement after the Napoleonic Wars."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "acd1d8f1-8b7f-4455-8c6e-00a7a25c4285"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - arthur-wellesley
   - duke-of-wellington
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

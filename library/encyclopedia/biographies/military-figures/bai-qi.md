@@ -1,18 +1,11 @@
 ---
 title: "Bai Qi"
-slug: "bai-qi"
 subtitle: "Military commander of the state of Qin during China's Warring States period whose campaigns against Han, Wei, Chu, and Zhao contributed to Qin's expansion and whose responsibility for the mass killing of surrendered soldiers at Changping remains a central aspect of his historical legacy."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "e49b7a6f-f8ec-4f1b-8b48-4a5ea947c8c6"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - bai-qi
   - ancient-china
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

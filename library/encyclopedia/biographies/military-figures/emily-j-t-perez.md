@@ -1,374 +1,840 @@
 ---
 title: "Emily J. T. Perez"
-slug: "emily-j-t-perez"
-subtitle: "Emily Jazmin Tatum Perez (1983–2006), U.S. Army Medical Service Corps second lieutenant, pioneering West Point cadet leader, and Iraq War officer whose example joined military professionalism, public-health service, and mentorship."
+subtitle: "Emily Jazmin Tatum Perez, United States Army Medical Service Corps officer, West Point cadet leadership pioneer, community health advocate, and the first African American female officer recognized as having been killed in combat in United States military history."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "339d46d2-6967-49ff-80fc-20e6f6a7ba30"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - emily-j-t-perez
   - united-states-army
-  - medical-service-corps
   - west-point
-  - military-history
-  - military-medicine
-  - military-education
+  - medical-service-corps
+  - african-american-military-history
+  - puerto-rican-americans
+  - women-in-the-military
   - iraq-war
   - operation-iraqi-freedom
-  - african-american-history
-  - women-in-the-military
   - military-leadership
+  - military-medicine
+  - track-and-field
+  - community-service
 
-written_by: "ChatGPT-6.2"
-written_date: "2026-12-03"
+written_by: "ChatGPT"
+written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview
 
-**Emily Jazmin Tatum Perez** (**February 19, 1983 – September 12, 2006**) was a **United States Army second lieutenant**, **Medical Service Corps officer**, and **United States Military Academy graduate** who became an important figure in the history of women and African Americans in American military service. At West Point she achieved distinction as a cadet academic leader, track-and-field athlete, mentor, and **brigade command sergeant major**—the first African American woman to hold that cadet leadership appointment. Commissioned in May 2005, she served with the **204th Support Battalion, 2nd Brigade Combat Team, 4th Infantry Division**, and deployed to Iraq later that year. She was killed on **September 12, 2006**, when an improvised explosive device struck the vehicle in which she was leading a convoy near **Al Kifl, Iraq**, at the age of twenty-three. [1–5]
+**Emily J. T. Perez**, born **Emily Jazmin Tatum Perez** (February 19, 1983 – September 12, 2006), was a second lieutenant in the United States Army Medical Service Corps and a graduate of the United States Military Academy at West Point. Her career is significant in the history of African American and Puerto Rican American military participation, the advancement of women in military institutions, and the responsibilities of junior Army officers during the Iraq War. American military and museum institutions identify her as the first Black female officer killed in combat in United States military history. She was also the first woman graduate of West Point to die in Iraq and the first member of the academy's Class of 2005 killed in combat. [1–5, 13]
 
-Perez's military significance rests on more than the circumstances of her death. Her career illustrates how a junior officer could exercise substantial responsibility in **medical support, troop welfare, and convoy operations**, even without serving in a combat-arms branch. It also reveals the overlap between institutional change and individual leadership: a woman from a mixed African American and Puerto Rican family held one of West Point's most visible cadet command appointments, excelled in a demanding academic and athletic environment, and then entered an Army operating amid the prolonged Iraq War. She belonged to the academy's **Class of 2005**, frequently remembered as the **“Class of 9/11”** because its members entered in summer 2001 shortly before the September 11 attacks and completed their education during the ensuing wars. [1, 3, 5–7]
+Born in Heidelberg, West Germany, into an American military family, Perez spent much of her childhood in Germany before moving to Maryland in 1998. She attended Oxon Hill High School, excelled in academics and track and field, and committed herself to community service. During adolescence, she established an HIV/AIDS ministry in her church and worked with the American Red Cross on public education concerning the disease. Her African American and Puerto Rican family background informed her identification as Afro-Rican. [1–3, 5, 11–12]
 
-The Army and Smithsonian identify Perez as the **first African American female officer killed in combat**; she was also the **first woman who had graduated from West Point to die in the Iraq War**. These distinctions should be stated precisely. Women and African American service members had borne military casualties before 2006, and a female West Point graduate had died in Afghanistan in 2005. Perez's importance does not depend upon implying otherwise. Her story is particularly well documented through Army records, West Point alumni testimony, interviews with relatives and soldiers, contemporary journalism, and objects preserved by the Smithsonian. These sources permit a substantial biography while also requiring care not to embellish undocumented battlefield details or treat commemorative praise as a substitute for evidence. [1–5, 8–11]
+Perez entered West Point in July 2001. The September 11 attacks occurred early in her first academic year, defining the broader historical circumstances in which her graduating class prepared for military service. She distinguished herself academically, participated in intercollegiate athletics, supported other cadets through tutoring and encouragement, and took part in religious and extracurricular activities. As a senior cadet, she attained the position of brigade command sergeant major, an unprecedented appointment for an African American woman at the academy. [1–3, 9–10, 14]
 
-## Biographical Information
+On May 28, 2005, she graduated and received a commission as a second lieutenant. Assigned to Charlie Company, 204th Support Battalion, 2nd Brigade, 4th Infantry Division, she entered operational service as a treatment platoon leader. She deployed to Iraq in late 2005 in support of Operation Iraqi Freedom and also led military convoys. On September 12, 2006, she was killed in action in Al Kifl, Iraq, at the age of twenty-three. [1–2, 4, 6–8]
 
-| Field | Details |
-| --- | --- |
+Her military decorations included the Bronze Star Medal and Purple Heart, and she received the National Collegiate Athletic Association's Award of Valor posthumously in 2008. Her life is commemorated through the work of her family, military institutions, museums, and the Emily J. T. Perez Foundation. The enduring significance of her career rests on both her pioneering achievements and the connections she established among service, education, athletics, public health, and military leadership. [3, 5, 10–11, 28–29]
+
+## Biographical Profile
+
+| Field | Information |
+|---|---|
 | Full name | Emily Jazmin Tatum Perez |
-| Commonly cited name | Emily J. T. Perez; Emily Perez |
+| Common name | Emily J. T. Perez |
 | Born | February 19, 1983 |
-| Birthplace | Heidelberg, West Germany (now Germany) |
-| Died | September 12, 2006, age 23 |
-| Place of death | Al Kifl (Kifl), Iraq, in the area south of Baghdad and near Najaf |
-| Parents | Daniel Perez and Vicki Perez |
-| Family background | African American and Puerto Rican; Perez described herself as “Afro-Rican” |
-| Childhood and youth | Primarily Germany; later Fort Washington, Maryland |
-| Secondary education | Oxon Hill High School, Maryland; graduated in 2001 |
-| Military education | United States Military Academy at West Point, Class of 2005 |
-| Commissioned | Second lieutenant, United States Army, May 28, 2005 |
-| Army branch | Medical Service Corps |
-| Unit | Company C, 204th Support Battalion, 2nd Brigade Combat Team, 4th Infantry Division |
-| Officer assignment | Treatment platoon leader; also performed convoy leadership duties |
-| Home station | Fort Hood, Texas (the installation's name at the time) |
-| Combat theater | Iraq, Operation Iraqi Freedom, 2005–2006 |
-| Cadet distinction | Brigade command sergeant major, first African American woman in the appointment |
-| Athletics | Army West Point track and field, including sprints, relays, and triple jump |
-| Decorations | Bronze Star Medal, Purple Heart, and other service awards reported by the Smithsonian |
-| Posthumous civilian honor | NCAA Award of Valor, presented January 2008 |
-| Burial | West Point Cemetery, West Point, New York; September 26, 2006 |
-| Primary classification | Military Figures — Army leadership, medical support, Iraq War, women in military service |
+| Birthplace | Heidelberg, West Germany (present-day Germany) |
+| Died | September 12, 2006 |
+| Place of death | Al Kifl, Iraq; also described in military records as the vicinity of Najaf |
+| Age at death | 23 |
+| Nationality | American |
+| Heritage | African American and Puerto Rican; identified as Afro-Rican |
+| Parents | Daniel and Vicki Perez |
+| Brother | Kevyn Perez, as recorded in the memorial biography |
+| Hometown | Fort Washington, Maryland |
+| Secondary education | Oxon Hill High School, Maryland, Class of 2001 |
+| Higher education | United States Military Academy, West Point, New York, Class of 2005 |
+| Graduation and commissioning | May 28, 2005 |
+| Academic distinction | Top tenth of her West Point graduating class; recognized for academic excellence |
+| Principal cadet leadership position | Cadet brigade command sergeant major |
+| Athletic participation | High school and collegiate track and field; sprints, relays, and triple jump |
+| Service branch | United States Army |
+| Officer branch | Medical Service Corps, Army Medical Department |
+| Military rank | Second lieutenant (O-1) |
+| Commissioned service | 2005–2006 |
+| Principal unit | Charlie Company, 204th Support Battalion, 2nd Brigade, 4th Infantry Division |
+| Home station | Fort Hood, Texas (historical designation at the time of service) |
+| Principal documented responsibility | Treatment platoon leader; convoy leadership duties in Iraq |
+| Military operation | Operation Iraqi Freedom |
+| Principal theater | Iraq, late 2005–September 2006 |
+| Death classification | Killed in action |
+| Principal military decorations | Bronze Star Medal; Purple Heart; Army Commendation Medal; other service medals, ribbons, and Combat Action Badge recorded by the Smithsonian |
+| Posthumous civilian recognition | NCAA Award of Valor, 2008 |
+| Burial | West Point Cemetery, New York |
+| Principal historical distinctions | Pioneering Black and Latina cadet brigade command sergeant major; first African American woman officer recognized as killed in combat; first woman graduate of West Point to die in Iraq |
+| Community involvement | Church HIV/AIDS ministry; American Red Cross education; tutoring; athletics; religious and peer support activities |
 
-## 1. Historical Significance
+The profile distinguishes Perez's appointment as a cadet leader from her commissioned military rank. The unit designation follows the Military Health System, National Museum of the United States Army, and multiple Smithsonian object records rather than an inconsistent division identification in one Smithsonian narrative profile. [1–8]
 
-Emily Perez belongs to a generation of officers educated at the intersection of two eras in American military affairs. Cadets arriving at West Point in the summer of 2001 encountered an institution with longstanding traditions of commissioning officers for national defense. The September 11 attacks transformed the environment in which that class would serve. By their graduation in 2005, the United States was conducting operations in Afghanistan and Iraq, and the professional expectations placed upon new lieutenants were shaped by repeated deployments, counterinsurgency challenges, force-protection demands, and battlefield conditions in which an ostensibly supporting mission could be exposed to lethal attack. [1, 3, 4, 7]
+## 1. African American Military Participation before Perez's Birth
 
-Perez's career is a particularly clear example of **leadership below the level of famous generals or major battlefield commanders**. She did not direct a theater campaign, formulate national policy, or oversee a large army. Her authority was exercised among fellow cadets and then soldiers in a small military unit. Such leaders mattered because war is not sustained by strategic decision alone. Medical care, transportation, discipline, maintenance, mutual confidence, communications, and movement between positions were necessary to keep deployed forces operational. A junior officer who accepted responsibility for a convoy or treatment platoon participated directly in that wider system. [1, 12, 13]
+African American military service long preceded the integration of American officer-training institutions. Black soldiers participated in the nation's wars while confronting statutory segregation, discriminatory promotion practices, and restrictions on access to commissions. The history of West Point reflects this tension between formal military service and unequal institutional opportunity.
 
-She also represents a significant moment in the history of **military institutional inclusion**. The presence of women at West Point followed a much longer struggle over women's eligibility for military training and authority. Perez's appointment as cadet brigade command sergeant major offered a highly visible measure of an individual's leadership standing among her peers, rather than proof that every institutional obstacle had disappeared. Her identity was not incidental to the milestones recorded by Army and museum histories, but her record should not be reduced to identity alone. Academic performance, athletics, practical service, and soldiers' recollections all explain why she earned respect. [1, 2, 5, 6]
+Henry Ossian Flipper became the first African American graduate of the United States Military Academy in 1877. Subsequent pioneers, including Charles Young and Benjamin O. Davis Jr., advanced through institutions that continued to impose substantial racial barriers.
 
-Finally, her death raised questions that cannot be answered simply by listing medals. It demonstrated the risks faced by supply and medical-support personnel on Iraqi roads, the human cost of a long war, and the burden borne by families and communities. Her continuing remembrance by West Point, the Army, national museums, the collegiate athletic community, and relatives provides a case study in how a short military career can acquire lasting public meaning. [1, 3, 8–10, 14]
+Executive Order 9981, issued by President Harry S. Truman in 1948, established a federal policy of equal treatment and opportunity in the armed forces. Implementation required institutional change over subsequent years. Perez's military career belonged to the generations that entered the service after these earlier struggles, but her achievement cannot be understood apart from them. [15, 17]
 
-## 2. Family Background and Early Life in Germany
+## 2. The Admission of Women to the United States Military Academy
 
-Perez was born on **February 19, 1983, in Heidelberg, West Germany**, while her family was connected to the United States military presence in Europe. Her father, **Daniel Perez**, was an Army noncommissioned officer, and her mother, **Vicki Perez**, became an important guardian and interpreter of her daughter's memory after 2006. Growing up in a military household meant that the Army was not an abstraction encountered only through school lessons or patriotic observances. It was part of family life, geographic movement, and the everyday routines of service members and their dependents. [1, 2, 6, 7]
+For most of its history, West Point restricted admission to men. Congressional authorization in 1975, signed into law by President Gerald Ford, opened the federal service academies to women. The first women enrolled at West Point in 1976, and sixty-two completed the program in 1980.
 
-The family had a wider history of military service. A West Point memorial account reports that her grandfather **Bill Gunter** served with the **24th Infantry Regiment**, associated with the Buffalo Soldiers; that a great-uncle, **Eugene Harrison**, died while serving in the Marine Corps during World War II; and that other relatives served during Vietnam and Desert Storm. These are details preserved in family-oriented commemorative testimony, not a substitute for individual service records. They nonetheless help explain why military service and public responsibility had a recognizable place within Perez's family history. [6]
+Pat Locke and Joy Suzanne Dallas Eshelman were among the pioneers of this initial graduating class and are recognized by the Smithsonian as the first African American women to graduate from the academy.
 
-Perez spent much of her childhood in Germany, and her family relocated to **Maryland in 1998**, during her teenage years. Her childhood should not be described as a simple uninterrupted path toward the Army. Her mother later recalled that Perez initially had reservations about attending West Point, notwithstanding the family's military background. In other words, military experience within the family created familiarity with service, but did not automatically determine her vocational choice. [1, 3, 6]
+Perez entered West Point twenty-five years after the first admission of women. Her achievement as a senior cadet leader represented advancement within an institution that had already undergone formal integration but in which additional milestones of representation remained possible. She was not the first woman or the first Black woman to graduate from West Point; her distinction concerned the senior leadership appointment she earned. [15–16]
 
-Sources recall an active young person involved in church, organized youth groups, athletics, and education. Those memories are most useful when tied to documented activity rather than to claims that a future military destiny was visible from birth. The historical pattern is of **leadership gradually developing through participation and responsibility**, followed by a deliberate decision to pursue an Army commission. [2, 3, 5]
+## 3. Birth in Heidelberg and the American Military Presence in Germany
 
-## 3. African American, Puerto Rican, and Military Identities
+Emily Jazmin Tatum Perez was born on February 19, 1983, in Heidelberg, then part of the Federal Republic of Germany. Her birth occurred during the later Cold War, when the United States maintained a substantial military presence in West Germany as part of its European defense commitments.
 
-Perez's family heritage included **an African American mother and a father of Puerto Rican background**. The Smithsonian reports that she described herself as **“Afro-Rican.”** This self-description matters because it preserves a dimension of her identity not captured by treating the categories *Black*, *Hispanic*, *Latina*, and *Puerto Rican* as mutually exclusive. Her life took place within an American military system whose personnel and officer corps included individuals with overlapping racial, cultural, national, and geographic experiences. [2, 5]
+She was born into a military household rather than into German civilian military institutions. The National Museum of the United States Army records that her father served in the American Army and that she spent most of her childhood in Germany.
 
-The classification issue also affects the language of historical milestones. Sources variously call Perez the first **African American woman**, first **minority woman**, or first **Black and Hispanic woman** to hold West Point's high cadet command-sergeant-major appointment. These formulations often point to the same appointment but reflect the institutions' different descriptive vocabularies. In this biography, the most consistent formulation is that **she became the first African American woman to serve as cadet brigade command sergeant major**. Broader claims about which racial or ethnic category was first should be attached to their source rather than treated as separately established facts. [1, 2, 5, 6]
+Her birthplace is significant context for a biography that crosses several geographic settings: a military upbringing overseas, adolescence in the Washington metropolitan area, professional education in New York, commissioned service associated with Texas, and deployment to Iraq. It should not be mistaken for evidence of German nationality or a separate German military affiliation. [1–3, 6]
 
-Military service had already been an important arena in the history of African American and Puerto Rican communities. The connections included family service, contested access to assignments and promotion, and the development of professional identities in which ethnic background and military obligation coexisted. Her grandfather's reported service with the 24th Infantry Regiment is especially significant as a family link to the history of African American professional soldiers, though it does not in itself establish a direct institutional lineage from his regiment to her later assignment. [6]
+## 4. Family Background and a Multigenerational Military Tradition
 
-Perez's achievements should be understood both as **personal achievements** and as part of a broader history of changing access to military leadership. They are not evidence that every previous barrier had been eliminated or that the military's treatment of all service members was uniform. More precisely, they show how an individual cadet demonstrated excellence within an institution whose leadership opportunities had evolved over generations. [1, 5, 7]
+Perez's parents were Daniel and Vicki Perez. Her father served as an Army noncommissioned officer, and the family's historical experience included military service across several generations.
 
-## 4. Secondary Education and Public-Health Service
+The memorial published by the West Point Association of Graduates identifies her grandfather Bill Gunter with the 24th Infantry tradition associated with the Buffalo Soldiers. It also records the Marine Corps service of relatives Eugene and Hylan Harrison and the Army service of Elmer Sargent, who attained the rank of sergeant major.
 
-After moving to Maryland, Perez attended **Oxon Hill High School**, graduating in **2001** near the top of her class. A West Point alumni memorial reports a **4.6 grade-point average** and a position among the school's **top ten graduates**, while other institutional summaries use the more general description *top ten percent*. The narrower ranking is attributed to the alumni account; it should not be silently substituted for the different descriptions used in other sources. Her school record was strengthened by athletic performance and student leadership. [1, 5, 6]
+These accounts establish that military institutions were familiar to Perez from childhood. They do not imply that she was obligated to pursue the same profession. Her family later recalled that her decision to attend West Point emerged through direct exposure to the academy and was not predetermined by her childhood. [2, 11]
 
-Perez's interests extended beyond classroom and competition. She helped establish an **HIV/AIDS ministry** in her church and participated in **Red Cross education and service activities**. Contemporary reporting identified her involvement with the **Peace Baptist Church** and with an Alexandria-area Red Cross peer-education program. These projects addressed the social stigma surrounding HIV and AIDS as well as the need for better public understanding of the disease. The available record supports her activity as a young advocate and educator; it does not require describing her as the sole creator of all later public-health work associated with those organizations. [1–3, 6, 11]
+## 5. African American and Puerto Rican Heritage
 
-Those efforts are significant in relation to her later selection of the **Medical Service Corps**. A person who had been willing to discuss illness, discrimination, and support for vulnerable people in civilian life subsequently entered a branch devoted to organizing medical operations in military service. It would be overstated to say that one experience mechanically caused the other. The more defensible conclusion is that a concern for the welfare of others appears repeatedly in independent accounts of her early service, academic life, and officer career. [1, 3, 6]
+Perez's father had Puerto Rican ancestry, and her mother was African American. The Smithsonian records that she described herself as Afro-Rican, connecting both parts of her family identity rather than treating them as mutually exclusive.
 
-School coaches and acquaintances interviewed after her death remembered exceptional drive and a willingness to take on duties that demanded more than talent alone. Such recollections can be affectionate and selective, but their agreement with concrete accomplishments—graduation ranking, athletic participation, volunteer activity, and later cadet appointments—gives them meaningful context. They show the formation of habits of preparation and responsibility that she carried into a military education. [3, 6, 11]
+This identification matters to the historical interpretation of her position within the Army. Her accomplishment has been commemorated in both African American and Latino military history, including museum interpretations that place her within the history of Black women in military service.
 
-## 5. Choosing the United States Military Academy
+The description of her heritage should preserve the identity recorded in reliable sources. It does not establish every detail of her family's migration history, cultural practices, or ancestry. Such information would require more specific family records or testimony. [3, 5]
 
-Perez did not regard an appointment to West Point as inevitable. Her mother recalled that a **summer program at the academy** changed her view of military education. The West Point Association of Graduates preserves a family recollection that she initially saw the program as an experience that might improve her résumé, but encountered a community of cadets whose cooperation, structure, and shared purposes drew her toward a different decision. Because this account rests on family remembrance, its reported dialogue should be treated as recollection rather than a stenographic record. [3, 6]
+## 6. Childhood Overseas and the Military Family Environment
 
-Admission to West Point involved more than a wish to serve. Candidates confronted competitive academic, physical, and leadership expectations, followed by an education that combined college study with military training and preparation for commissioned duty. Perez entered in **July 2001**, joining a class whose trajectory would be profoundly changed within weeks. The dates matter: her decision to attend West Point preceded the September 11 attacks; it was **not a response to the attacks**. [1, 6, 7]
+Growing up in a military family overseas placed Perez within a community connected to American military institutions and the experiences of families stationed abroad.
 
-Her move to the academy also connected different forms of leadership. She had already demonstrated public-speaking ability, interest in organized service, and athletic competitiveness. At West Point those strengths entered a formal system of cadet responsibility in which peer instruction, discipline, academic accomplishment, and performance under pressure all carried weight. Acceptance into the Corps of Cadets was a beginning, not proof that her later rank or military record had been predetermined. [1, 3, 6]
+The Maryland Women's Hall of Fame biography records her participation in the first European chapter of Jack and Jill of America, an organization concerned with the development of children and youth. This connection provides an additional example of organized community engagement during her formative years.
 
-This distinction is important for biography. Commemorative writing often turns a life into a seamless narrative of destiny. The documented decision to attend the summer program, followed by a changed assessment of the academy, instead reveals a young person considering alternatives and responding to a demanding institution. That is a more useful example of agency than portraying a career that could only have ended in uniform. [3, 6]
+The available biographies establish broad features of her childhood but not a complete record of her schools, residences, friendships, or family postings in Germany. It would therefore be inappropriate to construct a detailed childhood chronology from assumptions about the experiences of other military dependents.
 
-## 6. West Point and the Class of 9/11
+Her later involvement in education, religious life, athletics, and military leadership provides firmer evidence of the interests she carried into adolescence and young adulthood. [1, 5]
 
-The events of **September 11, 2001**, occurred when Perez was a newly arrived cadet. As a result, the **Class of 2005** later acquired the designation **“Class of 9/11.”** The phrase described the historical experience of entering a military academy before the attacks and graduating in the era of the Afghanistan and Iraq wars. It did not mean that the members were admitted after September 11 or that they all adopted identical views about subsequent operations. [1, 6, 7]
+## 7. Relocation to Maryland in 1998
 
-Cadet life demanded academic work, physical training, inspections, institutional discipline, and service within a hierarchy whose purpose was to prepare future officers. Those requirements existed before the attacks, but the prospect of actual wartime deployment became increasingly immediate. By the time Perez graduated in **May 2005**, the Iraq War had entered its third year, and newly commissioned lieutenants might expect early overseas responsibility. [1, 3, 7]
+Perez's family returned to the United States in 1998 and settled in the Fort Washington area of Maryland. She entered the Maryland school system during her teenage years, with the Smithsonian placing the transition in the tenth grade.
 
-The class designation is especially prominent in accounts of Perez's death because she became the **first member of that graduating class to die in combat**. Her death made the abstract connection between professional military education and war exceptionally concrete for cadets and alumni. It also focused attention on the experience of a class whose entry into military service coincided with an unusually consequential change in United States foreign and defense policy. [1, 3, 8, 11]
+Fort Washington is located in Prince George's County near Washington, D.C. The region became the setting for her high school years and her community service activities.
 
-The historical significance of this sequence should not eclipse the individual cadet years between 2001 and 2005. Perez was not simply awaiting a future battlefield assignment. She developed as a student, teammate, community participant, and leader, earning responsibility through activities that made their own demands. Her success and the loss of her life are both part of the record, but they are not the same event. [1, 6, 9]
+The relocation brought her from an overseas military community into a metropolitan American environment where she could participate in local educational, athletic, religious, and voluntary organizations. These institutions provided much of the documented background to her decision to seek admission to West Point.
 
-## 7. Scholarship, Tutoring, and Cadet Development
+Contemporary reporting and later memorials identify Fort Washington as her hometown, while Heidelberg remained her birthplace. Both places belong to the historical record without contradiction. [1, 3, 12, 27]
 
-At West Point, Perez demonstrated academic achievement as well as strong practical leadership. A memorial published by the academy's Association of Graduates reports that she graduated in the **top ten percent of her class** and earned the **Star Wreath**, a recognized distinction associated with academic performance. Army West Point Athletics also documents her appearance on the **Patriot League Academic Honor Roll** during her first year. These indicators are more precise than the generic label *excellent student* sometimes employed in commemorative accounts. [6, 9]
+## 8. Academic Achievement at Oxon Hill High School
 
-Other cadets recalled that she spent free time tutoring classmates and encouraging those considering leaving the academy. The accounts portray academic competence not merely as a personal credential but as a resource she shared. Helping a cadet who struggled with coursework did not give Perez formal command of that cadet; it demonstrated a different form of influence rooted in availability, reliability, and mutual obligation. [1, 3, 6]
+Perez attended Oxon Hill High School in Maryland and graduated in 2001. Institutional biographies consistently describe her as an outstanding student.
 
-Her educational work also helped build relationships across the cadet community. West Point combined competition for honors and appointments with a culture of common military responsibility. Perez's ability to succeed while offering assistance to peers suggests that she approached achievement as compatible with cooperation. This is a reasoned interpretation of several documented behaviors, rather than an assertion that every fellow cadet responded to her identically. [1, 6, 9]
+The West Point Association of Graduates memorial gives a reported grade-point average of 4.6 and places her among the school's ten leading graduates. The GPA is preserved as reported; its relationship to weighted coursework cannot be established without the school's contemporary grading policy and her transcript.
 
-The distinction matters for later officer service. Professional military leadership includes the ability to maintain competence, communicate expectations, identify a subordinate's difficulty, and provide help without abandoning standards. The Army's 2020 account of her mother and fellow soldiers repeatedly emphasizes these qualities. It is appropriate to connect those reports with the evidence of tutoring and peer mentorship, while recognizing that no surviving account allows a complete assessment of every cadet or soldier under her influence. [1, 3]
+Academic success was important to a competitive appointment to West Point, but it was only one dimension of her preparation. Athletics, community involvement, character, and leadership potential also formed part of the record through which she became known.
 
-## 8. Track and Field: Competitive Performance and Team Responsibility
+Her accomplishments at Oxon Hill establish a pattern of sustained achievement before she entered formal military education. They also identify the important contribution of civilian institutions to the development of future military leaders. [1–3, 5]
 
-Perez competed for **Army West Point track and field** in sprinting, relay events, and the triple jump. Army athletics records establish that she participated in the **200-meter dash**, **60-meter dash**, and **100-meter dash**, and that she contributed to relay competition. She won a 200-meter race at the **Post Penn Relays** early in her collegiate career and placed fourth in the 60 meters at the Patriot League Championships during her junior year. Such details identify an actual competitive record rather than an unspecified description of athletic promise. [9, 15]
+## 9. High School Track and Field
 
-In her senior season, the Army program needed a competitor for the **triple jump**. Her coach recalled that she accepted the task despite limited prior experience and performed well enough to earn a high finish at league competition. The account also credits her participation in a winning **4-by-100-meter relay** and other sprint events. These performances were significant in a team context, where points accumulated by athletes in different events could affect the overall result. [6, 15]
+Perez was an accomplished track athlete at Oxon Hill High School and served as a team captain. Her high school competition preceded her recruitment into the Army's intercollegiate athletic program.
 
-The relationship between athletics and military leadership deserves interpretation without exaggeration. Running a sprint is not equivalent to leading a convoy through an area threatened by bombs. Yet athletic preparation can reinforce discipline, training under pressure, cooperation, and an ability to accept an unfamiliar assignment. Coaches remembered Perez partly for her willingness to fill a team need rather than limiting herself to her strongest event. [6, 9, 15]
+Track and field demanded both personal performance and contribution to a team. Sprinting and relay events required different forms of preparation, while team captaincy added responsibilities relating to fellow athletes and the conduct of a school program.
 
-Track also connected her to a network of classmates who remained important in the public remembrance of her life. Fellow athletes attended her burial, recalled her intensity and warmth, and described how news of her death affected their understanding of the war. The athletic record thus belongs both to the development of her leadership and to the social history of how her academy community experienced bereavement. [9, 11]
+The high school record is less complete in the readily accessible public sources than her collegiate athletic history. Exact school records, season-by-season results, and particular championship titles should be recovered from contemporary athletic archives before being added to a detailed statistical register.
 
-## 9. Cadet Brigade Command Sergeant Major
+Her established combination of academic performance and athletic leadership made her well suited to the multidimensional expectations of military academy education. [1, 3, 5, 9]
 
-Perez's most widely recognized West Point leadership distinction was her appointment as **cadet brigade command sergeant major**, described by Army and museum sources as the first such appointment held by an African American woman. Army West Point Athletics described the position as the **second-highest ranking appointment in her senior class**. The role placed her within the Corps of Cadets' command structure and involved visible responsibility for discipline, standards, welfare, and communication among cadets. [1, 5, 9]
+## 10. Religious Upbringing and Peace Baptist Church
 
-The title requires precision. She was a **cadet** command sergeant major; she did not receive an enlisted Army command-sergeant-major rank before her officer commission. West Point uses cadet ranks and appointments as educational instruments within the Corps. Once she graduated and was commissioned, her formal Army rank was **second lieutenant**, an officer grade. Confusing these two systems would produce the misleading impression that she held a senior enlisted rank in the operational Army and then changed career tracks. [1, 5, 6]
+Perez's family participated in Christian religious life, and she became active in her church while living in the Washington metropolitan area. Contemporary reporting associates her public health initiative with Peace Baptist Church in Washington, D.C.
 
-Accounts of her cadet leadership emphasize exacting standards and strong concern for classmates. The nickname **“Taz”**, a reference to the Tasmanian Devil, reflected what peers perceived as unusual energy and intensity. These descriptions are consistent with the responsibilities of the position, but they are partly the language of personal remembrance. They should not be read as evidence of particular disciplinary actions for which no record is presented. [1, 3]
+Her involvement extended beyond attending services. Religious community became a setting in which she took responsibility for others and participated in activities with a wider social purpose. Her later record at West Point, and accounts of her religious activities during deployment, indicate continuity in these commitments.
 
-Her appointment was historically notable because of **the visibility of the office** as well as the precedent it established. It demonstrated that a Black woman could be selected for a leading cadet responsibility at the nation's oldest federal service academy. It did not mean she independently restructured the academy or held ultimate authority over its policies. The significance lies in her competitive achievement within the institution and the example that achievement provided to women and cadets from historically underrepresented backgrounds. [1, 2, 5, 9]
+Religion is consequently relevant to her biography as a documented element of personal formation and service. Its historical significance does not require attributing unrecorded theological positions to her or treating every aspect of her military decision-making as the product of a particular religious explanation. [2, 6, 11–12]
 
-## 10. Faith, Service, and the Cadet Community
+## 11. Establishment of an HIV/AIDS Ministry
 
-Religion was a visible element of Perez's life, according to accounts from her family, classmates, and the academy's alumni association. She participated in a **gospel choir**, attended Christian worship, and drew upon religious reading for personal guidance. A West Point memorial specifically recalls her participation in Baptist services and her use of scripture to encourage fellow cadets. These recollections describe her own convictions and practices; they should not be generalized into claims about the beliefs of everyone with whom she served. [6, 9]
+As a high school student, Perez helped establish an HIV/AIDS ministry through her church. Her initiative addressed a public health issue that remained associated with substantial social stigma.
 
-She also helped establish the academy's **IgKnightors dance team**, described in the alumni memorial as an early cadet dance initiative. The dance team, choir, athletic activities, and tutoring illustrate the range of her participation in the institution. West Point's formal structures were important, but cadets also developed friendships and informal support networks through shared interests. Perez belonged to more than one of these communities. [6, 9]
+The ministry's existence illustrates her willingness to organize community service before she entered either a military academy or a professional medical institution. Its documented educational and supportive purposes connect the concerns of vulnerable people with the capacity of a local religious organization to respond.
 
-Personal faith and public-health activity were not necessarily separate spheres for her. Sources connect her church involvement in Maryland to an HIV/AIDS ministry, while later accounts recall prayer, singing, and encouragement during military training and deployment. Historical description can identify this continuity without claiming access to private motivations that were not recorded. [2, 3, 6]
+The surviving summaries do not establish a complete program history, formal budget, number of participants, or measurable health outcomes. The significance of her role therefore lies in the initiative itself and its relationship to her wider record of public service, rather than in unverified claims of a particular scale of impact. [1–3, 5, 12]
 
-In Iraq, fellow soldiers remembered her as a person who took responsibility for others and continued to sing and participate in religious life. The West Point alumni memorial states that she served as a **choir director at a forward operating base**. That recollection adds to the picture of a commissioned officer whose relationships with other people were not exhausted by duty rosters and convoy schedules. It also emphasizes a basic biographical point: the people commemorated as military casualties had personal, intellectual, cultural, and spiritual lives beyond the circumstances in which they died. [3, 6]
+## 12. American Red Cross Education and Volunteer Service
 
-## 11. Graduation and Commissioning in 2005
+Perez also volunteered in activities associated with the American Red Cross. Her work included education concerning HIV/AIDS and the social stigma experienced by people affected by the disease.
 
-On **May 28, 2005**, Perez graduated from West Point and received a commission as a **second lieutenant** in the United States Army. The graduation marked the conclusion of four years of military and college education and the beginning of a different professional relationship to soldiers and command. Cadet leadership positions were educational appointments; a commission carried legal responsibilities and placed the new officer within the operational Army. [1, 4, 6]
+This experience was distinct from formal medical practice. Her responsibilities as a young volunteer should not be confused with clinical diagnosis, treatment, or a professional health care credential. They belonged to the community education and support functions of a voluntary organization.
 
-She entered the **Medical Service Corps**, part of the Army's medical establishment. The branch encompasses officers concerned with the administration, organization, and delivery of medical support, among other specialties. For Perez, it offered an opportunity to link professional military service with duties directed toward soldiers' health and welfare. Her selection should not be taken to mean that she was a physician or registered nurse. Her recorded appointment was that of a **Medical Service Corps officer and treatment platoon leader**. [1, 4, 12]
+The Red Cross involvement complemented her church initiative, demonstrating engagement through both religious and secular civic institutions. It was an early instance of the organizational and interpersonal dimensions of health-related service that would remain relevant when she later selected an Army medical branch. [1–3, 11–12]
 
-After commissioning, she was assigned to the **204th Support Battalion** in the **2nd Brigade Combat Team, 4th Infantry Division**, then associated with **Fort Hood, Texas**. The assignment placed her in a brigade support structure responsible for sustaining deployed forces, rather than in a division headquarters or one of the infantry battalions she supported. The distinction is essential to understanding her actual work: the importance of her duties lay in enabling the brigade's operations, not in commanding a major combat formation. [1, 4, 5, 12, 13]
+## 13. The Decision to Pursue a Military Commission
 
-The transition was rapid. Army histories commonly identify **December 2005** as the month in which her unit deployed to Iraq, about seven months after graduation. A West Point alumni memorial gives **November 25, 2005**, for her departure to Forward Operating Base Kalsu. Rather than manufacture a false consistency, the more cautious formulation is that she departed for the Iraq deployment in **late November or December 2005**. The exact distinction may represent a difference between individual travel, movement through intermediate sites, and the deployment month recorded by institutional summaries. The available sources do not permit that explanation to be treated as established. [1, 4–6]
+Although Perez grew up in a family connected with military service, her decision to become an officer developed gradually.
 
-## 12. Medical Service Corps Duties and the Treatment Platoon
+The memorial biography and later recollections by her mother describe a summer leadership program at West Point that altered her assessment of military education. Exposure to the academy's community and its leadership environment helped establish her interest in obtaining an appointment.
 
-Perez was assigned as **treatment platoon leader in Company C**, the medical company of the **204th Support Battalion**. The mission of such a unit was connected to the treatment and stabilization of casualties, routine medical needs, and the organization of further medical evacuation and support. Medical service within a deployed brigade required coordination among clinicians, enlisted medics, officers, transport personnel, and the wider logistical system. [1, 4, 12]
+The episode is important because it preserves a decision-making process rather than treating a military career as an inherited obligation. The family accounts are retrospective and should be understood as recollections of her formative decisions, not as a complete contemporaneous record of every reason for applying.
 
-A contemporaneous April 2006 Army public-affairs report described **Company C's aid station at Forward Operating Base Duke**. It reported a staff that included combat medics, physicians, physician assistants, a nurse, and other medical specialists. It also described treatment capabilities ranging from routine sick call to casualty stabilization, patient holding, and limited diagnostic services. These figures and responsibilities relate to the **company and facility**, not to a personally documented inventory of every asset under Perez's direct control. They provide the organizational context for her officer assignment. [12]
+Her admission in 2001 brought the earlier strands of academic distinction, athletics, community service, and family experience into a common professional setting. [2, 11]
 
-The distinction between **medical service officer** and **medical practitioner** is important. Medical organizations depend on professionals who provide hands-on clinical treatment, but also on officers who coordinate teams, equipment, schedules, movement, communication, and the conditions that allow clinical work to be completed. Describing Perez as a medical-service leader respects the nature of her commission without attributing a professional medical credential she is not documented to have held. [1, 4, 12]
+## 14. Appointment to West Point
 
-Army support personnel could not necessarily remain within a protected medical facility. Medical and logistical functions were distributed across installations; people, medicines, equipment, and units had to move over roads that were vulnerable to attack. For Perez, this operational reality meant that a treatment platoon leader could also take responsibility for convoy missions. The distinction between the medical mission and the danger of a military road movement would become central to accounts of her final deployment. [1, 3, 12, 13]
+Perez obtained an appointment to the United States Military Academy and arrived in July 2001 after completing high school.
 
-## 13. The 204th Support Battalion in Iraq
+West Point's institutional function is to prepare future commissioned Army officers through a combination of undergraduate education, military development, physical training, and character formation. It is a federal service academy rather than a civilian university with a separate optional military component.
 
-The **204th Support Battalion** served with the **2nd Brigade Combat Team, 4th Infantry Division**, in the Iraq theater during 2005–2006. Its work formed part of the brigade's sustainment network: transporting supplies, maintaining equipment, assisting with repairs and recovery, and providing medical support. A July 2006 report published through the Defense Visual Information Distribution Service (DVIDS) described the battalion's continuing logistical missions during a planned move from **Forward Operating Base Duke** toward **Forward Operating Base Kalsu**. [13]
+Admission did not itself confer a commissioned rank. Perez entered as a cadet and remained within the structured education and training process until graduation in 2005.
 
-This contemporaneous report helps explain the environment without pretending that Perez participated in every described activity. The battalion needed to keep delivering supplies even while transferring equipment and preparing facilities. Its logistical-package runs continued during the transition. Each movement had to be organized in relation to route conditions, personnel, vehicles, communications, and the demand for supplies. A mission that might appear administrative on a headquarters schedule remained a hazardous military operation for the people traveling between bases. [13]
+The available biographical sources do not identify all details of her congressional or other nomination pathway. It is therefore appropriate to record her acceptance of the appointment without assigning it to a particular nominating official or scholarship mechanism. [1–2, 18]
 
-The brigade operated during a period of violent insurgency, attacks on transportation routes, and efforts by American and Iraqi forces to transfer or reorganize control over different areas. Descriptions of a particular 2006 operation should be located within that broader conflict, not treated as evidence that all threats in the region were identical or that the brigade's public statements supplied a complete account of Iraqi civilian experiences. Public-affairs reports are especially useful for verifying unit missions and dates; their explanatory framing reflects the perspective of the force publishing them. [12, 13]
+## 15. Cadet Basic Training and the Transition to Military Education
 
-Sources place Perez with the battalion in the **Al Kifl/Najaf-area road network** and at facilities including Kalsu in the southern approach to Baghdad. Some summaries refer simply to **southern Iraq near Najaf**, while casualty records describe **Kifl**. Such terms reflect different geographic levels of description and should not be combined into an invented precise route. There is no reliable basis here for specifying an exact roadway, convoy size, or minute-by-minute itinerary beyond what the documented accounts state. [1, 5, 8]
+The academy required incoming cadets to undertake a demanding transition from civilian education to military life. The contemporaneous framework preserved in West Point's academic catalog describes cadet basic training as an introduction to military skills, physical conditioning, discipline, responsibility, and teamwork.
 
-## 14. Convoy Leadership and Responsibility for Soldiers
+For Perez and other incoming members of the Class of 2005, this process established the institutional expectations under which they would continue their education.
 
-Although trained as a Medical Service Corps officer, Perez performed **convoy command** duties. The National Museum of the United States Army explains that she frequently led Humvees between military installations and that fellow soldiers remembered her willingness to ride in the **lead vehicle**. These accounts illuminate the operational responsibilities of junior officers in Iraq, where the threat from roadside explosives crossed traditional distinctions between combat and support units. [1]
+The general course descriptions provide evidence about the academy's training system, but they do not constitute Perez's individual training record. Her personal evaluations, scores, and specific assignments during that period are not established by the public biographies.
 
-Her leadership attracted attention partly because she accepted a task whose risks were unmistakable. An Army interview with her family in 2020 reports that she **volunteered to lead a convoy on September 12, 2006**, replacing a less-experienced leader. The decision is documented through later recollection and Army reporting. It should not be expanded into an unsupported account of a formal written order, a particular tactical plan, or a discussion among officers for which no independent record has been presented. [3]
+Her subsequent progress through successive cadet leadership responsibilities demonstrates that she successfully advanced within the system. [1–2, 18–20]
 
-A convoy commander needed to balance mission completion with the welfare of soldiers. The commander did not eliminate the danger from an explosive device merely by exercising care or professionalism. Rather, command entailed assessing and accepting responsibilities within conditions shaped by route intelligence, available equipment, traffic, coordination, and uncertain threats. Perez's presence at the front of the convoy was later remembered as an example of leading from the front; it should not be taken as proof that officers in other positions were less brave or effective. [1, 3, 13]
+## 16. The September 11 Attacks and the Class of 2005
 
-The emphasis on troop welfare was consistent with accounts from her cadet years. She had tutored peers, encouraged classmates, and taken seriously the duties of an institutional leader. As an Army lieutenant, she was remembered by soldiers for attention to their well-being and a willingness to share danger. These parallel descriptions are persuasive as a pattern of conduct, though the testimony remains retrospective and cannot establish that every soldier under her command had the same experience. [1, 3, 6]
+Perez had entered West Point only several weeks before the terrorist attacks of September 11, 2001. Those events changed the circumstances under which her class would prepare for future Army service.
 
-## 15. Death at Al Kifl, September 12, 2006
+The ensuing military operations in Afghanistan and the later war in Iraq meant that the academy's 2005 graduates entered commissioned service amid sustained overseas operations. The class became commonly associated with the designation Class of 9/11 because its members experienced the national transition to war during their first year.
 
-On **September 12, 2006**, Perez was leading a convoy in the vicinity of **Al Kifl, Iraq**, when an **improvised explosive device** detonated at or near her Humvee. She was killed in the attack at the age of **twenty-three**. Official and institutional reports consistently identify the date, rank, unit, general location, and use of an explosive device. The National Museum of the United States Army places the incident at approximately **11 p.m.** and reports that three other soldiers in her vehicle were evacuated and survived. [1, 4, 5, 8]
+Perez had already chosen West Point before the attacks. It would therefore be inaccurate to describe them as the cause of her original decision to apply. Their importance is instead the historical context in which she completed her education and accepted the responsibilities of an Army officer. [1, 14]
 
-The reports differ somewhat in their phrasing: some say the device exploded **under** the vehicle, others that it detonated **near** the Humvee or struck the lead vehicle. These are not grounds for inventing a more detailed blast reconstruction. The historically secure description is that a roadside improvised explosive device attacked the vehicle in which Perez was traveling on a convoy mission. Similarly, the place is variously described as **Kifl**, **Al Kifl**, or **near Najaf**; the labels should be understood as referring to the same general incident without claiming perfect correspondence in every geographical detail. [1, 4, 5, 8]
+## 17. Academic and Military Education at West Point
 
-Accounts from soldiers and later family interviews describe the death as immediate. The Army's 2020 article recounts how Perez's mother learned this detail from a former soldier who was present. This is an important part of the family's experience of loss, but it should be identified as witness testimony rather than a substitute for an independently published forensic report. There is no need to dramatize the scene or invent Perez's last words. [1, 3]
+Perez distinguished herself within a system that combined academic instruction with practical leadership responsibilities and physical development.
 
-The attack reveals a defining problem of Iraq War military operations: the hazardous movement of personnel carrying out **support and medical missions**. A second lieutenant did not have to be assigned to infantry or armor to face fatal battlefield risk. Perez was killed while exercising responsibility in the unit to which she had been assigned, under conditions where conventional distinctions between front line and rear area had limited practical meaning. [1, 4, 12, 13]
+The academy's course records from the period show that military development was not confined to classroom theory. Cadets assumed increasing responsibilities for other members of the Corps, received evaluations from multiple institutional sources, and were expected to demonstrate professional and ethical conduct.
 
-## 16. Gender, Race, and the Boundaries of Combat Service
+The specific courses Perez completed, grades she received, and details of her academic research would require examination of her individual academic record. Nonetheless, her academic distinction and advancement to one of the Corps' senior cadet appointments establish her strong overall performance.
 
-The Army and Smithsonian identify Perez as the **first African American female officer killed in combat**. She is also commonly identified as the **first female West Point graduate to die in Iraq** and the **first member of the Class of 2005 to die in combat**. Each description identifies a specific historical category and should be repeated with the qualifying language intact. The first claim does **not** mean that no African American woman had served in a war zone or suffered a military death before 2006. The second does **not** mean that Perez was the first female graduate of West Point to die in either Afghanistan or the post-September 11 wars. [1–5, 8, 11]
+Her career supplies an example of the relationship between education and leadership preparation without requiring an unsupported claim that academic achievement alone caused her subsequent promotion within the cadet hierarchy. [2, 18–20]
 
-Her Medical Service Corps assignment is also critical to understanding the relationship between gender policies and battlefield realities. At that time, women were restricted from various direct ground-combat assignments, yet women serving in support, transportation, medical, military police, and other roles could still travel through areas where explosives, ambushes, and other attacks threatened them. Perez's death illustrates a problem of exposure to hostile action that cannot be inferred solely from the military branch printed in a personnel record. [1, 4, 12]
+## 18. Sociology and the Study of Organizations
 
-Race, gender, and professional rank intersected in the attention given to her career. A Black and Puerto Rican woman became a senior cadet leader at West Point, earned a commission, and carried out Army responsibilities at war. The historical point is not that the Army offered an unbroken record of equal opportunity, nor that the distinction of being a *first* defines the entirety of her military contribution. The evidence shows a meaningful achievement by a particular officer within an institution still shaped by longer histories of exclusion and reform. [1, 2, 5, 6]
+Contemporary and retrospective accounts associate Perez's academic work with West Point's sociology program. Army athletics reporting identifies Morten Ender as her sociology faculty advisor.
 
-The distinction between **combat service** and **combat exposure** should remain explicit. Perez was not documented as an infantry officer; her Army branch was medical service. The phrase *killed in combat* describes the circumstances of her death as recorded by the Army and museums, not her assignment to a historically male combat-arms specialty. This precision makes her story more, rather than less, instructive: it illuminates the danger and importance of military functions often omitted from campaign narratives centered only on infantry, tanks, or airpower. [1, 4, 5]
+Sociology provided an academic setting for examining people, groups, institutions, and social relationships. These subjects were pertinent to a future Army officer responsible for personnel and to Perez's earlier interest in community health and public service.
 
-## 17. Military Decorations and the NCAA Award of Valor
+The surviving sources do not establish the title of an individual thesis, the full content of her research, or the precise degree concentration recorded on her transcript. Those particulars should remain open for further documentary investigation.
 
-Institutional sources record that Perez received the **Purple Heart** and **Bronze Star Medal** posthumously. The Smithsonian also lists the **Army Commendation Medal**, **National Defense Service Medal**, **Iraq Campaign Medal**, **Global War on Terrorism Service Medal**, **Army Service Ribbon**, **Overseas Service Ribbon**, and **Combat Action Badge** among her decorations and awards. These distinctions should be transcribed carefully rather than enlarged with unauthorized devices, oak-leaf clusters, or citations not present in the consulted records. [1, 2, 4]
+The relationship between sociology and her military career is significant insofar as it identifies an academic interest extending beyond conventional battlefield history or technical military instruction. [9]
 
-The nature of a military decoration matters. A **Purple Heart** recognizes qualifying wounds or death under applicable conditions involving hostile action. A **Bronze Star Medal** may be awarded on different grounds, and the available museum biographies do not establish that Perez received a **Bronze Star with “V” device**. Consequently, the biography identifies the Bronze Star Medal without attributing an unverified valor device or specific award citation. Recognition of her conduct should rest on documented awards and testimony, not imagined decoration language. [1, 2, 4]
+## 19. Academic Distinction and the Star Wreath
 
-In **January 2008**, the **National Collegiate Athletic Association** presented Perez with its **Award of Valor** posthumously. The honor recognized her conduct and service while also connecting her Army record to her career as a West Point athlete. Army West Point Athletics documented that her family received the award at the NCAA's annual convention. Its coverage included recollections from track coaches and faculty concerning her work ethic, versatility, and service to teammates. [9, 15]
+Perez's academic performance remained strong throughout her time at West Point. The Association of Graduates memorial records that she was awarded the Star Wreath and graduated in the top tenth of her class.
 
-The NCAA award was a **civilian athletic-community honor**, not a military medal or an Army promotion. It should be listed separately from military decorations. Together, the honors reflect several distinct institutions remembering Perez: the Army as an officer who died on duty, West Point as an alumnus and cadet leader, and collegiate athletics as a former varsity competitor whose life met the organization's criteria for extraordinary courage. [1, 9, 15]
+This distinction should be distinguished from her cadet rank. Academic achievement and cadet leadership appointments reflected related but separate types of evaluation. The sources do not support describing her as the second-ranked graduate academically merely because she held a senior brigade cadet position.
 
-## 18. Funeral, West Point Cemetery, and the Family's Loss
+Similarly, the West Point graduation record differs from the reported ranking at Oxon Hill High School. The former is described as a percentile of the graduating class, while the latter placed her among a small group of leading students.
 
-Perez was buried on **September 26, 2006**, at **West Point Cemetery, New York**. The ceremony brought together relatives, soldiers, academy personnel, cadets, athletes, and members of the gospel-choir community. Contemporary reporting describes a military funeral involving the honor guard, flag-draped coffin, ceremonial music, and the respects paid by those who had known her. The burial site connected her memory physically to the academy where she had trained and earned distinction. [1, 11, 16]
+The evidence establishes academic excellence at both institutions without collapsing their separate systems of recognition. [1–2, 9]
 
-The immediate impact was especially deep among West Point cadets. Those still in training understood that graduation might place them in the same deployment environment, and Perez's death made that possibility personal. Accounts from fellow athletes and cadets express grief, admiration, and recognition that war involved people with whom they had studied and competed. These recollections are valuable historical testimony about the academy community, though they cannot be generalized to every cadet's view of the Iraq War. [11]
+## 20. Tutoring and Assistance to Other Cadets
 
-Her parents, **Daniel and Vicki Perez**, became central figures in preserving the account of her life. In a 2020 Army interview, Vicki described the emotional weight of unanswered questions after her daughter's death and the comfort of later hearing testimony from someone who had been present. The article also places the family's experience within the context of **Gold Star families**—families whose relatives died in military service. Their remembrance was personal before it became an institutional story. [3]
+Perez made time to tutor fellow cadets despite her own academic and military responsibilities. Her assistance is consistently identified in institutional memorials, athletics reporting, and accounts by people who knew her.
 
-A historically responsible account should avoid using the funeral only as the dramatic endpoint of a heroic narrative. Perez's loss altered the lives of parents, relatives, friends, classmates, and soldiers. The military ceremony made public an event whose private consequences could not be exhausted by medals and official words of tribute. Recognizing that difference honors her humanity without presuming to explain every aspect of her family's grief. [3, 11]
+The practice is particularly relevant to understanding her leadership before commissioning. Tutoring did not depend on the authority of a formal cadet appointment. It involved sharing knowledge, responding to another person's difficulties, and accepting responsibility beyond the minimum requirements imposed on an individual student.
 
-## 19. Memorials, Museums, and Continuing Recognition
+Her support for cadets experiencing discouragement also appeared in written encouragement recalled by military museum accounts. The public sources do not reproduce a complete correspondence archive, so individual messages and dates should not be reconstructed.
 
-Military personnel and communities established several memorials in Perez's name. At **Forward Operating Base Kalsu**, a street was designated **“Emily's Way”** in an October 2006 ceremony. The **Emily Perez Treatment Facility**, also at Kalsu, was dedicated in **November 2007**; a December 2007 military report identified the building as a working aid station with treatment rooms, diagnostic facilities, pharmacy capacity, and associated medical services. This facility is a particularly fitting form of remembrance because Perez had served as a medical-support officer. [3, 14]
+These activities demonstrate a documented foundation for the concern with subordinate development that later characterized her professional reputation. [1–2, 9, 11]
 
-National museums have also preserved material evidence of her life. The **Smithsonian National Museum of African American History and Culture** holds objects associated with Perez, including a **West Point cadet sword and scabbard**, a **Bible**, and a **2005 class ring**. Its object records establish the provenance of particular items and connect them to educational interpretation of African American military service. The **National Museum of the United States Army** identifies objects including her identification tags, desert cap, and uniform coat in its collections or displays. The **Military Women's Memorial** maintains an account of her service within the history of women in the armed forces. [1, 2, 4, 10, 17]
+## 21. Army Track and Field
 
-The preservation of objects should be distinguished from claims about permanent exhibition arrangements. Museums rotate exhibits and may change galleries. Where a museum's catalog identifies an object as *on view*, that is a record of the collection's public presentation at the time of consultation, not a guarantee that every item will remain at the same location indefinitely. Her sword, Bible, and class ring are historically significant because they are material links to the training and identity of a documented officer. [4, 10, 17]
+Perez competed for the Army's varsity track and field program while attending West Point. Her athletic career extended across the demands of indoor and outdoor competition alongside the academy's academic and military requirements.
 
-Maryland's institutional biographies also note the **Emily J.T. Perez Foundation**, which supports youth leadership, education, scholarships, and public service. Such initiatives represent a form of memorialization that seeks to continue selected values associated with Perez, rather than merely preserving her name. Care is required not to imply that she personally established posthumous organizations or that specific program activities have been independently verified in every subsequent year. [5, 18]
+Army West Point's athletic department identifies her as a successful sprinter and later a contributor to jumping events. Her recruiting and training involved the program supervised by coach Jerry Quiller.
 
-## 20. Historical Assessment and Legacy
+The significance of collegiate athletics in her life was not solely personal fitness. Intercollegiate participation required balancing scheduled competition, coursework, team obligations, and the duties associated with cadet appointments.
 
-Perez's career was brief: she was commissioned in **2005** and died the following year. It would be historically misleading to present her as a long-serving senior commander, a principal architect of the Iraq War, or the originator of the Army's medical-support system. Her achievements were those of a strong cadet leader and a junior officer carrying out difficult responsibilities in a hazardous theater. Their significance is neither diminished by her rank nor strengthened by assigning her accomplishments she did not perform. [1, 4, 6]
+Her record provides a documented example of an officer candidate whose development included sustained achievement in organized athletics rather than physical training only as part of the compulsory military program. [2, 9–10]
 
-The most compelling evidence of leadership in her life appears across independent settings. **Teachers and coaches** documented scholarship and athletic commitment; **cadets** described mentorship and high standards; **the academy** entrusted her with a prominent cadet command appointment; and **soldiers** remembered her willingness to accept danger and concern for the people she led. The separate strands support the interpretation that she exercised responsibility through consistency, example, and service rather than relying only on formal status. [1, 3, 6, 9]
+## 22. Sprinting, Relays, and Collegiate Competition
 
-Her example also complicates oversimplified accounts of modern warfare. A Medical Service Corps lieutenant could be killed while leading a convoy; a military vehicle carrying a support officer could be at the point of attack; and leadership could be expressed in small-unit activity even when a person's name never appeared in a campaign map or a strategic headquarters history. The Iraq War was experienced not just by well-known combat formations but by the many people who transported, treated, repaired, coordinated, and sustained them. [1, 4, 12, 13]
+Army athletics records published in connection with Perez's posthumous recognition describe several specific competitive achievements. During her first collegiate season she won the 200-meter event at the Post Penn Relays. As a junior, she placed fourth in the 60-meter event at the Patriot League Championships.
 
-The public memory of Perez has grown around several themes: the **Class of 9/11**, **the participation of women in war**, **African American and Puerto Rican military history**, **the duties of medical-support officers**, **competitive athletics**, and **family-led remembrance**. Those themes need not compete for precedence. Together they allow the biography to recover a young officer's whole recorded life while keeping the distinction between historical evidence and commemoration. [1–6, 9, 14]
+In her final year she contributed to a successful 4 × 100-meter relay team and earned third place in the 100-meter event at the league championships. These details illustrate her involvement in both individual and collective competition.
 
-Her enduring importance lies in a concrete convergence of institutional opportunity, personal achievement, and wartime responsibility. Born into a military family, Perez developed academic, athletic, and community commitments; chose West Point; became a pioneering cadet leader; graduated into a nation at war; and served soldiers in a dangerous operational environment. She remains a documented example of **leadership through service**—not because every later tribute can be accepted without question, but because the record itself is substantial enough to sustain the judgment. [1–6]
+The selected results should not be mistaken for a complete athletic record. Exact times, meet dates, venue details, and the progression of academy records require contemporary statistical archives.
 
-## Military and Biographical Chronology
+The public athletic reporting is nevertheless sufficiently specific to establish her as a genuine contributor to Army's competitive track and field program. [9]
+
+## 23. The Triple Jump and Team-Oriented Athletic Service
+
+Perez's decision to compete in the triple jump offers a specific example of her willingness to undertake an unfamiliar responsibility for the benefit of the team.
+
+Her coach recalled that she volunteered when the team required an additional athlete in the event. Army athletics reporting records that she subsequently achieved second place at the Patriot League Championships.
+
+The historical importance of the episode lies less in the exact distance of an individual jump than in the documented decision to broaden her participation beyond familiar events. It illustrates a relationship among preparation, adaptability, and service within a team.
+
+The figures given in retrospective reports do not supply a complete set of her performance statistics. The broader result and her contribution are sufficiently supported by the athletic department and alumni memorial. [2, 9]
+
+## 24. Gospel Choir, Dance, and Extracurricular Life
+
+Perez's participation in the academy extended beyond formal academic and military programs and varsity athletics. She sang in the gospel choir and participated in the establishment or activities of the academy's early dance team, known in the memorial account as the IgKnightors.
+
+These activities developed relationships within the Corps of Cadets that were different from those established through military hierarchy. They provided opportunities for artistic expression, religious participation, collective performance, and mutual support.
+
+The available accounts credit Perez with an active role in these organizations without establishing a complete history of their membership or formal leadership offices. Detailed claims concerning founding dates and organizational titles would require independent records.
+
+Her wide engagement demonstrates that military academy life also encompassed cultural and recreational institutions through which cadets formed communities. [1–2, 9–10]
+
+## 25. Progression through Cadet Leadership
+
+The Corps of Cadets uses a graded system of leadership responsibilities in which members assume increasing authority during their education. West Point's contemporaneous military development curriculum describes the role of cadet noncommissioned officers in supervising other cadets and the wider leadership functions expected of senior students.
+
+Perez progressed through that system and attained one of its most senior appointments. Her individual sequence of company, battalion, and brigade responsibilities is not fully established in the accessible biographical accounts.
+
+It is important to distinguish the organizational structure of the Corps of Cadets from that of operational Army units. Cadet titles employed military terminology as part of leadership development but were not identical to professional career appointments in the enlisted or commissioned force.
+
+Her eventual selection as brigade command sergeant major marked the highest independently documented level of her cadet leadership. [1, 9, 19–20]
+
+## 26. Appointment as Cadet Brigade Command Sergeant Major
+
+Perez became the cadet brigade command sergeant major during her senior year at West Point. The position placed her within the senior leadership of the Corps of Cadets, and contemporaneous institutional reporting describes it as the second-highest position in her class's cadet hierarchy.
+
+Her responsibilities included promoting standards, supporting the welfare of cadets, and advising or coordinating with other members of the cadet leadership structure. These duties combined institutional discipline with concern for the people subject to that discipline.
+
+The appointment was a position within the academy. It did not mean she attained the professional enlisted rank of command sergeant major in the regular Army. Upon graduation she received a commission as a second lieutenant.
+
+This distinction is central to accurately describing her exceptional standing at West Point without exaggerating the military rank she later held. [1–3, 9–10]
+
+## 27. A Historic Appointment for Women of Color
+
+Perez's selection as brigade command sergeant major was historic because she became the first African American woman to hold the particular cadet appointment. Maryland's official commemorative biography also identifies her as a Latina pioneer in that position.
+
+It reflected a further development in the integration of the academy's leadership institutions after the admission of women in 1976 and the earlier achievements of Black cadets.
+
+Her distinction was neither ceremonial nor simply a demographic designation. She held an actual position of responsibility within the cadet organization. The historical significance is therefore institutional as well as representational.
+
+Descriptions of her as the highest-ranking Black woman or woman of color cadet should be understood in relation to the academy's hierarchy at that time. They do not establish a permanent ranking applicable to all later graduates or professional military officers. [1, 3, 5, 15–16]
+
+## 28. Graduation with the Class of 2005
+
+Perez completed the academy's program and graduated on May 28, 2005. Her graduation marked the culmination of four years of academic, military, and physical development.
+
+The commencement took place while the United States was engaged in wars in Afghanistan and Iraq. Contemporary reporting describes the graduating class as having experienced the shift from peacetime circumstances at its entry to an Army engaged in major overseas commitments at the time of commissioning. General Richard B. Myers, then chairman of the Joint Chiefs of Staff, addressed the graduates.
+
+The ceremony recognized the completion of the academy's program and the beginning of the graduates' officer careers. Perez's class membership subsequently became especially important in the institutional memory of West Point because she was its first graduate killed in combat. [6–8, 13–14]
+
+## 29. Commissioning as a Second Lieutenant
+
+Following graduation, Perez received a commission as a second lieutenant in the United States Army. Her professional rank was O-1, the initial commissioned officer grade in the Army's rank structure.
+
+Commissioning imposed responsibilities different from those Perez had held as a member of the Corps of Cadets. Rather than performing leadership within an educational environment, she became an officer charged with exercising military authority and meeting the requirements of operational service.
+
+The distinction between the two appointments is important. Although brigade command sergeant major had been an exceptional cadet distinction, her commissioned service began at the junior officer level, where formal responsibility was accompanied by continued professional development and oversight by more senior personnel.
+
+Her short career did not include advancement to general-officer or field-grade rank. Its historical importance rests on her actual contributions at the cadet and second-lieutenant levels. [1, 4, 6–8]
+
+## 30. Selection of the Medical Service Corps
+
+Perez entered the United States Army Medical Service Corps, one of the professional corps of the Army Medical Department. It is distinct from the Medical Corps of physicians, the Army Nurse Corps, and the other commissioned medical specialties.
+
+Medical Service Corps officers perform a range of responsibilities involving health care administration, scientific and clinical specialties, medical readiness, and operational medical support. Perez's documented assignment was in the leadership of a treatment platoon, not practice as a physician or registered nurse.
+
+Her selection was consistent with her involvement in public health education and her academic interest in social relationships. The later recollections of her family identify the desire to assist others as important to her choice.
+
+The actual appointment and responsibilities should remain the basis for describing her professional qualifications, without attributing to her a separately licensed medical profession that is not documented. [1, 6–8, 11, 21–22]
+
+## 31. The Institutional History of the Army Medical Service Corps
+
+The Army Medical Service Corps developed from earlier medical administrative and professional organizations. The Army's historical account traces predecessor functions across its medical history and identifies 1947 as the year of the modern corps' formal establishment.
+
+Its organizational purpose is not limited to the delivery of bedside clinical care. Military medicine also depends on officers and other personnel who administer medical facilities, manage resources, maintain readiness, organize support, and coordinate personnel with different professional specialties.
+
+Perez joined this longstanding system of military medical support shortly after graduating from West Point. Her biography thus illustrates the importance of administrative and organizational command within the medical establishment.
+
+The institutional background does not establish an individual clinical qualification or particular technical skill. Her known treatment platoon assignment represents the more reliable evidence of the role she actually performed. [6–8, 21–22]
+
+## 32. Assignment to the 204th Support Battalion
+
+Perez was assigned to Charlie Company, 204th Support Battalion, within the 2nd Brigade, 4th Infantry Division. This designation is corroborated by the Military Health System, the Army museum biography, Smithsonian object records, and West Point's athletic reporting.
+
+The support battalion was part of the wider operational structure of a brigade. Such organizations had responsibilities associated with sustaining personnel, supporting military operations, and maintaining the resources required by component units.
+
+Her role should not be confused with command of the entire battalion, brigade, or division. Her military authority lay at a much smaller organizational level, as a junior officer with responsibility for assigned personnel and functions.
+
+Accurate unit identification is necessary to connect her individual military biography with the institutional history of the Army during the Iraq War. It is also important for locating relevant military records and memorial sources. [1, 4, 6–9]
+
+## 33. Fort Hood and Preparation for Operational Service
+
+The home station associated with Perez's unit was Fort Hood, Texas, the installation's designation at the time of her service.
+
+The period between commissioning and overseas deployment was comparatively short. Perez graduated in May 2005 and deployed with her unit by the end of that year, placing the first year of her commissioned career within a period of intensified operational requirements.
+
+Newly commissioned officers entering a professional branch normally undertake further military education and preparation relevant to their responsibilities. The place and exact dates of every course or training assignment Perez completed have not been established from the available records.
+
+The known chronology therefore supports a description of the transition from West Point to her battalion and overseas service, rather than an invented account of each intermediate training event. [1–2, 9, 27]
+
+## 34. Treatment Platoon Leadership
+
+Smithsonian records concerning Perez's personal belongings explicitly identify her as the treatment platoon leader in Charlie Company of the 204th Support Battalion.
+
+The assignment placed her in an operational medical organization where the leadership of personnel and coordination of medical support were important responsibilities. A treatment platoon depended on the combined work of trained medical personnel, noncommissioned officers, and commissioned leaders.
+
+The available sources do not establish the exact membership of her platoon, every clinical facility for which it was responsible, or individual patient outcomes. Her role is therefore best described by its documented appointment, supplemented by carefully qualified institutional context.
+
+The position demonstrates the interdependence of military leadership and medical support. The welfare of personnel and the ability of the unit to perform its assigned work were inseparable from its organizational discipline and professional readiness. [1, 6–8, 21–22]
+
+## 35. Operational Responsibilities of a Junior Medical Service Officer
+
+Perez's military contribution should be understood at the level of junior officer leadership. Unlike a senior theater commander, whose authority encompasses extensive planning and policy, a second lieutenant carries responsibility for a comparatively limited organization and its assigned duties.
+
+Medical support officers function within a professional team. Their work can involve communication with superiors, coordination with technical specialists, supervision of personnel, and accountability for organizational performance.
+
+The sources concerning Perez emphasize her attention to the people in her unit. They do not provide a full collection of operational orders, officer evaluations, readiness reports, or administrative documents. Specific actions beyond those publicly established should not be attributed to her solely because they were common responsibilities of officers in similar positions.
+
+Her biography is particularly valuable for illustrating how military institutions depend on leaders whose individual authority is limited but whose professional responsibilities have immediate consequences for other personnel. [1–2, 6, 21–22]
+
+## 36. Operation Iraqi Freedom and the War into Which Perez Graduated
+
+The United States and coalition partners invaded Iraq in March 2003, overthrowing the government of Saddam Hussein. The subsequent military occupation and transition to Iraqi political institutions developed amid an insurgency, sectarian conflict, disputes over the new political order, and worsening insecurity.
+
+Perez received her commission two years after the invasion. She did not participate in the initial 2003 offensive. Her Iraq service instead belonged to the later stage of Operation Iraqi Freedom, when the United States Army faced extensive requirements connected with security, sustainment, support for Iraqi institutions, and the welfare of its personnel.
+
+The origins, justifications, conduct, and consequences of the war have been the subjects of substantial political and historical debate. Perez's personal service should be distinguished from the decisions of national policymakers who determined the war's objectives and continuation. [23–25]
+
+## 37. The 4th Infantry Division and the 2005–2006 Rotation
+
+The 4th Infantry Division returned to Iraq in the latter part of 2005. Army institutional histories describe this period as a major deployment connected with the division's evolving operational organization.
+
+The division incorporated multiple subordinate formations, including the 2nd Brigade. The 204th Support Battalion's association with that brigade provides the documented organizational setting of Perez's deployment.
+
+The wider division history includes regions, military actions, and command decisions beyond Perez's own experience. It would be inaccurate to attribute participation to her in every operation undertaken by the division. Individual unit records and personnel documentation would be necessary to establish a more detailed personal service history.
+
+Her assignment nevertheless demonstrates that the professional responsibilities of a medical support officer formed part of the functioning of a major Army formation during a period of protracted war. [4, 23–24]
+
+## 38. Deployment in Late 2005
+
+Perez deployed to Iraq in late 2005. The Army museum and Smithsonian object records generally identify December 2005 as the deployment month, while the West Point Association of Graduates memorial supplies a date of November 25.
+
+The different dates may reflect differing definitions of deployment, such as departure and arrival, but the accessible sources do not establish that explanation conclusively. The broader late-2005 chronology is secure, and December is the predominant month stated in official biographical and collection records.
+
+Perez remained in Iraq until her death in September 2006. The deployment therefore accounted for most of her short commissioned career.
+
+Her personal service history should not be confused with the full deployment dates of the division or with the unit's activities following her death. [1–2, 4, 6–8]
+
+## 39. Convoy Leadership in Iraq
+
+Although Perez held a treatment platoon assignment, the Army museum and other military accounts also document her leadership of military convoys in Iraq.
+
+The demands of the Iraq War required personnel serving in support organizations to perform duties under conditions of significant danger. The distinction between a support branch and the combat arms did not ensure freedom from hostile action.
+
+Convoy leadership represented a responsibility beyond the immediate institutional setting of a medical facility. It involved the care and supervision of assigned personnel during military operations. Perez's recorded service illustrates the range of duties that could fall to a junior Medical Service Corps officer.
+
+The evidence supports the fact of her convoy leadership, rather than a complete account of individual movements, routes, personnel, procedures, or engagements. [1, 4, 9, 11]
+
+## 40. Leadership, Discipline, and the Welfare of Soldiers
+
+The accounts of Perez's peers and subordinates frequently emphasize her concern for the people placed under her authority. The alumni memorial portrays her as a demanding but fair officer who sought to support her personnel.
+
+These accounts are valuable because they concern the relationship between formal commissioned authority and everyday military leadership. They also align with earlier evidence of her efforts to assist fellow students and teammates at West Point.
+
+Memorial testimony is naturally retrospective and often emphasizes favorable characteristics. It cannot substitute for a complete professional evaluation or prove that every military decision she made was optimal.
+
+The surviving testimony nevertheless provides evidence of the reputation she developed in a short period of active service. Her example is historically significant at the level of the military organization in which direct responsibility for individual soldiers and small groups was exercised. [1–2, 11]
+
+## 41. Religious and Community Life during Deployment
+
+Perez continued her religious involvement during commissioned service. The West Point Association of Graduates memorial recalls that she helped direct a choir while deployed and maintained a regular practice of religious reading.
+
+A Bible associated with her West Point years and subsequent service survives in the Smithsonian's National Museum of African American History and Culture. Its preservation gives material support to accounts that religion remained important to her throughout her education and military career.
+
+These activities identify an aspect of life during deployment beyond strictly operational assignments. Military communities included opportunities for religious observance, emotional support, friendship, and joint cultural activity even under difficult conditions.
+
+Her participation is documented primarily through memorial testimony and surviving objects, rather than a comprehensive diary or record of individual services. [2, 6, 11]
+
+## 42. Women in Support Branches during the Iraq War
+
+During Perez's service, the Department of Defense maintained a policy dating to 1994 that excluded women from assignment to certain units below brigade level whose primary mission was direct ground combat. This policy did not prohibit women from deploying to combat zones or performing dangerous duties in support branches.
+
+The nature of the wars in Iraq and Afghanistan demonstrated that military danger was not restricted to positions formally categorized as combat arms. Medical, logistics, military police, intelligence, and other personnel could encounter hostile action while performing their assigned functions.
+
+Perez's career offers a historically documented example of this distinction. She belonged to the Medical Service Corps, but her duties included operational leadership in Iraq.
+
+Her service should not be retroactively described as an assignment to a combat specialty that was unavailable to women during the period. Equally, the risks she encountered should not be minimized because of her branch classification. [1, 4, 22, 26]
+
+## 43. Death in Action on September 12, 2006
+
+Second Lieutenant Emily Perez was killed in action on September 12, 2006, while serving in Iraq. Official military and institutional sources identify an attack on a convoy she was leading in Al Kifl, in the region south of Baghdad and near Najaf.
+
+She was twenty-three years old. Her death brought to an end a commissioned career that had begun only slightly more than one year earlier.
+
+The central facts of her death, including its date, duty status, and military affiliation, are established across multiple institutional records. The historical account does not require speculation about the identities or intentions of individual perpetrators, a reconstruction of the incident's operational details, or unsupported claims about her final thoughts.
+
+The loss was particularly consequential for her family, fellow soldiers, and the West Point community. It became a defining event in the public recognition of women's service during the Iraq War. [1–4, 11, 13]
+
+## 44. Distinction as the First African American Female Officer Killed in Combat
+
+The National Museum of the United States Army and the Smithsonian identify Perez as the first African American female officer in American military history to die as a result of combat.
+
+This distinction should be stated with its appropriate scope. It concerns Black women serving as officers, not the first woman to die during American military service, the first African American woman to die while in uniform, or the first woman graduate of West Point to serve in a combat zone.
+
+Earlier generations of women and Black military personnel had already contributed to national military service and suffered its consequences. Perez's historical distinction belongs within that longer institutional history.
+
+Its significance arises from the intersection of race, gender, commissioned authority, and operational service rather than from any suggestion that sacrifice by an individual created or determined the value of an entire community's service. [1, 3, 5, 15]
+
+## 45. First Combat Death of West Point's Class of 2005
+
+Perez was the first member of West Point's Class of 2005 to be killed in combat. She was also the first woman who had graduated from the academy to die in Iraq.
+
+The class's historical identity had already been shaped by the September 11 attacks early in its education and by the prospect of active military service in Iraq or Afghanistan at the time of graduation. Perez's death brought those conditions into the institutional memory of the class.
+
+Contemporary reporting on her burial emphasized the relationship between the class's shared experience at West Point and the losses associated with commissioned service.
+
+Her status as the first combat death of that class should be distinguished from broader casualty records for all academy graduates. It is a specific chronological distinction, not a claim concerning the total number of military deaths or the comparative significance of individual losses. [1, 4, 13–14]
+
+## 46. Military Decorations and Service Recognition
+
+Perez's service and death were recognized through military awards. The National Museum of the United States Army and Smithsonian accounts identify the Bronze Star Medal and Purple Heart among her posthumous honors.
+
+The Smithsonian's biographical inventory also records the Army Commendation Medal, National Defense Service Medal, Iraq Campaign Medal, Global War on Terrorism Service Medal, Army Service Ribbon, Overseas Service Ribbon, and Combat Action Badge.
+
+These recognitions are not identical in purpose. Some are decorations for individual achievement, injury, or service; others recognize campaign participation, qualifying service, or combat experience. The badge is a separate form of recognition rather than a medal.
+
+The complete award orders and citations are not reproduced in the sources consulted. In particular, no valor device should be appended to the Bronze Star Medal without verification of the award documentation. [1, 3, 7]
+
+## 47. Burial at West Point Cemetery
+
+Perez was buried at West Point Cemetery in New York on September 26, 2006. The cemetery is associated with the academy and the commemoration of generations of military personnel and their families.
+
+Contemporary Associated Press reporting described the ceremony and placed it in the institutional history of the Class of 2005. Her burial returned her to the institution where she had completed professional education and held a historic cadet leadership appointment.
+
+The burial location is also confirmed by the Military Health System and the West Point Association of Graduates memorial record.
+
+Her grave became an important site of remembrance for family, classmates, and others interested in her military career. The historical account of her life should not be reduced to the circumstances of her death; the burial represents one element of a wider commemorative history concerning her education, achievements, and service. [2, 4, 13]
+
+## 48. Family Commemoration and the Gold Star Experience
+
+Perez's death had lasting consequences for her parents, Daniel and Vicki, her brother Kevyn, and the broader network of relatives, friends, and fellow soldiers.
+
+Gold Star families are recognized in United States military traditions for the loss of loved ones during military service. Their experience encompasses personal grief, remembrance, adaptation, and the relationship between private loss and public commemoration.
+
+In a 2020 Army public affairs article, Vicki Perez described her daughter's early decisions, commitment to helping others, and continuing influence through family-led remembrance.
+
+Such testimony is important evidence of the relationship between the historical person and the family institutions that preserve her memory. It provides a perspective distinct from official personnel records or accounts of military operations, although it should not be treated as a complete substitute for those documents. [2, 11, 31]
+
+## 49. Emily's Way and Military Memorials
+
+Perez's comrades established commemorative connections to her service in Iraq. An Army public affairs article identifies the dedication of a street called Emily's Way at the unit's deployed installation on October 25, 2006.
+
+Other memorial activities subsequently commemorated her outside the operational theater. West Point's official photographic record documents a memorial and plaque dedication in Harriman, New York, in 2011, together with the designation of a section of road as Emily J. T. Perez Memorial Way.
+
+These commemorations placed her name within the institutional geography of both military service and the communities associated with West Point. They also provided a means for comrades and family members to preserve her memory collectively.
+
+Claims concerning the present condition of particular memorials or the continued use of specific facilities require contemporary confirmation. The documented dedications remain historical events regardless of later changes. [11, 30]
+
+## 50. The NCAA Award of Valor in 2008
+
+Perez received the National Collegiate Athletic Association's Award of Valor posthumously. The recognition was announced in November 2007 and presented at the NCAA convention in Nashville in January 2008.
+
+Army West Point Athletics emphasized her contributions to track and field as well as her academic accomplishments, cadet leadership, and later military service. Her family received the award on her behalf during the convention's honors program.
+
+The recognition established a connection between her earlier role as a collegiate varsity athlete and the broader public understanding of her military sacrifice.
+
+It was not an additional Army decoration and should not be listed as a medal earned under military awards regulations. Its importance lies in the recognition of a former athlete by the national collegiate athletic institution and in the continued association of her military career with her student and team experience. [9–10]
+
+## 51. The Emily J. T. Perez Foundation
+
+The Emily J. T. Perez Foundation was established in 2007 to preserve her legacy. Its stated mission centers on the development of girls and women veterans through programs concerned with leadership, personal development, social responsibility, and support.
+
+These activities translate aspects of Perez's documented commitments into continuing educational and civic programs. The organization associates its work with her concern for others and her achievements across military and civilian institutions.
+
+The foundation should be distinguished from the United States Army, West Point, and the government institutions that preserve her service records. Its stated priorities and activities represent the work of a separate nonprofit organization.
+
+Specific annual participation figures, financial results, scholarship awards, and program outcomes would require examination of the foundation's contemporary reporting. The historical account establishes its formation, mission, and relationship to Perez's legacy without asserting unverified measurements of its impact. [5, 11, 28]
+
+## 52. Material Culture and the Smithsonian Collections
+
+Objects connected with Perez are preserved in the Smithsonian's National Museum of African American History and Culture. They include a Bible from her cadet years, a cadet sword and scabbard, and her West Point class ring.
+
+The Bible provides a physical connection to her religious life; the ceremonial sword and scabbard reflect the academy's institutional traditions; and the class ring identifies her with West Point's graduating class of 2005.
+
+The National Museum of the United States Army also identifies personal service-related items in its collection and displays. Together, these objects allow visitors and researchers to examine connections among cadet identity, personal values, commissioned service, and commemoration.
+
+Museum catalog records are useful for documenting provenance and descriptions of surviving items. Their individual narrative captions should nevertheless be compared with other sources when they contain conflicting unit designations or chronological particulars. [1, 6–8, 15]
+
+## 53. Public Memory and the Expansion of Women's Military Opportunities
+
+Following the Iraq and Afghanistan wars, the Department of Defense reconsidered the restrictions that had limited women's assignments in the armed forces. In January 2013, it rescinded the 1994 direct ground combat assignment rule, beginning the further opening of previously restricted positions.
+
+Perez had died more than six years before that change. She did not participate in its implementation, and the available evidence does not establish that her individual service directly caused the policy decision.
+
+Her biography nevertheless illustrates circumstances that made the distinction between support roles and combat exposure increasingly important to the historical understanding of women's military service.
+
+Her recognition in state, military, collegiate, and museum institutions places her within the wider history of expanding opportunity and African American military participation. Maryland's Women's Hall of Fame profile likewise connects her military career with her earlier community health work and the continuing activities associated with her legacy. [5, 15–16, 26–29]
+
+## 54. Historical Evidence and the Limits of Reconstruction
+
+The central chronology of Perez's life is well established through official military biographies, West Point memorial records, museum documentation, contemporary reporting, and athletic department records.
+
+These sources preserve different kinds of information. Medical and military records offer reliable confirmation of her rank, unit, and death. Alumni memorials and family accounts provide insight into her personal interests and relationships. Museum records establish the survival and provenance of objects. Athletic reporting records selected achievements not ordinarily preserved in military casualty records.
+
+Two inconsistencies deserve explicit qualification. The alumni memorial dates her deployment to November 25, 2005, while Army and Smithsonian accounts commonly use December. A Smithsonian narrative biography identifies her battalion with the 1st Infantry Division, whereas the Military Health System, Army museum, and Smithsonian object records independently identify the 4th Infantry Division. The latter identification is used throughout this biography.
+
+Perez's age and limited duration of commissioned service necessarily constrain the scope of a responsible military biography. Individual evaluations, detailed deployment records, transcripts, and complete award orders have not been established from the publicly available materials reviewed here.
+
+Her historical distinction is not dependent on manufacturing a longer campaign history. The evidence instead supports an account centered on education, military responsibility, civic participation, institutional advancement, sacrifice, and commemoration. [1–10]
+
+## Historical Significance and Legacy
+
+Emily J. T. Perez occupies an important position in American military history because her short career reveals the connections between educational opportunity, institutional integration, commissioned leadership, and the experiences of women during the Iraq War.
+
+Her West Point appointment as cadet brigade command sergeant major demonstrates the importance of measuring institutional advancement not solely through the initial admission of previously excluded groups, but also through their subsequent participation in positions of substantive responsibility. She followed women and African American graduates who had overcome earlier restrictions and attained her own distinction through an established system of cadet leadership.
+
+Her career also challenges the assumption that military significance belongs exclusively to senior commanders or to personnel assigned to traditionally recognized combat branches. As a treatment platoon leader and convoy commander in the Medical Service Corps, she held responsibilities connected with personnel, medical support, and operations during wartime. Such roles were essential to the functioning of the Army, even though they did not involve the strategic authority exercised by senior officers.
+
+Perez's record before military service is equally relevant. Her public health education, academic achievement, athletics, religious community participation, and assistance to fellow students establish that her achievements were not confined to a single institution or a single historic distinction. Her commissioning extended a documented commitment to service into the military profession.
+
+Her death is an integral part of the history of the Class of 2005 and African American women in the armed forces. It also forms part of a larger human history of the Iraq War, whose consequences included military deaths, injury, disruption, civilian suffering, and long-term effects on the communities of Iraq and the countries whose forces participated in the conflict. Recognition of individual service should remain compatible with independent historical examination of the policies and consequences of the war itself.
+
+Her family, military colleagues, educational institutions, museums, and the Emily J. T. Perez Foundation continue to provide evidence of the lasting effect of her life. The promotion of leadership development and social responsibility through her commemorative foundation is a particularly direct example of translating historical remembrance into civic activity.
+
+Her legacy rests not on the length of her military career or the scale of territory under her authority, but on the substance of her achievements within the institutions she served and the historical example she left for subsequent generations.
+
+## Chronology
 
 | Date | Event |
-| --- | --- |
-| February 19, 1983 | Born in Heidelberg, West Germany, to Daniel and Vicki Perez. |
-| 1980s–1990s | Grows up largely in Germany as part of a U.S. military family. |
-| 1998 | Family moves to the Fort Washington, Maryland, area. |
-| Late 1990s–2001 | Studies at Oxon Hill High School; participates in track, service, and HIV/AIDS education. |
-| 2001 | Graduates from Oxon Hill High School near the top of her class. |
-| July 2001 | Enters the United States Military Academy at West Point. |
-| September 11, 2001 | Terrorist attacks occur during her first cadet year; the class later becomes known as the “Class of 9/11.” |
-| 2001–2005 | Competes in Army track and field, tutors cadets, joins religious and student activities, and earns academic honors. |
-| By senior cadet year | Becomes cadet brigade command sergeant major; Army and museum accounts identify her as the first African American woman to hold the appointment. |
-| May 28, 2005 | Graduates from West Point and is commissioned a second lieutenant in the Army Medical Service Corps. |
-| 2005 | Assigned to Company C, 204th Support Battalion, 2nd Brigade Combat Team, 4th Infantry Division. |
-| Late November–December 2005 | Deploys to Iraq; sources differ as to whether the date of individual departure or the unit's deployment month is being described. |
-| April 2006 | Contemporary Army reporting describes the medical-support functions of Company C in Iraq. |
-| July 2006 | Contemporary reporting documents the 204th Support Battalion's sustained logistics operations during base movements. |
-| September 12, 2006 | Killed by an improvised explosive device while leading a convoy near Al Kifl, Iraq. |
-| September 26, 2006 | Buried at West Point Cemetery, New York. |
-| October 25, 2006 | “Emily's Way” commemorative street naming at Forward Operating Base Kalsu, reported by the Army. |
-| November 2007 | Emily Perez Treatment Facility at Kalsu is dedicated. |
-| January 2008 | NCAA Award of Valor is presented posthumously to her family. |
-| 2010s–2020s | Museums, military institutions, and family members continue to preserve objects, testimony, and public remembrance of her life. |
+|---|---|
+| 1877 | Henry Ossian Flipper becomes West Point's first African American graduate |
+| 1948 | Executive Order 9981 establishes military equality of treatment and opportunity |
+| 1975–1976 | Federal service academies are opened to women; first women enter West Point in July 1976 |
+| 1980 | First women graduate from West Point; Pat Locke and Joy Suzanne Dallas Eshelman become its first African American women graduates |
+| February 19, 1983 | Emily Jazmin Tatum Perez is born in Heidelberg, West Germany |
+| 1980s–1998 | Spends much of her childhood in Germany as a member of a military family |
+| 1998 | Family returns to the United States and settles in Fort Washington, Maryland |
+| c. 1998–2001 | Attends Oxon Hill High School; participates in track and field and HIV/AIDS education through church and Red Cross activities |
+| Before July 2001 | Participates in a West Point summer leadership program and obtains an appointment |
+| 2001 | Graduates from Oxon Hill High School with academic distinction |
+| July 2001 | Enters the United States Military Academy |
+| September 2001 | Class experiences the national transition following the September 11 attacks |
+| 2001–2005 | Pursues undergraduate and military education; competes in varsity track and field; participates in tutoring, religious, and extracurricular activities |
+| 2004–2005 | Serves as cadet brigade command sergeant major during her senior year |
+| May 28, 2005 | Graduates from West Point and is commissioned as an Army second lieutenant |
+| 2005 | Assigned to Charlie Company, 204th Support Battalion, 2nd Brigade, 4th Infantry Division |
+| Late 2005 | Deploys to Iraq in support of Operation Iraqi Freedom; most official biographies use December |
+| Late 2005–September 2006 | Serves as a Medical Service Corps officer and treatment platoon leader, including convoy leadership duties |
+| September 12, 2006 | Killed in action in Al Kifl, Iraq |
+| September 26, 2006 | Buried at West Point Cemetery |
+| October 25, 2006 | Emily's Way dedicated at the deployed unit's installation in Iraq |
+| 2007 | Emily J. T. Perez Foundation established; NCAA announces her selection for its Award of Valor |
+| January 2008 | NCAA Award of Valor presented posthumously |
+| 2011 | Memorial and memorial road dedication in Harriman, New York |
+| 2013 | Department of Defense rescinds the 1994 direct ground combat assignment rule |
+| 2017–2018 | Smithsonian collections accession records document objects associated with Perez |
+| 2020 | Army public affairs publishes an account of her legacy and the family's Gold Star experience |
+| 2026 | Maryland Women's Hall of Fame biographical account recognizes her public service and historical achievements |
 
-## Principal Themes and Historical Context
+Earlier entries provide institutional context rather than claiming Perez participated in events before her birth. Later entries trace commemoration and related institutional developments. [1–17, 26, 28–31]
 
-**Military leadership at junior-officer level.** The core of Perez's operational record was responsibility for soldiers in a brigade medical and logistical support environment. Her documented duties must not be confused with command of a large combat formation. [1, 4, 12, 13]
+## Military Commands and Responsibilities
 
-**Army medical support and operational risk.** The medical and sustainment mission required personnel and supplies to move between installations. In Iraq, exposure to improvised explosive devices could be lethal even for units outside traditional combat arms. [1, 12, 13]
+Perez served in commissioned military rank for a comparatively short period. Her military appointments must be distinguished from the cadet leadership system in which she previously participated.
 
-**West Point and September 11.** The class designation “Class of 9/11” reflects when cadets entered and the war environment into which they graduated; it should not be mistaken for a post-attack admission class. [1, 7]
+| Period | Position or responsibility | Operating sphere | Historical significance |
+|---|---|---|---|
+| 2001–2005 | Cadet, United States Military Academy | West Point, New York | Undergraduate military education and development |
+| 2004–2005 | Cadet brigade command sergeant major | Corps of Cadets, West Point | Senior cadet leadership; first African American woman in the appointment |
+| May 2005 onward | Second lieutenant, Medical Service Corps | United States Army | Entry into commissioned service as a junior officer |
+| 2005–2006 | Treatment platoon leader, Charlie Company, 204th Support Battalion | 2nd Brigade, 4th Infantry Division; Fort Hood and Iraq | Operational medical-support leadership and responsibility for assigned personnel |
+| Late 2005–2006 | Convoy leadership duties | Operation Iraqi Freedom, Iraq | Leadership responsibility in an operational environment |
 
-**Public-health activity before military service.** Her HIV/AIDS education and church-based ministry are evidence of early public engagement. They should not be rewritten as a medically credentialed professional practice. [1–3, 11]
+The table does not imply that Perez exercised command of the battalion, brigade, or division, nor does it assign to her the professional enlisted rank of command sergeant major. It records verifiable appointments and responsibilities. [1–2, 4, 6–9]
 
-**Representation and access.** Her cadet appointment was a meaningful milestone for African American women and for the visibility of cadets with multiple racial and cultural identities. The record supports a personal precedent, not a claim that she alone changed Army-wide personnel policy. [1, 2, 5, 6]
+## Selected Campaigns and Engagements
 
-**Loss and remembrance.** The Army, West Point, museums, athletics organizations, and her family have different reasons for preserving her story. Institutional commemoration and eyewitness recollection should be used alongside, not in place of, concrete service documentation. [1, 3, 9–11, 14]
+The documented military operational career of Perez was confined to Operation Iraqi Freedom. Unlike a senior historical commander with a series of named campaigns and battles, her service is best described by deployment, unit, and verified responsibilities.
+
+| Date | Campaign or operational activity | Region (modern geographical context) | Participating organization or authorities | Outcome and historical significance |
+|---|---|---|---|---|
+| 2003 onward | Operation Iraqi Freedom | Iraq | United States and coalition forces; successive Iraqi authorities and opposing armed groups | Wider war context; Perez did not serve in the initial invasion |
+| Late 2005 | 4th Infantry Division deployment | Iraq | 2nd Brigade and 204th Support Battalion, 4th Infantry Division | Perez enters the theater in her first year of commissioned service |
+| Late 2005–September 2006 | Operational medical support | Iraq | Charlie Company, 204th Support Battalion | Documented service as treatment platoon leader |
+| Late 2005–September 2006 | Convoy leadership | Iraq | Assigned Army personnel under her operational responsibility | Documents the range of duties performed by support officers in the theater |
+| September 2006 | Fatal combat incident | Al Kifl, Iraq | United States Army personnel; hostile armed actors not individually identified in the consulted records | Perez is killed in action on September 12, 2006 |
+
+The sources do not establish personal participation in other named battles or campaigns. The list deliberately avoids attributing the full military history of the 4th Infantry Division to an individual junior officer. [1, 4, 6–9, 23–25]
+
+## Military Organization and Principal Command Institutions
+
+| Institution or role | Function within Perez's career | Historical qualification |
+|---|---|---|
+| United States Military Academy | Educates and prepares future Army officers | Perez attended from 2001 to 2005 |
+| Corps of Cadets | Structured organization for cadet military development | Cadet leadership appointments are distinct from professional Army rank |
+| Cadet brigade command sergeant major | Senior role concerned with cadet responsibilities and standards | Historic appointment held by Perez in her senior year |
+| Army West Point Athletics | Intercollegiate athletic program and team development | Perez competed in varsity track and field |
+| United States Army | Military service in which Perez held her commission | She served as a second lieutenant, not a senior commander |
+| Army Medical Department | Institutional framework for military medical and health-related functions | Includes multiple commissioned professional corps |
+| Medical Service Corps | Provides medical administrative, scientific, and other professional services | Perez was assigned to medical support leadership, not documented as a physician |
+| 4th Infantry Division | Major Army formation deployed during the Iraq War | Perez served within one subordinate battalion |
+| 2nd Brigade | Subordinate brigade of the division | Her support battalion was associated with this brigade |
+| 204th Support Battalion | Supported the brigade's military operations | Her documented principal operating unit |
+| Charlie Company | Company within the support battalion | Immediate organizational setting of her treatment platoon |
+| Treatment platoon leader | Junior commissioned officer responsible for assigned personnel and support duties | Perez's officially documented position |
+| Convoy leadership | Additional operational responsibility during her Iraq service | No comprehensive record of individual missions has been established |
+| West Point Association of Graduates | Maintains alumni memorial records and institutional memory | Source for family and personal recollections |
+| Military Health System | Defense medical institution and commemorative record custodian | Confirms rank, unit, military death, and burial |
+
+The institutions and responsibilities are grounded in official records and contextual Army descriptions. They do not reconstruct staffing levels or establish detailed operational structures that are absent from the personal record. [1–2, 4, 6–10, 18–24]
+
+## Principal Military Associates and Opponents
+
+The surviving public records identify several family members, educators, and institutional figures who contributed to Perez's development or provide historical context for her career. No independently verified named opposing commander associated with the fatal incident was established by the sources reviewed.
+
+| Person | Relationship to Perez | Historical role |
+|---|---|---|
+| Daniel Perez | Father | Army noncommissioned officer; member of the family that shaped her upbringing and later remembrance |
+| Vicki Perez | Mother | Community and family influence; preserved and shared recollections after her daughter's death |
+| Bill Gunter | Grandfather | Military relative associated in the alumni memorial with the 24th Infantry |
+| Eugene Harrison | Great-uncle | Marine Corps relative whose wartime service is recalled in the family memorial |
+| Hylan Harrison | Uncle | Marine Corps veteran identified in the memorial account |
+| Elmer Sargent | Uncle | Army veteran and sergeant major identified in the memorial account |
+| Kevyn Perez | Brother | Member of her immediate family |
+| Jerry Quiller | Collegiate track and field coach | Coached Perez at West Point and supplied retrospective athletic testimony |
+| Morten Ender | Faculty advisor | Associated with her study of sociology at West Point |
+| Richard B. Myers | Commencement speaker and senior military official | Chairman of the Joint Chiefs of Staff at the graduation of her class; not documented as her personal commanding officer |
+| Henry Ossian Flipper | Historical predecessor | First African American graduate of West Point |
+| Pat Locke | Historical predecessor | Member of the first graduating class of women at West Point |
+| Joy Suzanne Dallas Eshelman | Historical predecessor | Member of the first graduating class of women at West Point |
+
+The table distinguishes personal relationships from contextual historical precedents. It does not imply that Perez personally met the historical predecessors or served directly under every official listed. The names of her immediate commissioned supervisors and full platoon roster remain unverified. [2, 9, 11, 14–16]
+
+## Research Gaps
+
+The central facts of Perez's life are supported by institutional evidence, but the following subjects require further documentary investigation.
+
+- The complete chronology of her childhood residences, schooling, and activities in Germany.
+- The detailed institutional history of her high school HIV/AIDS ministry and Red Cross educational work.
+- Her original West Point nomination and appointment records.
+- Her complete academic transcript, officially recorded academic concentration, and any preserved research papers.
+- The full sequence of her company, battalion, and brigade cadet leadership appointments.
+- Her comprehensive high school and collegiate track statistics, including original meet results and records.
+- The dates and details of formal branch-related officer education between graduation and deployment.
+- The reconciliation of the November 25 and December 2005 deployment dates through contemporary administrative documentation.
+- The origins of the inconsistent 1st Infantry Division reference in the Smithsonian's narrative biography, given the convergence of other official records on the 4th Infantry Division.
+- The full personnel and professional evaluation record associated with her treatment platoon appointment.
+- Official military award orders and citations establishing precise dates, eligibility, and any authorized devices.
+- The administrative histories of memorials associated with her name, including later preservation and maintenance.
+- The development of the Emily J. T. Perez Foundation's programs and their documented outcomes.
+- The wider contribution of African American and Puerto Rican American women in the Medical Service Corps and other Army branches during the Iraq War.
+
+The available evidence establishes no basis for speculative reconstructions of the final military incident, individual perpetrators, or Perez's private experiences beyond documented testimony. Further investigation should prioritize publicly accessible military, educational, athletic, and archival records.
+
+## Related People
+
+- Henry Ossian Flipper
+- Charles Young
+- Benjamin O. Davis Jr.
+- Harry S. Truman
+- Gerald Ford
+- Pat Locke
+- Joy Suzanne Dallas Eshelman
+- Daniel Perez
+- Vicki Perez
+- Bill Gunter
+- Eugene Harrison
+- Hylan Harrison
+- Elmer Sargent
+- Kevyn Perez
+- Jerry Quiller
+- Morten Ender
+- Richard B. Myers
+
+## Related Stories
+
+- African American military service in the United States
+- The history of the Buffalo Soldiers
+- Executive Order 9981 and military desegregation
+- The first African American graduates of West Point
+- The admission of women to the federal service academies
+- The first women graduates of the United States Military Academy
+- African American and Puerto Rican American women in military service
+- The United States Military Academy's cadet leadership system
+- The West Point Class of 2005
+- The history of the Army Medical Department
+- The Army Medical Service Corps
+- The 4th Infantry Division during the Iraq War
+- Operation Iraqi Freedom
+- Women in military medical and support organizations
+- Public health education and community service
+- Army intercollegiate athletics and the development of military leaders
+- The NCAA Award of Valor
+- Gold Star families and military remembrance
+- The 2013 rescission of the direct ground combat assignment rule
+- The Emily J. T. Perez Foundation
+- The preservation of military history at the National Museum of African American History and Culture
 
 ## References and Further Reading
 
-1. National Museum of the United States Army. **“Emily J.T. Perez.”** Biography by Megan Willmes, edited by Jonathan Curran. https://www.thenmusa.org/biographies/emily-j-t-perez/
-2. Smithsonian Institution, National Museum of African American History and Culture. **“Emily Jazmin Tatum Perez.”** https://nmaahc.si.edu/latinx/emily-jazmin-tatum-perez
-3. Cruz, Brandy. **“Emily's Way: Gold Star Mother Shares Daughter's Inspiring Story.”** U.S. Army, September 21, 2020. https://www.army.mil/article/239215/
-4. Smithsonian Institution, National Museum of African American History and Culture. **“Sword and Scabbard Owned by Cadet Emily J.T. Perez.”** Collection record, object 2017.8.2ab. https://nmaahc.si.edu/object/nmaahc_2017.8.2ab
-5. Maryland Department of Human Services. **“Emily Jazmin Tatum Perez.”** State biographical profile. https://dhs.maryland.gov/emily-jazmin-tatum-perez/
-6. West Point Association of Graduates. **“Emily Jazmin Tatum Perez,”** memorial article, Class of 2005. https://alumni.westpointaog.org/memorial-article?id=29c9a61c-6eff-46d3-b65b-b99d5d177058
-7. Military Women's Memorial. **“Emily (Tatum) Perez: U.S. Army, 2005–2006, Operation Iraqi Freedom.”** https://mwm.omeka.net/items/show/22
-8. Defense Health Agency, Military Health System. **“Emily J.T. Perez,”** *MHS Honors and Remembers*. https://www.health.mil/About-MHS/Military-Medical-History/MHS-Honors-and-Remembers/2006/Emily-J-T--Perez
-9. Army West Point Athletics. **“Perez Receives NCAA Award of Valor.”** January 14, 2008. https://goarmywestpoint.com/news/2008/1/14/Perez_Receives_NCAA_Award_of_Valor
-10. Smithsonian Institution, National Museum of African American History and Culture. **“West Point Bible Owned by Cadet Emily J.T. Perez.”** Collection record, object 2017.8.1. https://nmaahc.si.edu/object/nmaahc_2017.8.1
-11. Partlow, Joshua, and Lonnae O'Neal Parker. **“West Point Mourns a Font of Energy, Laid to Rest by War.”** *The Washington Post*, September 26, 2006. https://www.washingtonpost.com/archive/politics/2006/09/27/west-point-mourns-a-font-of-energy-laid-to-rest-by-war/622045b7-13b4-4247-8de6-90b571d08f63/
-12. Reyes, Edgar. **“Co. C Aid Station Always on Call to Help Fellow Soldiers.”** 2nd Brigade Combat Team, 4th Infantry Division, public-affairs report, April 12, 2006, DVIDS. https://www.dvidshub.net/news/5997/co-c-aid-station-always-call-help-fellow-soldiers
-13. Molinaro, Michael. **“Battalion Maintains Support Mission While Preparing to Move Locations.”** 2nd Brigade Combat Team, 4th Infantry Division, July 24, 2006, DVIDS. https://www.dvidshub.net/news/7280/battalion-maintains-support-mission-while-preparing-move-locations
-14. Quinlan, Constance. **“Medics Put Training to Test at New Kalsu Aid Station.”** 4th Infantry Brigade Combat Team, 3rd Infantry Division, December 20, 2007, DVIDS. https://www.dvidshub.net/news/14885/medics-put-training-test-new-kalsu-aid-station
-15. Army West Point Athletics. **“Emily Perez to Receive NCAA Award of Valor.”** November 5, 2007. https://goarmywestpoint.com/news/2007/11/5/Emily_Perez_To_Receive_NCAA_Award_Of_Valor
-16. **“West Point Graduate Is First of 'Class of 9/11' to Die in Combat.”** *Los Angeles Times*, September 27, 2006. https://www.latimes.com/archives/la-xpm-2006-sep-27-na-burial27-story.html
-17. Smithsonian Institution, National Museum of African American History and Culture. **“2005 West Point Class Ring Owned by 2nd Lieutenant Emily J.T. Perez.”** Collection record, object 2018.68. https://www.si.edu/object/2005-west-point-class-ring-owned-2nd-lieutenant-emily-j-t-perez%3Anmaahc_2018.68
-18. Maryland State Archives. **“Lieutenant Emily J.T. Perez,”** Maryland Women's Hall of Fame biography. https://msa.maryland.gov/msa/educ/exhibits/womenshallfame/html/perez.html
+The references distinguish biographies and official military records from institutional context, contemporary journalism, museum catalogs, and later commemorative testimony. The Army museum, Military Health System, West Point Association of Graduates, and Smithsonian object records provide the principal evidence for Perez's career.
 
-## Source Considerations
-
-**The 2005–2006 unit assignment.** Multiple Army, military-medical, and Smithsonian object records give **204th Support Battalion, 2nd Brigade Combat Team, 4th Infantry Division**. A short Smithsonian biographical page refers to the **1st Infantry Division**, apparently inconsistent with the more detailed museum collection record. The latter and corroborating Army sources support the 4th Infantry Division identification used here. [1, 2, 4, 8]
-
-**Date of deployment.** The Army museum, Military Women's Memorial, and Smithsonian use **December 2005**, whereas a West Point alumni memorial specifies **November 25, 2005**. Without a personnel travel record or deployment-order chronology, neither date should be silently declared erroneous; the text distinguishes the reported dates. [1, 4, 6, 7]
-
-**Cadet versus Army rank.** “Cadet brigade command sergeant major” was a senior West Point cadet leadership appointment. Perez entered commissioned service at the officer grade of **second lieutenant**. The two should not be conflated. [1, 5, 9]
-
-**Descriptions of a historic first.** Institutionally supported statements emphasize the first African American female officer killed in combat, the first female West Point graduate killed in Iraq, and the first Class of 2005 graduate killed in combat. They do not establish that she was the first woman ever killed in the post-September 11 wars or the first female West Point graduate to die in Afghanistan. [1, 2, 3, 11]
-
-**Exact location and incident mechanics.** Sources use Al Kifl, Kifl, and near Najaf. Some describe an IED under the Humvee and others a blast near the vehicle. The available record does not justify an exact GPS location or a detailed reconstruction of the attack. [1, 4, 8]
-
-**Military decorations.** The museum records support the Bronze Star Medal and Purple Heart. Do not attach a valor device, numerical count, or reconstructed citation without an individual official award record. [1, 2, 4]
-
-**First-person testimony.** Personal statements from parents, coaches, classmates, and survivors illuminate character and the human consequences of Perez's death. They should be attributed as recollections where precise conversations or internal motivations are involved. [3, 6, 9, 11]
-
-**Unit-level evidence.** DVIDS reports on the 204th Support Battalion and Company C document their missions and working conditions, but must not be read as proof that Perez personally undertook every reported company activity or commanded all personnel named in those articles. [12, 13]
-
-**Material objects and exhibitions.** Smithsonian catalog records establish that identifiable objects belonged to Perez and were transferred or gifted to museum collections. Exhibit location and display status may change over time. [4, 10, 17]
-
-**Editorial scope.** This is a military-focused individual biography, not a complete history of the Iraq War, all women in the U.S. Army, the Perez family, or the broader history of HIV/AIDS education. Those topics require their own historical treatment and should not be compressed into unverified claims about a single officer. [1–18]
+1. Willmes, Megan. [Emily J.T. Perez](https://www.thenmusa.org/biographies/emily-j-t-perez/). National Museum of the United States Army. Biographical account of childhood, cadet leadership, commissioned service, death, and commemoration.
+2. West Point Association of Graduates. [Emily J. Perez, Class of 2005](https://alumni.westpointaog.org/memorial-article?id=29c9a61c-6eff-46d3-b65b-b99d5d177058). Memorial biography, Cullum no. 61938. Family, academic, athletics, and military service recollections.
+3. National Museum of African American History and Culture. [Emily Jazmin Tatum Perez](https://nmaahc.si.edu/latinx/emily-jazmin-tatum-perez). Smithsonian Institution. Biographical interpretation of her African American and Puerto Rican heritage, education, military awards, and museum commemoration. Its division designation differs from the corroborated military identification in references 1 and 4 and the Smithsonian's own object records.
+4. Military Health System. [Emily J.T. Perez](https://www.health.mil/About-MHS/Military-Medical-History/MHS-Honors-and-Remembers/2006/Emily-J-T--Perez). MHS Honors and Remembers, updated July 11, 2023. Official military rank, unit, date of death, and interment.
+5. Maryland Commission for Women. [Lieutenant Emily J.T. Perez](https://msa.maryland.gov/msa/educ/exhibits/womenshallfame/html/perez.html). Maryland State Archives, Maryland Women's Hall of Fame, biography dated 2026. Civic service, historic leadership recognition, and legacy.
+6. National Museum of African American History and Culture. [West Point Bible Owned by Cadet Emily J.T. Perez](https://nmaahc.si.edu/object/nmaahc_2017.8.1). Smithsonian Institution, object no. 2017.8.1. Material culture and documented military assignment.
+7. National Museum of African American History and Culture. [Sword and Scabbard Owned by Cadet Emily J.T. Perez](https://nmaahc.si.edu/object/nmaahc_2017.8.2ab). Smithsonian Institution, object no. 2017.8.2ab. Cadet material culture and military biographical documentation.
+8. National Museum of African American History and Culture. [2005 West Point Class Ring Owned by 2nd Lieutenant Emily J. T. Perez](https://nmaahc.si.edu/object/nmaahc_2018.68). Smithsonian Institution, object no. 2018.68. Class affiliation, military history, and family gift.
+9. Army West Point Athletics. [Emily Perez to Receive NCAA Award of Valor](https://goarmywestpoint.com/news/2007/11/5/Emily_Perez_To_Receive_NCAA_Award_Of_Valor). November 5, 2007. Specific collegiate track results, academic and cadet achievements, and comments by coach Jerry Quiller.
+10. Army West Point Athletics. [Perez Receives NCAA Award of Valor](https://goarmywestpoint.com/news/2008/1/14/Perez_Receives_NCAA_Award_of_Valor). January 14, 2008. Record of the posthumous award presentation.
+11. Cruz, Brandy. [Emily's Way: Gold Star Mother Shares Daughter's Inspiring Story](https://www.army.mil/article/239215/emilys_way_gold_star_mother_shares_daughters_inspiring_story). United States Army, September 21, 2020. Family testimony and military commemoration.
+12. *The Washington Post*. [2nd Lt. Emily J.T. Perez](https://www.washingtonpost.com/archive/national/2006/09/27/2nd-lt-emily-jt-perez/6fcda7aa-0c1d-4708-bb2d-7a429a929b52/). September 26, 2006. Contemporary biographical chronology.
+13. Associated Press. [West Point Graduate Is First of 'Class of 9/11' to Die in Combat](https://www.latimes.com/archives/la-xpm-2006-sep-27-na-burial27-story.html). *Los Angeles Times*, September 27, 2006. Contemporary coverage of burial and historical distinction.
+14. Associated Press. [West Point Graduates 'Class of 9/11'](https://www.washingtonpost.com/archive/politics/2005/05/29/west-point-graduates-class-of-911/d8041dd2-3642-40d1-9b4f-0774e5f98757/). *The Washington Post*, May 29, 2005. Contemporary account of the graduating class and commencement.
+15. National Museum of African American History and Culture. [Duty, Honor, Country: Breaking Racial Barriers at West Point and Beyond](https://nmaahc.si.edu/explore/stories/west-point). Smithsonian Institution. Historical contextualization of Black military academy graduates, including the first African American women graduates and Perez.
+16. United States Government Publishing Office. [45th Anniversary of Women Admitted to West Point](https://www.govinfo.gov/features/anniversary-women-west-point). July 7, 2021. Documentary context for the admission of women to federal service academies.
+17. National Archives. [Executive Order 9981: Desegregation of the Armed Forces (1948)](https://www.archives.gov/milestone-documents/executive-order-9981). Executive order and historical context.
+18. United States Military Academy. [MD100: Cadet Basic Training, Version 2005-0](https://catalog.westpoint.edu/courses/md100/2005-0/). West Point Redbook. Contemporary institutional framework for incoming cadet training; not an individual course transcript.
+19. United States Military Academy. [MD301: 2nd Class Military Performance I, Version 2005-1](https://catalog.westpoint.edu/courses/md301/2005-1/). West Point Redbook. Institutional description of cadet noncommissioned leadership.
+20. United States Military Academy. [MD401: 1st Class Military Performance I, Version 2005-1](https://catalog.westpoint.edu/courses/md401/2005-1/). West Point Redbook. Institutional description of senior cadet military development.
+21. United States Army. [U.S. Army Medical Service Corps: Supporting the Army Since 1917](https://www.army.mil/article/236878/u_s_army_medical_service_corps_supporting_the_army_since_1917). Historical overview of the corps and its formal establishment.
+22. Army Medical Department Center of History and Heritage. [History of the U.S. Army Medical Service Corps, Chapter 1](https://achh.army.mil/history/book-historyofusarmymsc-chapter1/). Institutional history and professional responsibilities of the corps.
+23. United States Army. [Thurman: Our Disciplined Soldiers Perform Like Champions](https://www.army.mil/article/612/thurman_our_disciplined_soldiers_perform_like_champions). 2006. Contemporary divisional context for the 2005–2006 4th Infantry Division deployment.
+24. Fort Carson, United States Army. [2nd Brigade History](https://home.army.mil/carson/units-tenants/4th-infantry-division/2sbde/2sbde-history). Institutional history of the brigade, including its deployments in support of Operation Iraqi Freedom.
+25. United States Army Center of Military History. [The Surge, 2006–2008](https://history.army.mil/portals/143/Images/Publications/catalog/78-1.pdf). *The U.S. Army Campaigns in Iraq*. Official historical context for the invasion, insurgency, and political conditions during the Iraq War.
+26. Vergun, David. [Secretary of Defense Rescinds 'Direct Ground Combat Definition and Assignment Rule'](https://www.army.mil/article/94932/secretary_of_defense_rescind_direct_ground_combat_definition_assignment_rule). United States Army, February 7, 2013. Context for the 1994 restrictions and their rescission.
+27. Military Women's Memorial. [Emily (Tatum) Perez, U.S. Army, 2005–2006, Operation Iraqi Freedom](https://mwm.omeka.net/items/show/22). Digital exhibit record concerning her service.
+28. Emily J.T. Perez Foundation. [Emily's Way](https://www.emilysway.org/). Foundation history and statement of mission concerning girls and women veterans.
+29. United States Army. [Army Medical Service Corps Remembers Fallen Comrades](https://www.army.mil/article/133620/army_medical_service_corps_remembers_fallen_comrades). Institutional commemoration of fallen corps officers, including Perez.
+30. United States Military Academy at West Point. [2nd Lt. Emily Perez Memorial](https://www.flickr.com/photos/west_point/5680470414). Official photographic documentation and description of the 2011 Harriman memorial dedication.
+31. United States Army. [Gold Star Survivors](https://www.army.mil/goldstar/). Historical and institutional context for Gold Star family remembrance.
 
 ## Classification
 
-- **Collection:** MGU Encyclopedia
-- **Division:** Biographies
-- **Primary category:** Military Figures
-- **Sequence:** MIL-009
-- **Subject:** Emily Jazmin Tatum Perez (February 19, 1983 – September 12, 2006)
-- **Specialization:** Medical Service Corps leadership; military medical support; convoy command; Iraq War; cadet command and mentoring
-- **Geographic scope:** Heidelberg, Germany; Fort Washington and Oxon Hill, Maryland; West Point, New York; Fort Hood, Texas; Al Kifl, Iraq
-- **Chronological scope:** 1983–2006; posthumous memorialization from 2006 onward
-- **Principal units:** U.S. Military Academy Corps of Cadets; Company C, 204th Support Battalion, 2nd Brigade Combat Team, 4th Infantry Division
-- **Canonical Markdown path:** `library/encyclopedia/biographies/military-figures/emily-j-t-perez.md`
-- **Canonical HTML filename:** `emily-j-t-perez.html`
-- **Related history topics:** Women's integration into military officer education; African American military history; Puerto Rican American military service; the Iraq War; Operation Iraqi Freedom; Army medical logistics; U.S. military casualty remembrance; West Point Class of 2005
-- **Editorial cutoff:** December 3, 2026
+| Field | Classification |
+|---|---|
+| Collection | Encyclopedia biographies |
+| Category | Military figures |
+| Primary discipline | Military history |
+| Additional disciplines | African American history; Latino American history; women's history; military medicine; education; public health history |
+| Geographic association | Germany; Maryland; New York; Texas; Iraq; United States |
+| Historical period | Late twentieth and early twenty-first centuries; post-Cold War period; Iraq War |
+| Principal subject classification | United States Army officer; military academy leadership pioneer; Medical Service Corps officer |
+| Related topics | West Point; African American military participation; Puerto Rican American military participation; women in the armed forces; operational medical support; Operation Iraqi Freedom; military commemoration |
+| Filename | `emily-j-t-perez.md` |

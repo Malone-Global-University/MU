@@ -1,18 +1,11 @@
 ---
 title: "Alexander the Great"
-slug: "alexander-the-great"
 subtitle: "Alexander III of Macedon, king and military commander whose conquest of the Achaemenid Persian Empire transformed the political and cultural geography of the ancient Mediterranean, Egypt, Western Asia, Central Asia, and the Indus region."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "b430e79f-2488-410f-9938-d6a293e95e8a"
 status: completed
-uploaded_date: "2026-12-21"
-updated_date: "2026-12-21"
-
+template: article
 tags:
   - alexander-the-great
   - ancient-macedonia
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-21"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

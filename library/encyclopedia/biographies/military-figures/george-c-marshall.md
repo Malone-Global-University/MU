@@ -1,18 +1,11 @@
 ---
 title: "George C. Marshall"
-slug: "george-c-marshall"
 subtitle: "George C. Marshall (1880–1959), American General of the Army, World War II Army chief of staff, and later secretary of state and defense, whose leadership in mobilization, coalition strategy, and European recovery reshaped twentieth-century American military and diplomatic institutions."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "9fecc0ff-3b5f-4f3f-982b-0bd55ea08401"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - george-c-marshall
   - united-states-army
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

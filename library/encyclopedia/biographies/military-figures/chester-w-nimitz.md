@@ -1,18 +1,11 @@
 ---
 title: "Chester W. Nimitz"
-slug: "chester-w-nimitz"
 subtitle: "American fleet admiral and naval strategist whose command of the United States Pacific Fleet and Pacific Ocean Areas guided the Allied maritime offensive against Japan during the Second World War and whose postwar leadership helped reorganize the United States Navy for the emerging Cold War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
-uuid: "9170d324-58d4-4497-bb79-d918fb329ae1"
+uuid: "ebd71f4b-9e3d-488f-a6d2-b21fe0a43784"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - chester-w-nimitz
   - united-states-navy
@@ -28,14 +21,12 @@ tags:
   - joint-command
   - cold-war
 
-written_by: "ChatGPT"
+written_by: "ChatGPT-6.2"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

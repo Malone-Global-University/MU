@@ -1,18 +1,11 @@
 ---
 title: "Aurelian"
-slug: "aurelian"
 subtitle: "Lucius Domitius Aurelianus, Roman emperor and military commander whose victories reunited the fragmented Roman Empire during the Crisis of the Third Century and laid foundations for late Roman imperial recovery."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "1044f00b-37db-47f1-944a-8c64cee9b6f0"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - aurelian
   - roman-empire
@@ -31,11 +24,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

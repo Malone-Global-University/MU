@@ -1,18 +1,11 @@
 ---
 title: "Joan of Arc"
-slug: "joan-of-arc"
 subtitle: "French military leader and religious visionary whose participation in the relief of Orléans, the Loire campaign, and the coronation of Charles VII transformed the political and military fortunes of the Valois monarchy during the Hundred Years' War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "9dc4f26a-e24d-47ff-a0f3-6274ef6b080e"
 status: completed
-uploaded_date: "2026-12-21"
-updated_date: "2026-12-21"
-
+template: article
 tags:
   - joan-of-arc
   - jeanne-d-arc
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-21"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

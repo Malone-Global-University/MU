@@ -1,18 +1,11 @@
 ---
 title: "Bernard Montgomery"
-slug: "bernard-montgomery"
 subtitle: "Bernard Law Montgomery, first Viscount Montgomery of Alamein, British field marshal whose commands in North Africa, Sicily, Italy, and Northwest Europe made him a leading Allied military figure of the Second World War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "99912bfa-1578-481a-bbe1-656369d51434"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - bernard-montgomery
   - military-history
@@ -34,11 +27,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

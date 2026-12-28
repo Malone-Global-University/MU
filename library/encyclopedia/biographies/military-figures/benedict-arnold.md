@@ -1,18 +1,11 @@
 ---
 title: "Benedict Arnold"
-slug: "benedict-arnold"
 subtitle: "American Revolutionary War commander who served as a major general in the Continental Army, attempted to surrender West Point to the British in 1780, and subsequently held a brigadier general's commission in British service."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "5149dc73-9f97-4813-aa75-b5cf3a56cc0a"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - benedict-arnold
   - american-revolution
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

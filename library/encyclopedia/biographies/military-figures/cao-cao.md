@@ -1,18 +1,11 @@
 ---
 title: "Cao Cao"
-slug: "cao-cao"
 subtitle: "Late Eastern Han military commander, statesman, administrator, and poet whose consolidation of northern China established the political and institutional foundations of the Cao Wei dynasty during the Three Kingdoms era."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "b2a52a5d-9f7c-4153-b42e-85f5262875d1"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - cao-cao
   - eastern-han-dynasty
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

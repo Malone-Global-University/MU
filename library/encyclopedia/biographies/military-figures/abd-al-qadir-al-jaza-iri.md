@@ -1,18 +1,11 @@
 ---
 title: "Abd al-Qadir al-Jaza'iri"
-slug: "abd-al-qadir-al-jaza-iri"
 subtitle: "Algerian emir, military commander, statesman, and Sufi scholar who organized resistance to the French conquest of Algeria, established an indigenous polity, and later gained international recognition for protecting civilians during the 1860 violence in Damascus."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "b016ca62-fef9-4de8-a6d4-ae5272e39876"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - abd-al-qadir-al-jaza-iri
   - emir-abdelkader
@@ -28,14 +21,12 @@ tags:
   - sufism
   - humanitarian-history
 
-written_by: "ChatGPT"
+written_by: "ChatGPT-6.2"
 written_date: "2026-12-25"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

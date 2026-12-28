@@ -1,17 +1,23 @@
 ---
 title: "Military Figures"
 subtitle: "Biographies Encyclopedic Volume"
+
+category: "military-figures"
 uuid: "51fcd68c-c3dc-434b-bbd1-4689a05e1925"
-contract_type: directory-index
-layout: grid
 status: completed
-uploaded_date: "2026-12-24"
-updated_date: "2026-12-24"
+template: index
 tags:
   - biographies
   - military-figures
   - military-history
   - encyclopedia
+
+written_by: "ChatGPT-6.2"
+written_date: "2026-12-27"
+
+reviewed_by: pending
+
+last_edited_by: pending
 ---
 
 ## Overview

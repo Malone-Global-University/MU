@@ -1,18 +1,11 @@
 ---
 title: "Alcibiades"
-slug: "alcibiades"
 subtitle: "Athenian general, statesman, and aristocrat whose advocacy of the Sicilian expedition, defections to Sparta and Persia, restoration to Athenian command, and naval campaigns made him one of the most consequential and controversial figures of the Peloponnesian War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "aed46eff-d464-4c2c-9952-6607254d31f7"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - alcibiades
   - ancient-athens
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-25"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

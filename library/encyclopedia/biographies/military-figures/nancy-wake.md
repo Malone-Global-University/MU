@@ -1,18 +1,11 @@
 ---
 title: "Nancy Wake"
-slug: "nancy-wake"
 subtitle: "New Zealand-born Australian resistance organiser and British Special Operations Executive agent whose wartime escape-line work and Allied liaison with the French Maquis contributed to resistance against Nazi occupation and the liberation of France."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "e34c0da6-9d05-4ed6-9687-64677d5e5d42"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - nancy-wake
   - white-mouse
@@ -31,11 +24,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-22"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

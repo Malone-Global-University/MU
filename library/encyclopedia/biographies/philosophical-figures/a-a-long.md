@@ -61,11 +61,10 @@ keywords:
   - "University of California Berkeley"
 ---
 
-# A. A. Long
+## Overview
 
 *Hellenistic Philosophy, Stoic Ethics, Epictetus, Ancient Selfhood, and the Reconstruction of Greek and Roman Thought*
 
-**Malone Global University | MGU Encyclopedia | Philosophical Figures**
 
 > **Editorial identification and scope.** Anthony Arthur Long, usually published as **A. A. Long**, was born on 17 August 1937 in Manchester, England. A British-born, naturalized American classical scholar, he has taught and published on Greek and Roman philosophy across more than six decades and is Chancellor's Distinguished Professor Emeritus of Classics and Irving G. Stone Professor Emeritus of Literature at the University of California, Berkeley. With David N. Sedley he co-authored *The Hellenistic Philosophers* (1987), a landmark sourcebook for Stoic, Epicurean, and skeptical philosophy. His later work has explained the Stoic conception of rational agency, interpreted Epictetus in conversation with Socrates, and traced ancient representations of mind and selfhood from early Greek thought to Plotinus. This biography distinguishes his original arguments, jointly authored or edited works, translations, and ancient sources. It also distinguishes historical Stoicism from contemporary self-help adaptations. Institutional and publication records were reviewed through 30 November 2026. [1][2][3][4][5]
 

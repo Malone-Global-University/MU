@@ -1,18 +1,11 @@
 ---
 title: "Erwin Rommel"
-slug: "erwin-rommel"
 subtitle: "Erwin Rommel (1891–1944), German field marshal whose commands in France, North Africa, Italy, and Normandy made him a celebrated but controversial figure in the military history of Nazi Germany and the Second World War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "22927e1d-a833-4b69-b2fa-e568947a18b3"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - erwin-rommel
   - german-military-history
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

@@ -1,18 +1,11 @@
 ---
 title: "Ahmad ibn Ibrahim al-Ghazi"
-slug: "ahmad-ibn-ibrahim-al-ghazi"
 subtitle: "Sixteenth-century imam and military leader of the Sultanate of Adal whose campaigns against the Solomonic kingdom of Ethiopia transformed the political and religious geography of the Horn of Africa."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "422fef27-0fb3-43ec-8776-c5b5a5fa9f14"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - ahmad-ibn-ibrahim-al-ghazi
   - imam-ahmad
@@ -27,14 +20,12 @@ tags:
   - early-modern-africa
   - islamic-history
 
-written_by: "ChatGPT"
+written_by: "ChatGPT-6.2"
 written_date: "2026-12-25"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

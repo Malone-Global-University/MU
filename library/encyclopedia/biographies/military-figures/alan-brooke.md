@@ -1,18 +1,11 @@
 ---
 title: "Alan Brooke"
-slug: "alan-brooke"
 subtitle: "Field Marshal Alan Francis Brooke, 1st Viscount Alanbrooke, British Army officer, Chief of the Imperial General Staff, and principal military adviser to Winston Churchill during the Second World War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "7cd23e23-9005-4a6a-80d4-4e2e20077d5f"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - alan-brooke
   - viscount-alanbrooke
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-25"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

@@ -1,18 +1,11 @@
 ---
 title: "Boudica"
-slug: "boudica"
 subtitle: "Queen associated with the Iceni of ancient Britain who led a major uprising against Roman imperial rule in the first century CE, becoming a prominent figure in the history of Roman Britain, resistance to conquest, and the later representation of women in military leadership."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "6bc7980c-716f-410f-8abf-dafa3d629730"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - boudica
   - boudicca
@@ -34,11 +27,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

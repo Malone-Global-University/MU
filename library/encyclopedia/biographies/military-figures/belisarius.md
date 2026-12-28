@@ -1,18 +1,11 @@
 ---
 title: "Belisarius"
-slug: "belisarius"
 subtitle: "Eastern Roman general under Emperor Justinian I whose campaigns against Sasanian Persia, the Vandal kingdom of North Africa, and Ostrogothic Italy shaped the military and territorial history of the sixth-century Roman Empire."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "c6062c6f-f07b-476f-9463-884b1963f3c6"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - belisarius
   - eastern-roman-empire
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

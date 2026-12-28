@@ -1,18 +1,11 @@
 ---
 title: "Georgy Zhukov"
-slug: "georgy-zhukov"
 subtitle: "Georgy Konstantinovich Zhukov (1896–1974), Soviet marshal whose leadership at Khalkhin Gol, Moscow, and Berlin and whose role in the Red Army's wartime high command shaped the defeat of Nazi Germany and the politics of postwar Soviet military power."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "1b85eca2-c6c3-4fa7-8474-214450786f6c"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - georgy-zhukov
   - soviet-union
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

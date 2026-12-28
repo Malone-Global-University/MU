@@ -1,18 +1,11 @@
 ---
 title: "Claire Lee Chennault"
-slug: "claire-lee-chennault"
 subtitle: "American military aviator, airpower theorist, commander of the American Volunteer Group and Fourteenth Air Force in wartime China, and cofounder of Civil Air Transport during the Chinese Civil War and early Cold War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "eb92064f-f84c-4957-b7aa-8e9eb40f93aa"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - claire-lee-chennault
   - military-history
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

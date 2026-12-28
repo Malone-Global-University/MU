@@ -4,7 +4,7 @@ description: American investment management executive (1970–2026), former pres
 type: biography
 ---
 
-# Christopher Kirk
+# Overview
 
 **Christopher George Kirk** (October 10, 1970 – March 16, 2026) was an American investment management executive whose career encompassed investment banking, fund governance, alternative investments, and wealth management platform development. He spent nearly twenty years at **Wellington Management**, where he became a partner and held the presidencies of Wellington Alternative Investments and Wellington Funds US. In March 2024, he joined **Rockefeller Capital Management** to lead a consolidated investment and client solutions organization. He died in March 2026 at the age of 55. [1–4]
 
@@ -12,7 +12,6 @@ Kirk's professional significance rested on the institutional organization of inv
 
 His career provides a case study in the development of alternative investments from a predominantly institutional business into a larger component of private wealth management. It also illustrates the governance responsibilities that accompany the expansion of access to complex and illiquid financial products. The distinction between Kirk's executive responsibilities and the investment performance of the funds and firms with which he was associated is essential to an accurate assessment of his record.
 
-**Malone Global University | MGU Encyclopedia | Biographies | Business Figures**
 
 ## Biographical information
 

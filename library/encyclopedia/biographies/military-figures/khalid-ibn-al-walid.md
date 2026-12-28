@@ -1,18 +1,11 @@
 ---
 title: "Khalid ibn al-Walid"
-slug: "khalid-ibn-al-walid"
 subtitle: "Arab military commander and companion of the Prophet Muhammad whose service during the unification of Arabia, the early incursions into Sasanian Iraq, and the conquest of Byzantine Syria helped establish the territorial foundations of the early Islamic caliphate."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "7d84927b-6a24-4f29-9e30-c5792e916800"
 status: completed
-uploaded_date: "2026-12-21"
-updated_date: "2026-12-21"
-
+template: article
 tags:
   - khalid-ibn-al-walid
   - early-islam
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-21"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

@@ -1,18 +1,11 @@
 ---
 title: "Arjan Singh"
-slug: "arjan-singh"
 subtitle: "Indian military aviator, commander, and diplomat who served in the Second World War, led the Indian Air Force during the Indo-Pakistani War of 1965, and became its first five-star Marshal."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "f33967ec-410f-42d2-9cec-0294c4f7c0a4"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - arjan-singh
   - indian-air-force
@@ -31,11 +24,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

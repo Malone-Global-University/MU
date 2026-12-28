@@ -1,18 +1,11 @@
 ---
 title: "Artaxerxes III"
-slug: "artaxerxes-iii"
 subtitle: "Artaxerxes III Ochus, Achaemenid king and military commander who consolidated Persian royal authority, restored imperial rule in Egypt, and confronted the changing balance of power in the fourth-century BCE eastern Mediterranean."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "87989e40-bcd2-4067-8629-eb2afff4a041"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - artaxerxes-iii
   - ochus
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

@@ -1,18 +1,11 @@
 ---
 title: "Baybars"
-slug: "baybars"
 subtitle: "Al-Malik al-Zahir Rukn al-Din Baybars, Mamluk sultan of Egypt and Syria from 1260 to 1277, whose military campaigns against the Ilkhanate and the Crusader states and institutional reforms consolidated the Mamluk Sultanate."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "368fabf9-d306-438e-9015-5deda5afed97"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - baybars
   - baybars-i
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

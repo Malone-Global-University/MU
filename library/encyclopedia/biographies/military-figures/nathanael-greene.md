@@ -1,18 +1,11 @@
 ---
 title: "Nathanael Greene"
-slug: "nathanael-greene"
 subtitle: "Continental Army major general, quartermaster general, and commander of the Southern Department whose logistical leadership and sustained campaigns helped restore American authority in the southern states during the Revolutionary War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "6403ff87-62f4-41f1-ab2d-54d8a688cc57"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - nathanael-greene
   - american-revolution
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-22"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

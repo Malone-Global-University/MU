@@ -1,18 +1,11 @@
 ---
 title: "Caupolicán"
-slug: "caupolican"
 subtitle: "Sixteenth-century Mapuche toqui and military leader who resisted Spanish colonial expansion in south-central Chile during the early War of Arauco and became a prominent figure in Indigenous resistance and Hispanic epic literature."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "0d17f564-c5fc-4038-a199-df67aac3ee0a"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - caupolican
   - mapuche
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

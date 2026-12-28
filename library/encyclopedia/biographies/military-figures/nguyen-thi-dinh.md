@@ -1,18 +1,11 @@
 ---
 title: "Nguyễn Thị Định"
-slug: "nguyen-thi-dinh"
 subtitle: "Vietnamese revolutionary, military commander, and stateswoman who helped lead the Đồng Khởi uprising in Bến Tre, became deputy commander of the southern liberation armed forces, and was appointed the first female general of the Vietnam People's Army in 1974."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "3f03651d-b594-4f01-985a-bfa9a7e7ea19"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - nguyen-thi-dinh
   - vietnam
@@ -32,11 +25,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-22"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

@@ -1,18 +1,11 @@
 ---
 title: "Juana Azurduy"
-slug: "juana-azurduy"
 subtitle: "Upper Peruvian independence leader and military officer whose command of regional patriot forces alongside Manuel Ascencio Padilla and later association with Martín Miguel de Güemes contributed to the struggle against Spanish colonial rule in present-day Bolivia and northern Argentina."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "51db18b8-99de-4486-b8ba-1e7ccaa8890b"
 status: completed
-uploaded_date: "2026-12-21"
-updated_date: "2026-12-21"
-
+template: article
 tags:
   - juana-azurduy
   - manuel-ascencio-padilla
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-21"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

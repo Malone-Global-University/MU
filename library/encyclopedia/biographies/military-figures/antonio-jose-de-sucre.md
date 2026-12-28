@@ -1,18 +1,11 @@
 ---
 title: "Antonio José de Sucre"
-slug: "antonio-jose-de-sucre"
 subtitle: "Venezuelan military commander, diplomat, and republican statesman whose victories at Pichincha and Ayacucho helped terminate Spanish imperial rule in the Andes and whose presidency shaped the foundations of independent Bolivia."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "39e1e4e0-4610-43ea-9f65-e91a6d0b7fa8"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - antonio-jose-de-sucre
   - venezuelan-independence
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-26"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

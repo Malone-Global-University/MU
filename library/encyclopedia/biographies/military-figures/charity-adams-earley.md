@@ -1,18 +1,11 @@
 ---
 title: "Charity Adams Earley"
-slug: "charity-adams-earley"
 subtitle: "Charity Edna Adams Earley (1918–2002), pioneering African American U.S. Army officer who commanded the 6888th Central Postal Directory Battalion in Europe during World War II and became the highest-ranking Black woman in the wartime Army."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "6fb75a5e-2def-42c5-9549-252b424471c5"
 status: completed
-uploaded_date: "2026-12-22"
-updated_date: "2026-12-22"
-
+template: article
 tags:
   - charity-adams-earley
   - united-states-army
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT-6.2"
 written_date: "2026-12-03"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview

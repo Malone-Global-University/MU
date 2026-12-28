@@ -1,18 +1,11 @@
 ---
 title: "Albrecht von Wallenstein"
-slug: "albrecht-von-wallenstein"
 subtitle: "Bohemian nobleman, duke of Friedland, military entrepreneur, and imperial generalissimo whose armies transformed the balance of power during the Thirty Years' War and whose downfall exposed the limits of delegated military authority in the Holy Roman Empire."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "1aab2802-d157-408e-aec3-a468510c1e57"
 status: completed
-uploaded_date: "2026-12-26"
-updated_date: "2026-12-26"
-
+template: article
 tags:
   - albrecht-von-wallenstein
   - thirty-years-war
@@ -30,11 +23,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-25"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview
