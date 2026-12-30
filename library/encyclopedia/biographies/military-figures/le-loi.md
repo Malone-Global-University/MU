@@ -1,18 +1,11 @@
 ---
 title: "Lê Lợi"
-slug: "le-loi"
 subtitle: "Vietnamese military commander, leader of the Lam Sơn uprising against Ming occupation, and founder of the Later Lê dynasty who restored the independent monarchy of Đại Việt in 1428."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "d8178b84-a2e2-43e9-8459-bb7fe4469fb3"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - le-loi
   - le-thai-to
@@ -33,10 +26,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

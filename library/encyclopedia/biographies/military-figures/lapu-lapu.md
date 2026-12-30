@@ -1,18 +1,11 @@
 ---
 title: "Lapu-Lapu"
-slug: "lapu-lapu"
 subtitle: "Sixteenth-century datu of Mactan whose resistance to the authority of the Spanish Crown and victory over the expedition of Ferdinand Magellan became enduring symbols of indigenous political autonomy and Philippine historical memory."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "89c4d29f-7795-4d46-9c29-869afa7a7045"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - lapu-lapu
   - lapulapu
@@ -32,10 +25,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

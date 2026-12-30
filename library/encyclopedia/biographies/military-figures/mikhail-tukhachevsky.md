@@ -1,18 +1,11 @@
 ---
 title: "Mikhail Tukhachevsky"
-slug: "mikhail-tukhachevsky"
 subtitle: "Mikhail Nikolayevich Tukhachevsky, Soviet marshal, Russian Civil War commander, and military theorist whose role in the modernization of the Red Army and execution during the Great Terror exemplified the relationship between military innovation and Stalinist political power."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "e787df65-f23e-45b6-84e7-385814644e95"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - mikhail-tukhachevsky
   - russian-empire
@@ -31,10 +24,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

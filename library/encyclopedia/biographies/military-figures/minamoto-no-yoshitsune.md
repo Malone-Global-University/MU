@@ -1,18 +1,11 @@
 ---
 title: "Minamoto no Yoshitsune"
-slug: "minamoto-no-yoshitsune"
 subtitle: "Japanese warrior commander of the late Heian and early Kamakura periods whose victories in the Genpei War contributed decisively to the defeat of the Taira ruling house and the establishment of Minamoto military authority under his half-brother Yoritomo."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "1854d97d-3b12-4c75-b3a7-f929d78de07d"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - minamoto-no-yoshitsune
   - minamoto-clan
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

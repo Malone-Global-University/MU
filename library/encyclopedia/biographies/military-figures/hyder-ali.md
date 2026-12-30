@@ -1,18 +1,11 @@
 ---
 title: "Hyder Ali"
-slug: "hyder-ali"
 subtitle: "Military Commander, De Facto Ruler of Mysore, and Opponent of British East India Company Expansion"
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "5fe95056-a70f-4000-bb9a-2bdea2cd3da9"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - Hyder Ali
   - Kingdom of Mysore
@@ -28,10 +21,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

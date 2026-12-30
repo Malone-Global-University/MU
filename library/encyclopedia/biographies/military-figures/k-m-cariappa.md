@@ -1,18 +1,11 @@
 ---
 title: "K. M. Cariappa"
-slug: "k-m-cariappa"
 subtitle: "Kodandera Madappa Cariappa, Indian military commander who served in the British Indian Army, directed Western Command during the first Indo-Pakistani War, and became the first Indian Commander-in-Chief of the independent Indian Army."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "9f884026-312b-4ee0-ac2d-c0d1b41cf6b0"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - k-m-cariappa
   - indian-army
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

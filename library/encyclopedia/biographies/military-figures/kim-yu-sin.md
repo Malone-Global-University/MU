@@ -1,18 +1,11 @@
 ---
 title: "Kim Yu-sin"
-slug: "kim-yu-sin"
 subtitle: "Kim Yu-sin, Silla general, aristocrat, and statesman whose military leadership and alliance with the royal house contributed to the defeat of Baekje and Goguryeo and the emergence of a new political order on the Korean Peninsula."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "74931bb0-f0a8-4727-b432-ec087117f8ed"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - kim-yu-sin
   - kim-yusin
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

@@ -1,18 +1,11 @@
 ---
 title: "José de San Martín"
-slug: "jose-de-san-martin"
 subtitle: "South American military commander and statesman whose organization of the Army of the Andes, campaigns in Chile and Peru, and leadership of the Peruvian Protectorate helped dismantle Spanish colonial rule in southern South America."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "95b7ec15-87a2-4299-84f2-4d392f16171c"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - jose-de-san-martin
   - military-history
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

@@ -1,18 +1,11 @@
 ---
 title: "Miltiades"
-slug: "miltiades"
 subtitle: "Athenian aristocrat, ruler of the Thracian Chersonese, and elected general whose leadership contributed decisively to the Athenian and Plataean victory over an Achaemenid Persian expedition at Marathon in 490 BCE."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "23082240-238c-478a-a3bd-6720e0e2705e"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - miltiades
   - ancient-athens
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

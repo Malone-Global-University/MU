@@ -1,18 +1,11 @@
 ---
 title: "John Churchill, Duke of Marlborough"
-slug: "john-churchill-duke-of-marlborough"
 subtitle: "English and British soldier, statesman, and diplomatic commander whose leadership of the Grand Alliance during the War of the Spanish Succession transformed the European balance of power in the early eighteenth century."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "d6114c50-323c-4bf1-b520-26dd132bad0c"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - john-churchill
   - duke-of-marlborough
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

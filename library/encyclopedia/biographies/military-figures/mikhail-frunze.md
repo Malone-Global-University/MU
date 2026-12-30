@@ -1,18 +1,11 @@
 ---
 title: "Mikhail Frunze"
-slug: "mikhail-frunze"
 subtitle: "Mikhail Vasilyevich Frunze, Bolshevik revolutionary, Red Army commander, Soviet statesman, and military theorist whose Civil War leadership and reforms of 1924–1925 contributed to the institutional development of the Soviet armed forces."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "b93ca9d9-e745-49d5-9a8a-d1c5ebe677c4"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - mikhail-frunze
   - russian-empire
@@ -31,11 +24,9 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
-reviewed_date: null
+reviewed_by: pending
 
-last_edited_by: null
-last_edited_date: null
+last_edited_by: pending
 ---
 
 ## Overview
@@ -1328,7 +1319,7 @@ The references combine archival finding aids, contemporary publications, modern 
 
 1. Dolgov, E. B. [Frunze, Mikhail Vasilievich](https://tatarica.org/ru/razdely/istoriya/novejshee-vremya/personalii/frunze-mihail-vasilevich). *Tatarica: Tatar Encyclopedia*. Russian-language biographical reference documenting his revolutionary activities, principal appointments, Eastern Front career, and government offices.
 2. Parrish, Michael. [Frunze, Mikhail Vasilievich](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/frunze-mikhail-vasilievich). *Encyclopedia of Russian History*. Comparative English-language biographical account. Individual dates and family details should be checked against archival records and reference 30.
-3. [Frunze, Mikhail](https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CF%5CR%5CFrunzeMikhail.htm). *Encyclopedia of Ukraine*, 1984. Biographical reference emphasizing his responsibilities in Ukraine and the regional revolutionary context.
+3. [Frunze, Mikhail](https://www.encyclopediaofukraine.com/display.asp?linkpath=pages/F/R/FrunzeMikhail.htm). *Encyclopedia of Ukraine*, 1984. Biographical reference emphasizing his responsibilities in Ukraine and the regional revolutionary context.
 4. Russian Archives. [Frunze, Mikhail Vasilievich](https://guides.rusarchives.ru/terms/30/5481/frunze-mihail-vasilevich). *Guides to Russian Archives*. Archival finding aid for documentary records associated with Frunze's career and activities.
 5. Russian State Archive of Social and Political History (RGASPI). [Mikhail Vasilievich Frunze (1885–1925), Fund 87](https://guides.rusarchives.ru/funds/29/frunze-mihail-vasilevich-1885-1925). Archival collection guide for papers relevant to his political and military responsibilities.
 6. Boris Yeltsin Presidential Library. [Materials marking the 140th anniversary of Mikhail Frunze's birth](https://www.prlib.ru/news/2022906). Institutional historical account and introduction to documentary holdings.
@@ -1340,10 +1331,10 @@ The references combine archival finding aids, contemporary publications, modern 
 12. [From a conversation of M. V. Frunze with the commander of the Eastern Front, 25 March 1919](https://www.newspapers.historyrussia.org/ru/nodes/474428-iz-razgovora-m-v-frunze-s-komanduyuschim-vostochnym-frontom-25-marta-1919-g). Historical document presented in the Russian Historical Documents collection. Primary-source evidence for command responsibilities and communications in the Eastern Front period.
 13. Khalid, Adeeb. [Making Uzbekistan: Nation, Empire, and Revolution in the Early USSR](https://cornellpress.cornell.edu/book/9781501735851/making-uzbekistan/). Cornell University Press, 2015. Modern scholarly analysis of Central Asian revolutionary politics, local reform movements, and Soviet state formation.
 14. [Islam and Nationalism in West Turkestan (Central Asia) on the Eve of the October Revolution](https://www.cambridge.org/core/journals/nationalities-papers/article/abs/islam-and-nationalism-in-west-turkestan-central-asia-on-the-eve-of-october-revolution/CABCA409EA6EF8B5E94CB213BCD218B9). *Nationalities Papers*. Regional historical study contextualizing political and intellectual developments in Turkestan before the Bolshevik Revolution.
-15. [Makhno, Nestor](https://www.encyclopediaofukraine.com/display.asp?AddButton=pages%5CM%5CA%5CMakhnoNestor.htm). *Encyclopedia of Ukraine*. Reference for the insurgent movement, its political character, shifting alliances, and conflict with Soviet authority.
+15. [Makhno, Nestor](https://www.encyclopediaofukraine.com/display.asp?AddButton=pages/M/A/MakhnoNestor.htm). *Encyclopedia of Ukraine*. Reference for the insurgent movement, its political character, shifting alliances, and conflict with Soviet authority.
 16. [Partisan movement in Ukraine, 1918–22](https://www.encyclopediaofukraine.com/pages/P/A/PartisanmovementinUkraine1918hD722.htm). *Encyclopedia of Ukraine*. Historical background for armed resistance in the Ukrainian revolutionary and early Soviet periods.
 17. [Yalta](https://www.encyclopediaofukraine.com/display.asp?linkpath=pagesYAYalta). *Encyclopedia of Ukraine*. Regional reference including the aftermath of Soviet military victory in Crimea.
-18. [Alushta](https://www.encyclopediaofukraine.com/pages%5CA%5CL%5CAlushta.htm). *Encyclopedia of Ukraine*. Regional historical reference documenting the effects of early Soviet repression.
+18. [Alushta](https://www.encyclopediaofukraine.com/pages/A/L/Alushta.htm). *Encyclopedia of Ukraine*. Regional historical reference documenting the effects of early Soviet repression.
 19. Trotsky, Leon. [Discussion of military doctrine, 1 November 1921](https://www.marxists.org/archive/trotsky/1922/military/ch36.htm). In Trotsky's collected military writings. Contemporary polemical source for the debate over the meaning and utility of a unified military doctrine.
 20. Frunze, Mikhail Vasilievich. [Unified Military Doctrine and the Red Army](https://militera.lib.ru/science/frunze1/index.html). 1921. Russian-language text of Frunze's major contribution to early Soviet doctrinal debate.
 21. Russian National Electronic Library. [Catalog record for Unified Military Doctrine and the Red Army](https://rusneb.ru/catalog/000199_000009_009146839/). Bibliographical record of the 1921 work, useful for distinguishing original publication from later editions.

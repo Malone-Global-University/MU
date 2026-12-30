@@ -1,18 +1,11 @@
 ---
 title: "Julius Caesar"
-slug: "julius-caesar"
 subtitle: "Gaius Julius Caesar, Roman general, statesman, author, and dictator whose conquest of Gaul, victory in the Roman civil war, and concentration of political authority transformed the late Roman Republic and prepared the conditions for the emergence of the Principate."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "391c53bb-6558-4050-90e5-10628115f2bf"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - julius-caesar
   - ancient-rome
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

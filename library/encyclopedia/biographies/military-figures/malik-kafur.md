@@ -1,18 +1,11 @@
 ---
 title: "Malik Kafur"
-slug: "malik-kafur"
 subtitle: "Military commander and royal deputy of the Delhi Sultanate under Alauddin Khalji whose campaigns against the Yadava, Kakatiya, Hoysala, and Pandya kingdoms extended Delhi's influence across the Deccan and southern India."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "67e03ab7-e6e5-4f31-bba8-2343e75c83f2"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - malik-kafur
   - delhi-sultanate
@@ -32,10 +25,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

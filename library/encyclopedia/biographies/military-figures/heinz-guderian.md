@@ -1,18 +1,11 @@
 ---
 title: "Heinz Guderian"
-slug: "heinz-guderian"
 subtitle: "German Army General, Armored-Force Organizer, and Chief of the Army General Staff"
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "977852b3-ac50-42dc-88a4-47ad4e70e12c"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - Heinz Guderian
   - German military history
@@ -28,10 +21,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

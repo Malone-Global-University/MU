@@ -1,18 +1,11 @@
 ---
 title: "Isoroku Yamamoto"
-slug: "isoroku-yamamoto"
 subtitle: "Japanese Admiral, Commander-in-Chief of the Combined Fleet, and Senior Naval Leader of the Pacific War"
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "4a245dfc-1397-4830-a3a8-a521dbc29368"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - Isoroku Yamamoto
   - Imperial Japanese Navy
@@ -28,10 +21,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

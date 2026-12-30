@@ -1,18 +1,11 @@
 ---
 title: "Li Jing"
-slug: "li-jing"
 subtitle: "Early Tang dynasty military commander, statesman, and Duke of Wei whose campaigns in the Yangtze basin, the Eastern Turkic Khaganate, and Tuyuhun helped consolidate the Tang imperial state."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "21600b61-10a9-444d-ab78-248cd6a2c33f"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - li-jing
   - tang-dynasty
@@ -31,10 +24,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

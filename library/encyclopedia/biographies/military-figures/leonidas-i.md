@@ -1,18 +1,11 @@
 ---
 title: "Leonidas I"
-slug: "leonidas-i"
 subtitle: "Agiad king of Sparta and commander of the Greek allied land force at Thermopylae in 480 BCE, whose death during the invasion of Xerxes I became an enduring subject of military history, political memory, and the study of ancient Greek kingship."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "1d435ff2-57a6-4c66-be60-151208153fb7"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - leonidas-i
   - ancient-sparta
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

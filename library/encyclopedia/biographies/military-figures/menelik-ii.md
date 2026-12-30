@@ -1,18 +1,11 @@
 ---
 title: "Menelik II"
-slug: "menelik-ii"
 subtitle: "Emperor of Ethiopia and king of Shewa whose military leadership preserved Ethiopian sovereignty at the Battle of Adwa, enlarged the Ethiopian Empire, and initiated a period of administrative, diplomatic, and economic transformation."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "33cece23-ce08-4cdb-87c2-9cb4939ed26a"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - menelik-ii
   - ethiopia
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

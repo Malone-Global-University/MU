@@ -1,18 +1,11 @@
 ---
 title: "Jebe"
-slug: "jebe"
 subtitle: "Mongol general and senior commander under Genghis Khan whose campaigns contributed to the conquest of the Jin frontier, the destruction of the Qara Khitai state, the invasion of the Khwarazmian Empire, and the first major Mongol expeditions into the Caucasus and the Pontic steppe."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "25dc56b7-2994-4750-90f6-832db1be5abd"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - jebe
   - jebe-noyan
@@ -31,10 +24,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

@@ -1,18 +1,11 @@
 ---
 title: "Joshua Lawrence Chamberlain"
-slug: "joshua-lawrence-chamberlain"
 subtitle: "Union Army officer, educator, and governor of Maine whose leadership of the 20th Maine at Gettysburg, brigade service in the Petersburg and Appomattox campaigns, and subsequent public career became prominent in the history and memory of the American Civil War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "911b048a-f728-433e-878d-ef33d284171c"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - joshua-lawrence-chamberlain
   - military-history
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

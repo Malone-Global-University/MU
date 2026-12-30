@@ -1,18 +1,11 @@
 ---
 title: "John J. Pershing"
-slug: "john-j-pershing"
 subtitle: "American military commander and General of the Armies who led the American Expeditionary Forces during World War I and helped transform the United States Army into a modern institution capable of sustained overseas operations."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "91987828-435c-4e39-87e1-a9b2d7fdbe5b"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - john-j-pershing
   - united-states-army
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

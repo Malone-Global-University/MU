@@ -1,18 +1,11 @@
 ---
 title: "Lautaro"
-slug: "lautaro"
 subtitle: "Leftraru, Mapuche military leader who emerged from captivity in the household of Pedro de Valdivia to lead resistance against Spanish conquest in sixteenth-century Chile, achieving major victories at Tucapel and Marihueñu before his death in the Mataquito campaign."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
-uuid: "d64a2919-c5b6-4de7-86ba-04a6da433b69"
+uuid: "ee6ab1b8-4c70-420a-b5e2-687b274a04d6"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - lautaro
   - leftraru
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

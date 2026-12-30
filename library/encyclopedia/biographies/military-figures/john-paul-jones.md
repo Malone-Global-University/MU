@@ -1,18 +1,11 @@
 ---
 title: "John Paul Jones"
-slug: "john-paul-jones"
 subtitle: "Scottish-born American naval commander whose service in the Continental Navy during the American Revolutionary War, operations in British waters, and subsequent service as a rear admiral in the Russian Empire shaped the early history and professional traditions of American naval warfare."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "7ac40e74-fa89-4643-8924-965459fddfc1"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - john-paul-jones
   - military-history
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

@@ -1,18 +1,11 @@
 ---
 title: "Maurice of Nassau"
-slug: "maurice-of-nassau"
 subtitle: "Maurits van Nassau, Prince of Orange, Dutch military commander and stadholder whose campaigns, military reforms, scientific patronage, and political leadership contributed to the consolidation of the Dutch Republic during the Eighty Years’ War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "5f661a43-7975-4116-b2f7-fec924721697"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - maurice-of-nassau
   - maurits-van-nassau
@@ -31,10 +24,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

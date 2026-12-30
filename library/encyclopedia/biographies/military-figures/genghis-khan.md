@@ -1,18 +1,11 @@
 ---
 title: "Genghis Khan"
-slug: "genghis-khan"
 subtitle: "Founder of the Mongol Empire whose unification of the eastern Eurasian steppe and campaigns against the Jin, Western Xia, Qara Khitai, and Khwarazmian states transformed the political geography of medieval Eurasia."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
-uuid: "83d6a976-0b32-40ad-b298-199f31220ecf"
+uuid: "a83ff917-434e-4e25-b341-fe8de7ee8f28"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - genghis-khan
   - chinggis-khan
@@ -28,13 +21,13 @@ tags:
   - chinggisid-dynasty
   - imperial-governance
 
-written_by: "ChatGPT"
+written_by: "ChatGPT-6.2"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

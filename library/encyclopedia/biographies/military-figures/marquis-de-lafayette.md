@@ -1,18 +1,11 @@
 ---
 title: "Marquis de Lafayette"
-slug: "marquis-de-lafayette"
 subtitle: "Gilbert du Motier, Marquis de Lafayette, French military commander and statesman whose service in the American War of Independence, leadership of the French National Guard, and advocacy of constitutional liberty connected the American and French revolutionary eras."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "782e8097-97c3-4a31-a084-7c69ddcbed52"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - marquis-de-lafayette
   - military-history
@@ -32,10 +25,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

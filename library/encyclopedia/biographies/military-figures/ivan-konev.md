@@ -1,18 +1,11 @@
 ---
 title: "Ivan Konev"
-slug: "ivan-konev"
 subtitle: "Marshal of the Soviet Union and former Red Army front commander whose career encompassed the defeat of Nazi Germany, the liberation of occupied European territories, and the enforcement of Soviet power during the early Cold War."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "b0bbf799-30e6-4f46-b83d-2024b4a17ca1"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - ivan-konev
   - soviet-union
@@ -31,10 +24,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

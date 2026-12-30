@@ -1,18 +1,11 @@
 ---
 title: "John Hunyadi"
-slug: "john-hunyadi"
 subtitle: "Fifteenth-century military commander, voivode of Transylvania, and governor of the Kingdom of Hungary whose campaigns against the Ottoman Empire culminated in the successful defense of Belgrade in 1456."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "3ec4c1db-a617-48c3-9c44-ba2cefbc18a5"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - john-hunyadi
   - kingdom-of-hungary
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

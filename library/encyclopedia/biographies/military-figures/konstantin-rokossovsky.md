@@ -1,18 +1,11 @@
 ---
 title: "Konstantin Rokossovsky"
-slug: "konstantin-rokossovsky"
 subtitle: "Konstantin Konstantinovich Rokossovsky, Soviet and Polish military commander whose career encompassed the Russian Civil War, the battles of Moscow, Stalingrad, and Kursk, Operation Bagration, the defeat of Nazi Germany, and the postwar transformation of Poland's armed forces."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "0091ba54-8be9-4fc2-80c8-8721d5074a1f"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - konstantin-rokossovsky
   - soviet-union
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

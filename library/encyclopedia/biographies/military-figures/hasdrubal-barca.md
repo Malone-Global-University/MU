@@ -1,18 +1,11 @@
 ---
 title: "Hasdrubal Barca"
-slug: "hasdrubal-barca"
 subtitle: "Carthaginian General, Commander in Iberia, and Brother of Hannibal"
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "0202c930-31cd-40c7-9923-2bde54c9d153"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - Hasdrubal Barca
   - Carthage
@@ -28,10 +21,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-27"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

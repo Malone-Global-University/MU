@@ -1,18 +1,11 @@
 ---
 title: "Marcus Agrippa"
-slug: "marcus-agrippa"
 subtitle: "Marcus Vipsanius Agrippa, Roman military commander, naval leader, statesman, and principal associate of Augustus whose victories in the civil wars, provincial administration, and public works helped establish and consolidate the Roman Principate."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "20e6f770-b7ac-45d2-8384-238b6c034933"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - marcus-agrippa
   - marcus-vipsanius-agrippa
@@ -31,10 +24,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

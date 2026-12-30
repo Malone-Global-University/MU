@@ -1,18 +1,11 @@
 ---
 title: "Mikhail Kutuzov"
-slug: "mikhail-kutuzov"
 subtitle: "Russian field marshal, diplomat, and commander who directed imperial armies in the Russo-Turkish and Napoleonic Wars, concluded the Treaty of Bucharest in 1812, and led Russia's military resistance to Napoleon's invasion."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "8c7951c8-7a0b-4190-ac1c-828e94283eaa"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - mikhail-kutuzov
   - russian-empire
@@ -31,10 +24,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 

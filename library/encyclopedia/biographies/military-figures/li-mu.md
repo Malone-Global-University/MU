@@ -1,18 +1,11 @@
 ---
 title: "Li Mu"
-slug: "li-mu"
 subtitle: "General of the Warring States polity of Zhao whose northern frontier defense, victories against Qin at Fei and Fanwu, and removal during the final struggle for Zhao illustrate the relationship between military command, state capacity, and royal authority in ancient China."
 
-directory: "encyclopedia"
-subdirectory: "biographies"
 category: "military-figures"
-contract_type: "biographies-military"
-extension: ".html"
 uuid: "79f65e8c-048b-474e-9721-efdce793a7b2"
 status: completed
-uploaded_date: null
-updated_date: null
-
+template: article
 tags:
   - li-mu
   - ancient-china
@@ -30,10 +23,10 @@ tags:
 written_by: "ChatGPT"
 written_date: "2026-12-28"
 
-reviewed_by: null
+reviewed_by: pending
 reviewed_date: null
 
-last_edited_by: null
+last_edited_by: pending
 last_edited_date: null
 ---
 
